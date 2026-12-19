@@ -1,0 +1,954 @@
+period,bug_id,repo,sha,component,severity,path,status,sloc,cc
+baseline,28,AgentOps-AI/agentops,0dc622ff525ef3525962b765ba97a0efb51574d4,Observable Property,2,agentops/llms/tracker.py,ok,230,40.0
+baseline,62,AgentOps-AI/agentops,a2f2f7f0dc8f917cbfce352c07dfcd688e5a59d4,Constitutive Entity,2,agentops/__init__.py,ok,166,7.0
+baseline,62,AgentOps-AI/agentops,a2f2f7f0dc8f917cbfce352c07dfcd688e5a59d4,Constitutive Entity,2,agentops/agent.py,ok,42,7.0
+baseline,62,AgentOps-AI/agentops,a2f2f7f0dc8f917cbfce352c07dfcd688e5a59d4,Constitutive Entity,2,agentops/client.py,ok,478,76.0
+baseline,62,AgentOps-AI/agentops,a2f2f7f0dc8f917cbfce352c07dfcd688e5a59d4,Constitutive Entity,2,agentops/meta_client.py,ok,50,10.0
+baseline,62,AgentOps-AI/agentops,a2f2f7f0dc8f917cbfce352c07dfcd688e5a59d4,Constitutive Entity,2,agentops/state.py,ok,5,1.0
+baseline,62,AgentOps-AI/agentops,a2f2f7f0dc8f917cbfce352c07dfcd688e5a59d4,Constitutive Entity,2,examples/crew/job_posting.py,ok,147,1.0
+baseline,63,AgentOps-AI/agentops,5c7cb7f267fcada821669dc2791e8216acf6243f,Observable Property,1,agentops/client.py,ok,461,71.0
+baseline,111,AgentOps-AI/agentops,6d2ae89599c1412c7b8735a013481a5565245e7b,Observable Property,2,agentops/llm_tracker.py,ok,242,32.0
+baseline,209,FoundationAgents/MetaGPT,60e8e3eab8f41b52a03137bfb8f8c99be9bf926b,Resource Artifact,2,expo/data/hf_data.py,ok,54,6.0
+baseline,209,FoundationAgents/MetaGPT,60e8e3eab8f41b52a03137bfb8f8c99be9bf926b,Resource Artifact,2,expo/utils.py,ok,104,20.0
+baseline,218,FoundationAgents/MetaGPT,2c43944ec016e42c61bc476bbe761f8388c98324,Constitutive Entity,3,expo/run_experiment.py,ok,44,6.0
+baseline,232,FoundationAgents/MetaGPT,aef687dab7752c108ccfbcea327358339e163c7a,Resource Artifact,2,metagpt/base/base_env.py,ok,27,1.0
+baseline,232,FoundationAgents/MetaGPT,aef687dab7752c108ccfbcea327358339e163c7a,Resource Artifact,2,metagpt/base/base_role.py,ok,27,1.0
+baseline,232,FoundationAgents/MetaGPT,aef687dab7752c108ccfbcea327358339e163c7a,Resource Artifact,2,metagpt/base/base_serialization.py,ok,43,7.0
+baseline,232,FoundationAgents/MetaGPT,aef687dab7752c108ccfbcea327358339e163c7a,Resource Artifact,2,metagpt/schema.py,ok,737,96.0
+baseline,242,FoundationAgents/MetaGPT,d7852faa87b5aa66ed17acc114b8ca1bfe8f9cb9,Resource Artifact,2,metagpt/tools/libs/browser.py,ok,174,8.0
+baseline,265,FoundationAgents/MetaGPT,0e4c5d96e3f5c529cbf84caf9a28d3474117841d,Trigger,2,metagpt/prompts/di/swe_agent.py,ok,181,1.0
+baseline,265,FoundationAgents/MetaGPT,0e4c5d96e3f5c529cbf84caf9a28d3474117841d,Trigger,2,metagpt/tools/libs/terminal.py,ok,199,12.0
+baseline,297,FoundationAgents/MetaGPT,37fcd66cbc2418c227f299e70d16c77cc09c52b0,Registry,3,metagpt/roles/di/role_zero.py,ok,261,36.0
+baseline,301,FoundationAgents/MetaGPT,a3b300bd1d49463450218698cf88d04d5f3a6015,Plan Body,2,metagpt/utils/stream_pipe.py,ok,29,2.0
+baseline,358,FoundationAgents/MetaGPT,d4c0678aafbdd9617d1c0096d6e8e21b613c8abe,Context,2,metagpt/rag/retrievers/bm25_retriever.py,ok,42,4.0
+baseline,482,FoundationAgents/MetaGPT,c2a280d72e262769d78b36a1ee5bba997a17e511,Belief Base,2,metagpt/memory/longterm_memory.py,ok,56,8.0
+baseline,482,FoundationAgents/MetaGPT,c2a280d72e262769d78b36a1ee5bba997a17e511,Belief Base,2,metagpt/memory/memory_storage.py,ok,61,6.0
+baseline,482,FoundationAgents/MetaGPT,c2a280d72e262769d78b36a1ee5bba997a17e511,Belief Base,2,metagpt/rag/factories/index.py,ok,38,1.0
+baseline,490,FoundationAgents/MetaGPT,5e6b665f1509a1d0b8ffb3ae50f7ae0fb605b5d6,Plan Body,1,metagpt/actions/rebuild_sequence_view.py,ok,507,51.0
+baseline,490,FoundationAgents/MetaGPT,5e6b665f1509a1d0b8ffb3ae50f7ae0fb605b5d6,Plan Body,1,metagpt/actions/skill_action.py,ok,98,11.0
+baseline,490,FoundationAgents/MetaGPT,5e6b665f1509a1d0b8ffb3ae50f7ae0fb605b5d6,Plan Body,1,metagpt/actions/talk_action.py,ok,128,10.0
+baseline,490,FoundationAgents/MetaGPT,5e6b665f1509a1d0b8ffb3ae50f7ae0fb605b5d6,Plan Body,1,metagpt/memory/brain_memory.py,ok,286,51.0
+baseline,490,FoundationAgents/MetaGPT,5e6b665f1509a1d0b8ffb3ae50f7ae0fb605b5d6,Plan Body,1,metagpt/roles/assistant.py,ok,116,17.0
+baseline,508,FoundationAgents/MetaGPT,5bc17f3b63f363482cbe2642efe3bbd321ce217d,Resource Artifact,2,metagpt/repo_parser.py,ok,869,114.0
+baseline,525,FoundationAgents/MetaGPT,525c62b2358ba4f78819710c4f6553bb4c64038d,Plan Body,2,metagpt/provider/metagpt_api.py,ok,24,2.0
+baseline,525,FoundationAgents/MetaGPT,525c62b2358ba4f78819710c4f6553bb4c64038d,Plan Body,2,metagpt/utils/cost_manager.py,ok,66,2.0
+baseline,525,FoundationAgents/MetaGPT,525c62b2358ba4f78819710c4f6553bb4c64038d,Plan Body,2,setup.py,ok,68,4.0
+baseline,527,FoundationAgents/MetaGPT,b9663cebbd1884099de2b48540dd742918ed9788,Resource Artifact,2,metagpt/utils/common.py,ok,446,79.0
+baseline,687,FoundationAgents/MetaGPT,3bb445b925ba5901bd0e5d9e4e1339c3c60c13dd,Resource Artifact,2,metagpt/tools/functions/libs/udf/__init__.py,ok,94,30.0
+baseline,703,FoundationAgents/MetaGPT,ad0ac940936e089058842f953426b25533d7614f,Context,2,metagpt/actions/write_code.py,ok,128,12.0
+baseline,703,FoundationAgents/MetaGPT,ad0ac940936e089058842f953426b25533d7614f,Context,2,metagpt/actions/write_code_review.py,ok,100,7.0
+baseline,729,FoundationAgents/MetaGPT,25c536f3e10f9f08584c07b23ceca16dab85dc0a,Trigger,2,metagpt/actions/write_analysis_code.py,ok,165,25.0
+baseline,756,FoundationAgents/MetaGPT,7b94c04f51b5cca61143ddad67dbc87a40fc2fc8,Resource Artifact,2,metagpt/actions/code_executor.py,ok,129,22.0
+baseline,781,FoundationAgents/MetaGPT,f221e31db11e46dc57e63eea4d6709a084f002c8,Plan Body,2,metagpt/tools/code_interpreter.py,ok,90,17.0
+baseline,852,FoundationAgents/MetaGPT,91595daa3b49f1a7bd0ed49e4bea80568455ba00,Plan Body,3,metagpt/provider/openai_api.py,ok,302,39.0
+baseline,859,FoundationAgents/MetaGPT,949a5074ce6240fb34b1f2bf00771ab7375fc9c6,Plan Body,2,metagpt/config.py,ok,91,14.0
+baseline,859,FoundationAgents/MetaGPT,949a5074ce6240fb34b1f2bf00771ab7375fc9c6,Plan Body,2,metagpt/provider/openai_api.py,ok,228,19.0
+baseline,915,FoundationAgents/MetaGPT,976576fb6de5d0e1acb310e606a6ed3795c4ecf5,Resource Artifact,3,metagpt/roles/engineer.py,ok,152,21.0
+baseline,938,Intelligent-Internet/ii-agent,89d10ec8805861ae7d1a5acc4b434e1d52b30bd4,Constitutive Entity,2,utils.py,ok,126,3.0
+baseline,1009,InternLM/lagent,4d3d894226d8dfab19206518eb6f01083acbba10,Resource Artifact,2,examples/hf_react_example.py,ok,30,4.0
+baseline,1009,InternLM/lagent,4d3d894226d8dfab19206518eb6f01083acbba10,Resource Artifact,2,lagent/utils/package.py,ok,7,2.0
+baseline,1056,MervinPraison/PraisonAI,54cb01426ffbd5849c0c64aaf8c34cd7e9f1840d,Observable Property,2,src/praisonai-agents/praisonaiagents/agent/agent.py,ok,1426,399.0
+baseline,1085,MervinPraison/PraisonAI,bf5e069c7b5464c1ee94b92ecb31a28c17d67e77,Constitutive Entity,2,praisonai/deploy.py,ok,110,4.0
+baseline,1132,QwenLM/Qwen-Agent,d84444d78952c0c2b9c3e8c75c23290ccb86bb41,Constitutive Entity,2,examples/parallel_doc_qa.py,ok,33,3.0
+baseline,1132,QwenLM/Qwen-Agent,d84444d78952c0c2b9c3e8c75c23290ccb86bb41,Constitutive Entity,2,qwen_agent/llm/schema.py,ok,98,11.0
+baseline,1132,QwenLM/Qwen-Agent,d84444d78952c0c2b9c3e8c75c23290ccb86bb41,Constitutive Entity,2,setup.py,ok,86,1.0
+baseline,1176,QwenLM/Qwen-Agent,4b1179d4b2491ca5ea19c2e9fab1a38e4431ff2e,Context,2,qwen_agent/memory/memory.py,ok,192,39.0
+baseline,1176,QwenLM/Qwen-Agent,4b1179d4b2491ca5ea19c2e9fab1a38e4431ff2e,Context,2,qwen_agent/tools/similarity_search.py,ok,126,16.0
+baseline,1252,SylphAI-Inc/AdalFlow,801fcef50481d92ba815a0a70cc58d5354d4e660,Resource Artifact,2,lightrag/lightrag/optim/parameter.py,ok,291,42.0
+baseline,1269,SylphAI-Inc/AdalFlow,71ad11b980e4744dd35f929fbb6a513a813b2590,Resource Artifact,2,developer_notes/__init__.py,ok,3,1.0
+baseline,1269,SylphAI-Inc/AdalFlow,71ad11b980e4744dd35f929fbb6a513a813b2590,Resource Artifact,2,developer_notes/generator_note.py,ok,181,2.0
+baseline,1269,SylphAI-Inc/AdalFlow,71ad11b980e4744dd35f929fbb6a513a813b2590,Resource Artifact,2,lightrag/lightrag/components/output_parsers/outputs.py,ok,259,25.0
+baseline,1287,SylphAI-Inc/AdalFlow,6dc2959721b9142264be4627899b6d27457018b2,Resource Artifact,2,lightrag/eval/llm_as_judge_evaluator.py,ok,104,6.0
+baseline,1291,SylphAI-Inc/AdalFlow,31358ce902605c6266c8debb410ee97ea80a8ed3,Constitutive Entity,3,docs/source/conf.py,ok,62,2.0
+baseline,1291,SylphAI-Inc/AdalFlow,31358ce902605c6266c8debb410ee97ea80a8ed3,Constitutive Entity,3,docs/source/insert_labels.py,ok,25,7.0
+baseline,1291,SylphAI-Inc/AdalFlow,31358ce902605c6266c8debb410ee97ea80a8ed3,Constitutive Entity,3,lightrag/components/api_client/__init__.py,ok,6,1.0
+baseline,1291,SylphAI-Inc/AdalFlow,31358ce902605c6266c8debb410ee97ea80a8ed3,Constitutive Entity,3,lightrag/components/api_client/anthropic_client.py,ok,103,14.0
+baseline,1291,SylphAI-Inc/AdalFlow,31358ce902605c6266c8debb410ee97ea80a8ed3,Constitutive Entity,3,lightrag/components/api_client/google_client.py,ok,81,8.0
+baseline,1291,SylphAI-Inc/AdalFlow,31358ce902605c6266c8debb410ee97ea80a8ed3,Constitutive Entity,3,lightrag/components/api_client/groq_client.py,ok,105,12.0
+baseline,1291,SylphAI-Inc/AdalFlow,31358ce902605c6266c8debb410ee97ea80a8ed3,Constitutive Entity,3,lightrag/components/api_client/openai_client.py,ok,120,16.0
+baseline,1291,SylphAI-Inc/AdalFlow,31358ce902605c6266c8debb410ee97ea80a8ed3,Constitutive Entity,3,lightrag/components/api_client/transformers_client.py,ok,125,11.0
+baseline,1291,SylphAI-Inc/AdalFlow,31358ce902605c6266c8debb410ee97ea80a8ed3,Constitutive Entity,3,lightrag/core/base_data_class.py,ok,261,40.0
+baseline,1291,SylphAI-Inc/AdalFlow,31358ce902605c6266c8debb410ee97ea80a8ed3,Constitutive Entity,3,lightrag/prompts/outputs.py,ok,139,6.0
+baseline,1291,SylphAI-Inc/AdalFlow,31358ce902605c6266c8debb410ee97ea80a8ed3,Constitutive Entity,3,use_cases/classification/task.py,ok,177,8.0
+baseline,1313,TransformerOptimus/SuperAGI,240d05d0fd35814256be69e7ab1cbeda55673fd4,Constitutive Entity,2,superagi/llms/openai.py,ok,130,12.0
+baseline,1326,TransformerOptimus/SuperAGI,327ebcdd214ca2626161674979cb9d795c289d66,Context,2,superagi/agent/agent_message_builder.py,ok,128,16.0
+baseline,1340,TransformerOptimus/SuperAGI,303a65b349b88d747006935ecf6c1cc41565af82,Registry,2,superagi/controllers/api/agent.py,ok,266,45.0
+baseline,1340,TransformerOptimus/SuperAGI,303a65b349b88d747006935ecf6c1cc41565af82,Registry,2,superagi/models/toolkit.py,ok,138,17.0
+baseline,1344,TransformerOptimus/SuperAGI,a9a8392eebf2064a5f2bc83bf6351a93902b274d,Registry,2,superagi/agent/tool_builder.py,ok,97,19.0
+baseline,1346,TransformerOptimus/SuperAGI,4c818453854ec5a494f38394296e1468464d4eb3,Context,2,superagi/vector_embeddings/weaviate.py,ok,10,1.0
+baseline,1422,TransformerOptimus/SuperAGI,7fd8d8da77e29da2136dc336ad72139f72ab2086,Constitutive Entity,2,superagi/controllers/google_oauth.py,ok,72,3.0
+baseline,1427,TransformerOptimus/SuperAGI,a288e3b8a1721097cc2cf717ae7c51d5d0cd338c,Coordination Artifact,2,superagi/agent/workflow_seed.py,ok,120,1.0
+baseline,1427,TransformerOptimus/SuperAGI,a288e3b8a1721097cc2cf717ae7c51d5d0cd338c,Coordination Artifact,2,superagi/models/workflows/agent_workflow_step.py,ok,194,19.0
+baseline,1431,TransformerOptimus/SuperAGI,e37014e341104e6a17939b76f7cfaf69650879d6,Resource Artifact,2,superagi/tools/image_generation/stable_diffusion_image_gen.py,ok,82,9.0
+baseline,1431,TransformerOptimus/SuperAGI,e37014e341104e6a17939b76f7cfaf69650879d6,Resource Artifact,2,superagi/tools/instagram_tool/instagram.py,ok,147,7.0
+baseline,1452,TransformerOptimus/SuperAGI,10d719cd852e0f18c32153c72231229322f9a64a,Coordination Artifact,2,superagi/jobs/agent_executor.py,ok,306,46.0
+baseline,1593,TransformerOptimus/SuperAGI,f7fedb9b77be478aa258a5ae04b0ed08f0993f2b,Resource Artifact,2,superagi/tools/file/write_file.py,ok,63,11.0
+baseline,1611,TransformerOptimus/SuperAGI,db1a837e4543245f9b1a76d959d4f2c441bbc571,Resource Artifact,2,superagi/agent/super_agi.py,ok,197,22.0
+baseline,1611,TransformerOptimus/SuperAGI,db1a837e4543245f9b1a76d959d4f2c441bbc571,Resource Artifact,2,superagi/jobs/agent_executor.py,ok,145,26.0
+baseline,1639,Upsonic/Upsonic,81c0e03ecd92723d0365ff3083b041bf39aeada0,Plan Body,2,src/upsonic/server/level_utilized/utility.py,ok,466,98.0
+baseline,1651,Upsonic/Upsonic,fbb1ab9fd3f63479885254d4eecee07b2b7de015,Constitutive Entity,2,src/upsonic/storage/configuration.py,ok,84,12.0
+baseline,1672,Upsonic/Upsonic,2c9bcc348d84e59116060d1c42f47847e872cfbe,Constitutive Entity,2,src/upsonic/server_manager.py,ok,208,59.0
+baseline,1673,Upsonic/Upsonic,8e7b41b2e211f650d22867a3b925abcf28511178,Boundary Artifact,2,src/upsonic/client/agent_configuration/agent_configuration.py,ok,87,17.0
+baseline,1687,Upsonic/Upsonic,887ada83f9379a553f91acf1f20267b7d4472445,Resource Artifact,2,src/upsonic/server/level_utilized/utility.py,ok,133,32.0
+baseline,1710,Upsonic/Upsonic,889424f44f39e6e88b80f5d53a39f943c7204304,Boundary Artifact,2,gpt_computer_assistant/api.py,ok,547,16.0
+baseline,1710,Upsonic/Upsonic,889424f44f39e6e88b80f5d53a39f943c7204304,Boundary Artifact,2,gpt_computer_assistant/mcp/tool.py,ok,146,7.0
+baseline,1727,Upsonic/Upsonic,fa511c54931d433f46119179bba4e5205f520aa7,Plan Body,2,gpt_computer_assistant/llm.py,ok,95,13.0
+baseline,1880,VRSEN/agency-swarm,c2ef79ed1c069fe0b71a2bc7b3d8046c59e60785,Context,3,src/agency_swarm/agent.py,ok,723,120.0
+baseline,1880,VRSEN/agency-swarm,c2ef79ed1c069fe0b71a2bc7b3d8046c59e60785,Context,3,src/agency_swarm/thread.py,ok,229,26.0
+baseline,2002,agentuniverse-ai/agentUniverse,3f9c539ed1632c9aba08da48ac42da6cdd42d8bd,Belief Base,2,agentuniverse/agent/action/knowledge/store/graph_document.py,ok,14,2.0
+baseline,2002,agentuniverse-ai/agentUniverse,3f9c539ed1632c9aba08da48ac42da6cdd42d8bd,Belief Base,2,agentuniverse/agent/action/knowledge/store/store.py,ok,77,3.0
+baseline,2059,agentuniverse-ai/agentUniverse,da4a28133c13c65dd63aa0cd203ab4bb3864dd40,Trigger,2,agentuniverse/prompt/prompt_model.py,ok,23,5.0
+baseline,2079,agno-agi/agno,8f176d62a06cfca8447eb4b73f664e042a029796,Communicative Action,2,cookbook/agent_concepts/knowledge/embedders/nebius_embedder.py,ok,16,1.0
+baseline,2079,agno-agi/agno,8f176d62a06cfca8447eb4b73f664e042a029796,Communicative Action,2,libs/agno/agno/agent/agent.py,ok,5974,1566.0
+baseline,2079,agno-agi/agno,8f176d62a06cfca8447eb4b73f664e042a029796,Communicative Action,2,libs/agno/agno/embedder/nebius.py,ok,10,1.0
+baseline,2079,agno-agi/agno,8f176d62a06cfca8447eb4b73f664e042a029796,Communicative Action,2,libs/agno/agno/run/response.py,ok,267,52.0
+baseline,2079,agno-agi/agno,8f176d62a06cfca8447eb4b73f664e042a029796,Communicative Action,2,libs/agno/agno/run/team.py,ok,266,49.0
+baseline,2079,agno-agi/agno,8f176d62a06cfca8447eb4b73f664e042a029796,Communicative Action,2,libs/agno/agno/team/team.py,ok,5858,1580.0
+baseline,2079,agno-agi/agno,8f176d62a06cfca8447eb4b73f664e042a029796,Communicative Action,2,libs/agno/agno/utils/events.py,ok,341,7.0
+baseline,2098,agno-agi/agno,6b91696e0507f52dbf8380b1d50c259edc6c12b2,Registry,2,libs/agno/agno/agent/agent.py,ok,5978,1540.0
+baseline,2098,agno-agi/agno,6b91696e0507f52dbf8380b1d50c259edc6c12b2,Registry,2,libs/agno/agno/team/team.py,ok,5825,1597.0
+baseline,2100,agno-agi/agno,fdcc9caf2d00d88fc7c9e4d2c99a4b0c85d35ab8,Communicative Action,2,libs/agno/agno/models/anthropic/claude.py,ok,542,114.0
+baseline,2100,agno-agi/agno,fdcc9caf2d00d88fc7c9e4d2c99a4b0c85d35ab8,Communicative Action,2,libs/agno/agno/utils/models/claude.py,ok,218,56.0
+baseline,2162,agno-agi/agno,cd0283bfd28a46df395570aadef5aa162a12b237,Boundary Artifact,2,libs/agno/agno/app/playground/async_router.py,ok,730,167.0
+baseline,2162,agno-agi/agno,cd0283bfd28a46df395570aadef5aa162a12b237,Boundary Artifact,2,libs/agno/agno/app/playground/sync_router.py,ok,727,166.0
+baseline,2168,agno-agi/agno,63dadf24e2c6ae2d9c33373e16c189da64359101,Plan Body,2,cookbook/models/mistral/structured_output_with_tool_use.py,ok,26,1.0
+baseline,2168,agno-agi/agno,63dadf24e2c6ae2d9c33373e16c189da64359101,Plan Body,2,libs/agno/agno/models/mistral/mistral.py,ok,311,49.0
+baseline,2187,agno-agi/agno,c7bd56988151d1cf94dfc7f7c550692d81bd1f7a,Resource Artifact,2,libs/agno/agno/models/response.py,ok,80,8.0
+baseline,2276,agno-agi/agno,235e19d6998790dd527e8a43710990aef29359b1,Resource Artifact,2,cookbook/observability/weave_op.py,ok,21,1.0
+baseline,2276,agno-agi/agno,235e19d6998790dd527e8a43710990aef29359b1,Resource Artifact,2,libs/agno/agno/document/reader/csv_reader.py,ok,145,26.0
+baseline,2276,agno-agi/agno,235e19d6998790dd527e8a43710990aef29359b1,Resource Artifact,2,libs/agno/agno/document/reader/docx_reader.py,ok,50,9.0
+baseline,2276,agno-agi/agno,235e19d6998790dd527e8a43710990aef29359b1,Resource Artifact,2,libs/agno/agno/document/reader/json_reader.py,ok,54,9.0
+baseline,2276,agno-agi/agno,235e19d6998790dd527e8a43710990aef29359b1,Resource Artifact,2,libs/agno/agno/document/reader/pdf_reader.py,ok,261,49.0
+baseline,2276,agno-agi/agno,235e19d6998790dd527e8a43710990aef29359b1,Resource Artifact,2,libs/agno/agno/document/reader/s3/pdf_reader.py,ok,40,7.0
+baseline,2276,agno-agi/agno,235e19d6998790dd527e8a43710990aef29359b1,Resource Artifact,2,libs/agno/agno/document/reader/text_reader.py,ok,78,15.0
+baseline,2296,agno-agi/agno,c42993770e6d217037167d0ac08fd3e01294063c,Registry,2,cookbook/tools/mcp/include_exclude_tools.py,ok,38,2.0
+baseline,2296,agno-agi/agno,c42993770e6d217037167d0ac08fd3e01294063c,Registry,2,cookbook/tools/mcp/include_tools.py,ok,33,2.0
+baseline,2296,agno-agi/agno,c42993770e6d217037167d0ac08fd3e01294063c,Registry,2,libs/agno/agno/tools/mcp.py,ok,292,59.0
+baseline,2296,agno-agi/agno,c42993770e6d217037167d0ac08fd3e01294063c,Registry,2,libs/agno/agno/tools/toolkit.py,ok,96,17.0
+baseline,2298,agno-agi/agno,a7877e2217b458da285c09675029e13b692e873d,Belief Base,2,libs/agno/agno/memory/v2/memory.py,ok,828,214.0
+baseline,2502,agno-agi/agno,f3aa87d0d11ef79e7fedb160d0f17e794301809e,Constitutive Entity,2,libs/agno/agno/models/aws/__init__.py,ok,7,2.0
+baseline,2505,agno-agi/agno,c73ef765f97211adcc594a53430c023ba847f835,Boundary Artifact,2,cookbook/tools/google_maps_tools.py,ok,108,1.0
+baseline,2505,agno-agi/agno,c73ef765f97211adcc594a53430c023ba847f835,Boundary Artifact,2,libs/agno/agno/tools/google_maps.py,ok,225,24.0
+baseline,2532,agno-agi/agno,8f3ff8221bbd00fff40b7e821065005c68b59326,Communicative Action,2,libs/agno/agno/models/mistral/mistral.py,ok,363,63.0
+baseline,2631,agno-agi/agno,429f44782037e9a8a7ae969b9a8fb4c9e3f0d3af,Context,2,phi/vectordb/lancedb/lance_db.py,ok,281,44.0
+baseline,2689,agno-agi/agno,764b557534718da644a996de6d547f6ba3db1a48,Resource Artifact,3,phi/document/chunking/recursive.py,ok,36,7.0
+baseline,2831,agno-agi/agno,f8c87c7f1833b0e17d60e5d5e604da9d3dc491df,Plan Body,2,cookbook/agents/structured_output.py,ok,34,1.0
+baseline,2831,agno-agi/agno,f8c87c7f1833b0e17d60e5d5e604da9d3dc491df,Plan Body,2,phi/model/openai/chat.py,ok,766,171.0
+baseline,2832,agno-agi/agno,12be210771a033e599894d37582e8c58191e37b5,Boundary Artifact,3,phi/playground/routes.py,ok,111,20.0
+baseline,2993,camel-ai/camel,425969a9756a8cce7503ea4a5a770e223ff36647,Plan Body,2,camel/models/openai_compatible_model.py,ok,231,17.0
+baseline,2993,camel-ai/camel,425969a9756a8cce7503ea4a5a770e223ff36647,Plan Body,2,camel/toolkits/browser_toolkit.py,ok,1213,98.0
+baseline,3073,camel-ai/camel,e6a890e32799e06b3e8d9303c9945a4550ca6f73,Resource Artifact,2,camel/interpreters/internal_python_interpreter.py,ok,434,105.0
+baseline,3073,camel-ai/camel,e6a890e32799e06b3e8d9303c9945a4550ca6f73,Resource Artifact,2,examples/interpreters/internal_python_interpreter.py,ok,21,1.0
+baseline,3087,camel-ai/camel,4b3974887b54305f5c0585fcb85e1b8835de3d66,Constitutive Entity,3,camel/toolkits/function_tool.py,ok,597,53.0
+baseline,3133,camel-ai/camel,2b39b7fbbfda9d63abd5c91c1bd2e9dd67165843,Constitutive Entity,1,camel/__init__.py,ok,5,1.0
+baseline,3133,camel-ai/camel,2b39b7fbbfda9d63abd5c91c1bd2e9dd67165843,Constitutive Entity,1,camel/toolkits/reddit_toolkit.py,ok,184,15.0
+baseline,3133,camel-ai/camel,2b39b7fbbfda9d63abd5c91c1bd2e9dd67165843,Constitutive Entity,1,docs/conf.py,ok,30,1.0
+baseline,3135,camel-ai/camel,e93bc3596a4ca3e35867c7b8bdde5defa457cae9,Plan Body,3,camel/models/samba_model.py,ok,373,26.0
+baseline,3154,camel-ai/camel,6df0552a85a1abd07720ecd9e9c4bd429ed9db25,Resource Artifact,2,camel/utils/token_counting.py,ok,302,33.0
+baseline,3325,cheshire-cat-ai/core,c5c9356e5a31e4a3b4a3d781d473bdf64501e2cb,Resource Artifact,2,core/cat/factory/custom_embedder.py,ok,61,5.0
+baseline,3339,cheshire-cat-ai/core,80a68f1d386315f4b81f9aa85b94847c4821f7fb,Plan Body,3,core/cat/looking_glass/cheshire_cat.py,ok,350,22.0
+baseline,3347,cheshire-cat-ai/core,64aedc366a42c2a060978c8e0e917af28e9fb5e2,Constitutive Entity,2,core/cat/mad_hatter/plugin_extractor.py,ok,42,6.0
+baseline,3426,cheshire-cat-ai/core,61a22e6c518d8d7ae0ca615f367cfb6129b24fa4,Communicative Action,2,core/cat/mad_hatter/mad_hatter.py,ok,77,11.0
+baseline,3440,cheshire-cat-ai/core,69a2a44ad967af917663d836774cb9efd67c4d4e,Registry,2,web/app/agentManager.py,ok,145,4.0
+baseline,3443,crestalnetwork/intentkit,fa0793821e9ff79d2a9fd5b4e1226b0648f263e3,Constitutive Entity,3,app/core/node.py,ok,194,35.0
+baseline,3500,crestalnetwork/intentkit,c22fc210dcab06cd2c0f956d21a334782f1e93e1,Constitutive Entity,3,models/agent.py,ok,2239,130.0
+baseline,3565,crestalnetwork/intentkit,acdce2390edde97519b9910057910df44ba7010a,Constitutive Entity,2,app/core/engine.py,token_fallback,819,159.0
+baseline,3719,crestalnetwork/intentkit,b913e7e6d56a842ab6d9a14ad3fe7aa6a0c55ac2,Communicative Action,3,app/core/client.py,ok,32,3.0
+baseline,3733,crestalnetwork/intentkit,ebb8bd2843daf2e4699232e70a1262294374b1be,Constitutive Entity,3,app/admin/api.py,ok,242,21.0
+baseline,3749,crestalnetwork/intentkit,37f6745fc86b2bc02f3e1609fd18d2a551e4a85c,Constitutive Entity,2,app/services/twitter/oauth2_refresh.py,ok,62,5.0
+baseline,3833,crestalnetwork/intentkit,cde4cac58058c127183d9d44460464696a0bb6b3,Constitutive Entity,2,app/db.py,ok,82,9.0
+baseline,3851,crewAIInc/crewAI,372874fb3a0fce7359954926ca7bdf3262e7ef17,Belief Base,2,src/crewai/agent.py,ok,715,82.0
+baseline,3902,crewAIInc/crewAI,6b14ffcffb92abfd211b6068c39928c411ff35d0,Belief Base,2,src/crewai/agent.py,ok,409,59.0
+baseline,3902,crewAIInc/crewAI,6b14ffcffb92abfd211b6068c39928c411ff35d0,Belief Base,2,src/crewai/knowledge/storage/knowledge_storage.py,ok,173,18.0
+baseline,3902,crewAIInc/crewAI,6b14ffcffb92abfd211b6068c39928c411ff35d0,Belief Base,2,src/crewai/utilities/__init__.py,ok,27,1.0
+baseline,3902,crewAIInc/crewAI,6b14ffcffb92abfd211b6068c39928c411ff35d0,Belief Base,2,src/crewai/utilities/chromadb.py,ok,45,8.0
+baseline,3902,crewAIInc/crewAI,6b14ffcffb92abfd211b6068c39928c411ff35d0,Belief Base,2,src/crewai/utilities/string_utils.py,ok,61,18.0
+baseline,4014,crewAIInc/crewAI,e856359e2333bc97c6f0a3e62b0f79aecba84204,Constitutive Entity,2,src/crewai/cli/add_crew_to_flow.py,ok,49,6.0
+baseline,4014,crewAIInc/crewAI,e856359e2333bc97c6f0a3e62b0f79aecba84204,Constitutive Entity,2,src/crewai/cli/templates/crew/crew.py,token_fallback,39,1.0
+baseline,4014,crewAIInc/crewAI,e856359e2333bc97c6f0a3e62b0f79aecba84204,Constitutive Entity,2,src/crewai/cli/templates/crew/main.py,token_fallback,42,4.0
+baseline,4045,crewAIInc/crewAI,42bea0018449b4617a67550051e030a3cb37a265,Boundary Artifact,2,src/crewai/cli/create_flow.py,ok,68,11.0
+baseline,4065,crewAIInc/crewAI,9f9b52dd263e026afac8189ff78b641b393d0121,Plan Body,2,src/crewai/crew.py,ok,818,147.0
+baseline,4065,crewAIInc/crewAI,9f9b52dd263e026afac8189ff78b641b393d0121,Plan Body,2,src/crewai/telemetry/telemetry.py,ok,429,66.0
+baseline,4065,crewAIInc/crewAI,9f9b52dd263e026afac8189ff78b641b393d0121,Plan Body,2,src/crewai/tools/tool_usage.py,ok,366,67.0
+baseline,4065,crewAIInc/crewAI,9f9b52dd263e026afac8189ff78b641b393d0121,Plan Body,2,src/crewai/utilities/planning_handler.py,ok,70,7.0
+baseline,4105,crewAIInc/crewAI,57fc079267e407aa0c98c806ee67e8706cbcfcbf,Observable Property,2,src/crewai/agent.py,ok,283,36.0
+baseline,4105,crewAIInc/crewAI,57fc079267e407aa0c98c806ee67e8706cbcfcbf,Observable Property,2,src/crewai/agents/agent_builder/base_agent.py,ok,224,17.0
+baseline,4105,crewAIInc/crewAI,57fc079267e407aa0c98c806ee67e8706cbcfcbf,Observable Property,2,src/crewai/crew.py,ok,477,82.0
+baseline,4105,crewAIInc/crewAI,57fc079267e407aa0c98c806ee67e8706cbcfcbf,Observable Property,2,src/crewai/task.py,ok,314,51.0
+baseline,4105,crewAIInc/crewAI,57fc079267e407aa0c98c806ee67e8706cbcfcbf,Observable Property,2,src/crewai/utilities/token_counter_callback.py,ok,26,4.0
+baseline,4186,eosphoros-ai/DB-GPT,90e22ac1362b00d7543b1c9bb293bd356ba09375,Constitutive Entity,2,packages/dbgpt-ext/src/dbgpt_ext/storage/vector_store/elastic_store.py,ok,391,37.0
+baseline,4194,eosphoros-ai/DB-GPT,7c05bc1784e8d65ccbc1f587bcdba803df40e063,Context,2,packages/dbgpt-app/src/dbgpt_app/scene/chat_db/professional_qa/chat.py,ok,64,7.0
+baseline,4208,eosphoros-ai/DB-GPT,6a79c8c6227e78d268d0e94442bb43d5851653bd,Context,2,packages/dbgpt-ext/src/dbgpt_ext/storage/vector_store/chroma_store.py,ok,359,41.0
+baseline,4218,eosphoros-ai/DB-GPT,fdadfdd393e422508d03c9f07f95778aac83a4ea,Constitutive Entity,1,packages/dbgpt-core/src/dbgpt/util/prompt_util.py,ok,193,12.0
+baseline,4218,eosphoros-ai/DB-GPT,fdadfdd393e422508d03c9f07f95778aac83a4ea,Constitutive Entity,1,packages/dbgpt-ext/src/dbgpt_ext/storage/knowledge_graph/community/memgraph_store_adapter.py,ok,176,7.0
+baseline,4232,eosphoros-ai/DB-GPT,d5213004d2440bf58885e25bd0c8ac67da266eb2,Resource Artifact,2,dbgpt/util/json_utils.py,ok,109,37.0
+baseline,4243,eosphoros-ai/DB-GPT,23aedea0928db031c2ecd1e87b92db167c714211,Belief Base,2,dbgpt/app/knowledge/api.py,ok,481,53.0
+baseline,4274,eosphoros-ai/DB-GPT,7ea9b8c419ca431e6a2a80dcbede6ef333c8a043,Belief Base,2,dbgpt/app/knowledge/_cli/knowledge_client.py,ok,344,38.0
+baseline,4274,eosphoros-ai/DB-GPT,7ea9b8c419ca431e6a2a80dcbede6ef333c8a043,Belief Base,2,dbgpt/app/knowledge/request/request.py,ok,92,1.0
+baseline,4274,eosphoros-ai/DB-GPT,7ea9b8c419ca431e6a2a80dcbede6ef333c8a043,Belief Base,2,dbgpt/serve/rag/service/service.py,ok,482,41.0
+baseline,4347,eosphoros-ai/DB-GPT,f3eefea8a67fd0e80b515d649d0312f40ad34d80,Context,2,dbgpt/storage/vector_store/chroma_store.py,ok,106,12.0
+baseline,4357,eosphoros-ai/DB-GPT,6739993b94feeb8d0acce9f7ef3bc039b021bfe1,Constitutive Entity,2,setup.py,ok,536,63.0
+baseline,4359,eosphoros-ai/DB-GPT,27536f72ad2cc188938fea4eb99ffdf937b8278b,Constitutive Entity,2,dbgpt/app/base.py,ok,165,6.0
+baseline,4366,eosphoros-ai/DB-GPT,74896cdd010a603c8c54bff729ae62977ec8f41c,Boundary Artifact,2,pilot/conversation.py,deleted,0,
+baseline,4366,eosphoros-ai/DB-GPT,74896cdd010a603c8c54bff729ae62977ec8f41c,Boundary Artifact,2,pilot/language/lang_content_mapping.py,deleted,0,
+baseline,4366,eosphoros-ai/DB-GPT,74896cdd010a603c8c54bff729ae62977ec8f41c,Boundary Artifact,2,pilot/language/translation_handler.py,deleted,0,
+baseline,4366,eosphoros-ai/DB-GPT,74896cdd010a603c8c54bff729ae62977ec8f41c,Boundary Artifact,2,pilot/log/__init__.py,deleted,0,
+baseline,4366,eosphoros-ai/DB-GPT,74896cdd010a603c8c54bff729ae62977ec8f41c,Boundary Artifact,2,pilot/log/json_handler.py,deleted,0,
+baseline,4366,eosphoros-ai/DB-GPT,74896cdd010a603c8c54bff729ae62977ec8f41c,Boundary Artifact,2,pilot/logs.py,deleted,0,
+baseline,4366,eosphoros-ai/DB-GPT,74896cdd010a603c8c54bff729ae62977ec8f41c,Boundary Artifact,2,pilot/openapi/api_v1/api_v1.py,ok,430,41.0
+baseline,4366,eosphoros-ai/DB-GPT,74896cdd010a603c8c54bff729ae62977ec8f41c,Boundary Artifact,2,pilot/openapi/api_view_model.py,ok,86,1.0
+baseline,4366,eosphoros-ai/DB-GPT,74896cdd010a603c8c54bff729ae62977ec8f41c,Boundary Artifact,2,setup.py,ok,529,63.0
+baseline,4414,eosphoros-ai/DB-GPT,1303d4c5e5ad67b38fbecf4fcb0afbfc37351771,Plan Body,2,pilot/model/model_adapter.py,ok,364,44.0
+baseline,4414,eosphoros-ai/DB-GPT,1303d4c5e5ad67b38fbecf4fcb0afbfc37351771,Plan Body,2,pilot/utils/tracer/span_storage.py,ok,65,10.0
+baseline,4422,eosphoros-ai/DB-GPT,92c25fe39524813fb0602e4d081599e780218810,Constitutive Entity,2,pilot/connections/conn_spark.py,ok,94,6.0
+baseline,4467,eosphoros-ai/DB-GPT,ba55fcf5969aacd4dd3fca43d045279a633e16a5,Belief Base,2,pilot/embedding_engine/loader/csv_loader.py,ok,66,8.0
+baseline,4467,eosphoros-ai/DB-GPT,ba55fcf5969aacd4dd3fca43d045279a633e16a5,Belief Base,2,pilot/server/knowledge/document_db.py,ok,160,21.0
+baseline,4483,eosphoros-ai/DB-GPT,51df0ee0227afe19e36037a76a8ad09b23331250,Resource Artifact,2,pilot/common/sql_database.py,ok,399,53.0
+baseline,4674,fetchai/uAgents,0f1151f24c18663e52560a51687b697017532d4c,Constitutive Entity,3,python/uagents-ai-engine/examples/simple_agent.py,ok,87,3.0
+baseline,4674,fetchai/uAgents,0f1151f24c18663e52560a51687b697017532d4c,Constitutive Entity,3,python/uagents-ai-engine/src/ai_engine/__init__.py,ok,7,1.0
+baseline,4674,fetchai/uAgents,0f1151f24c18663e52560a51687b697017532d4c,Constitutive Entity,3,python/uagents-ai-engine/src/ai_engine/chitchat.py,ok,138,1.0
+baseline,4674,fetchai/uAgents,0f1151f24c18663e52560a51687b697017532d4c,Constitutive Entity,3,python/uagents-ai-engine/src/ai_engine/dialogue.py,ok,28,1.0
+baseline,4674,fetchai/uAgents,0f1151f24c18663e52560a51687b697017532d4c,Constitutive Entity,3,python/uagents-ai-engine/src/ai_engine/messages.py,ok,55,1.0
+baseline,4674,fetchai/uAgents,0f1151f24c18663e52560a51687b697017532d4c,Constitutive Entity,3,python/uagents-ai-engine/src/ai_engine/types.py,ok,26,1.0
+baseline,4696,fetchai/uAgents,39947f70109d75a495cb95b17ffbc5c724b48c8f,Coordination Artifact,2,python/src/uagents/agent.py,ok,1277,113.0
+baseline,4696,fetchai/uAgents,39947f70109d75a495cb95b17ffbc5c724b48c8f,Coordination Artifact,2,python/src/uagents/asgi.py,ok,325,44.0
+baseline,4696,fetchai/uAgents,39947f70109d75a495cb95b17ffbc5c724b48c8f,Coordination Artifact,2,python/src/uagents/mailbox.py,ok,210,25.0
+baseline,4801,griptape-ai/griptape,b9d09e0f70e8009aebcef459c0463982bc7ee657,Plan Body,2,griptape/drivers/prompt/ollama_prompt_driver.py,ok,201,29.0
+baseline,4829,griptape-ai/griptape,ab257354c8dd6f813c1fe97345b0062abc1624da,Plan Body,2,griptape/drivers/prompt/amazon_bedrock_prompt_driver.py,ok,209,36.0
+baseline,4843,griptape-ai/griptape,a8b98a41b88658058e5d7ebdda12d08bc25a06b0,Communicative Action,2,griptape/drivers/prompt/openai_chat_prompt_driver.py,ok,253,43.0
+baseline,4849,griptape-ai/griptape,be9ce34c8a391dc08e26b900767d6f8c1002ccd4,Registry,2,griptape/drivers/prompt/amazon_bedrock_prompt_driver.py,ok,196,36.0
+baseline,4849,griptape-ai/griptape,be9ce34c8a391dc08e26b900767d6f8c1002ccd4,Registry,2,griptape/drivers/prompt/anthropic_prompt_driver.py,ok,189,37.0
+baseline,4849,griptape-ai/griptape,be9ce34c8a391dc08e26b900767d6f8c1002ccd4,Registry,2,griptape/drivers/prompt/cohere_prompt_driver.py,ok,204,41.0
+baseline,4849,griptape-ai/griptape,be9ce34c8a391dc08e26b900767d6f8c1002ccd4,Registry,2,griptape/drivers/prompt/google_prompt_driver.py,ok,201,30.0
+baseline,4849,griptape-ai/griptape,be9ce34c8a391dc08e26b900767d6f8c1002ccd4,Registry,2,griptape/drivers/prompt/openai_chat_prompt_driver.py,ok,253,40.0
+baseline,4849,griptape-ai/griptape,be9ce34c8a391dc08e26b900767d6f8c1002ccd4,Registry,2,griptape/tasks/actions_subtask.py,ok,234,57.0
+baseline,4849,griptape-ai/griptape,be9ce34c8a391dc08e26b900767d6f8c1002ccd4,Registry,2,griptape/tools/base_tool.py,ok,158,26.0
+baseline,4849,griptape-ai/griptape,be9ce34c8a391dc08e26b900767d6f8c1002ccd4,Registry,2,griptape/tools/file_manager/tool.py,ok,102,8.0
+baseline,4849,griptape-ai/griptape,be9ce34c8a391dc08e26b900767d6f8c1002ccd4,Registry,2,griptape/tools/google_cal/tool.py,ok,104,4.0
+baseline,4849,griptape-ai/griptape,be9ce34c8a391dc08e26b900767d6f8c1002ccd4,Registry,2,griptape/tools/rest_api_client/tool.py,ok,190,9.0
+baseline,4849,griptape-ai/griptape,be9ce34c8a391dc08e26b900767d6f8c1002ccd4,Registry,2,griptape/tools/structure_run_client/tool.py,ok,29,3.0
+baseline,4860,griptape-ai/griptape,9b934ee192deccbd682ee15305e7228be207aac8,Resource Artifact,2,griptape/tools/web_search/tool.py,ok,55,5.0
+baseline,4939,griptape-ai/griptape,18d2b9486b28c98ce17cce17338a9626cba901c4,Resource Artifact,2,griptape/drivers/embedding/azure_openai_embedding_driver.py,ok,19,1.0
+baseline,4939,griptape-ai/griptape,18d2b9486b28c98ce17cce17338a9626cba901c4,Resource Artifact,2,griptape/drivers/embedding/openai_embedding_driver.py,ok,58,4.0
+baseline,4939,griptape-ai/griptape,18d2b9486b28c98ce17cce17338a9626cba901c4,Resource Artifact,2,griptape/drivers/prompt/openai_prompt_driver.py,ok,68,5.0
+baseline,5012,huggingface/smolagents,83e971a9184ea9f91850f15481f65f4b31054d08,Plan Body,2,src/smolagents/models.py,ok,990,90.0
+baseline,5023,huggingface/smolagents,943823423853373909093491e51e468e2b361d28,Plan Body,2,src/smolagents/models.py,ok,878,88.0
+baseline,5023,huggingface/smolagents,943823423853373909093491e51e468e2b361d28,Plan Body,2,src/smolagents/tools.py,ok,869,92.0
+baseline,5048,huggingface/smolagents,a6cc506d099e5bf19b2fd9f9899394b211d369f8,Plan Body,2,src/smolagents/models.py,ok,881,89.0
+baseline,5091,huggingface/smolagents,83ecd572fc24ebd0588ceaf89a490b2e06e0cf06,Constitutive Entity,3,src/smolagents/local_python_executor.py,ok,1179,296.0
+baseline,5114,huggingface/smolagents,82a2fe5bb4548999d8c22d94620a54adc6fd8fa0,Resource Artifact,2,src/smolagents/types.py,ok,214,37.0
+baseline,5135,kyegomez/swarms,2e83b7247dbaa6ad9dcfe7a2c31e9af9f9602528,Context,3,swarms/structs/agent_rag_handler.py,ok,534,60.0
+baseline,5325,langchain-ai/langgraph,1cece3228cbaeb1adef4afc247f5e4ed64d55563,Belief Base,2,libs/langgraph/langgraph/pregel/__init__.py,ok,2389,386.0
+baseline,5345,langchain-ai/langgraph,e566ed4b3fd04962fddd3ae95959a671645d652d,Coordination Artifact,2,libs/langgraph/langgraph/graph/state.py,ok,995,232.0
+baseline,5369,langchain-ai/langgraph,3f2557c9c9993eecc7e7c4c288015e8618cf1ffa,Coordination Artifact,2,libs/langgraph/langgraph/pregel/loop.py,ok,964,140.0
+baseline,5396,langchain-ai/langgraph,e2554c9616571d5548b1689abadc4cd81b6d8a37,Constitutive Entity,2,libs/langgraph/langgraph/utils/config.py,ok,272,72.0
+baseline,5504,langchain-ai/langgraph,030d6d2def82c03c9d3e7f7eed44d3028476987d,Coordination Artifact,2,libs/langgraph/langgraph/pregel/algo.py,ok,521,91.0
+baseline,5504,langchain-ai/langgraph,030d6d2def82c03c9d3e7f7eed44d3028476987d,Coordination Artifact,2,libs/langgraph/langgraph/pregel/loop.py,ok,649,82.0
+baseline,5504,langchain-ai/langgraph,030d6d2def82c03c9d3e7f7eed44d3028476987d,Coordination Artifact,2,libs/scheduler-kafka/langgraph/scheduler/kafka/executor.py,ok,131,9.0
+baseline,5509,langchain-ai/langgraph,cd287992159bbed1039d8eccbea0bdf7560bcda4,Resource Artifact,2,libs/langgraph/langgraph/prebuilt/tool_node.py,ok,302,44.0
+baseline,5531,langchain-ai/langgraph,5cab47f751bf2daa5f8e5218033e6c32362d2234,Constitutive Entity,3,libs/checkpoint/langgraph/checkpoint/memory/__init__.py,ok,325,25.0
+baseline,5533,langchain-ai/langgraph,43fb6012be112f90f0f28c544c533e04b268359f,Resource Artifact,2,libs/langgraph/langgraph/prebuilt/chat_agent_executor.py,ok,428,22.0
+baseline,5537,langchain-ai/langgraph,745b96eb63851aa1d6f4d88fc0d0685b58e46400,Coordination Artifact,2,libs/langgraph/langgraph/pregel/loop.py,ok,430,48.0
+baseline,5542,langchain-ai/langgraph,aed313ebb576f85312fc96c35309665649ab4300,Coordination Artifact,2,libs/langgraph/langgraph/pregel/executor.py,ok,132,20.0
+baseline,5542,langchain-ai/langgraph,aed313ebb576f85312fc96c35309665649ab4300,Coordination Artifact,2,libs/langgraph/langgraph/pregel/loop.py,ok,395,44.0
+baseline,5571,langchain-ai/langgraph,d2e98ae83518d11dbe9a3792661c235c9c4f798c,Constitutive Entity,2,langgraph/pregel/__init__.py,ok,1546,248.0
+baseline,5598,langchain-ai/langgraph,f975bd1c2889e7f9025e9787a4d10621d75d25f3,Belief Base,3,langgraph/checkpoint/sqlite.py,ok,153,12.0
+baseline,5699,lavague-ai/LaVague,8b9fa11507537693ccfcb4531d03978a44f3d065,Observable Property,1,lavague-core/lavague/core/utilities/telemetry.py,ok,110,14.0
+baseline,5757,letta-ai/letta,fff375813ff1b58cb3bb0413673fdca89646891f,Belief Base,2,letta/services/passage_manager.py,ok,359,43.0
+baseline,5784,letta-ai/letta,1465c48bb96e14da71afef1eff00562cd464f24a,Observable Property,2,letta/agents/letta_agent.py,ok,538,83.0
+baseline,5792,letta-ai/letta,d96114571429032d78ed128b38dfb57b36adf7f7,Boundary Artifact,2,letta/server/rest_api/routers/v1/agents.py,ok,711,29.0
+baseline,5814,letta-ai/letta,5b265edb7b477db8e58aa05f1022cf7cc8dbd5d9,Communicative Action,2,letta/schemas/message.py,ok,871,193.0
+baseline,5877,letta-ai/letta,310953529748cd9055f7673c1470371887660e16,Plan Body,2,letta/llm_api/azure_openai.py,ok,69,17.0
+baseline,5877,letta-ai/letta,310953529748cd9055f7673c1470371887660e16,Plan Body,2,letta/server/server.py,ok,1268,254.0
+baseline,5878,letta-ai/letta,fad39ae8e78fc6e74b895fe37f370a9143e6f8ff,Constitutive Entity,2,letta/server/server.py,ok,1214,243.0
+baseline,5886,letta-ai/letta,60ffc9e8ece9aa48eea8007a01c211a6bd1955a1,Context,2,letta/llm_api/anthropic_client.py,token_fallback,376,57.0
+baseline,5886,letta-ai/letta,60ffc9e8ece9aa48eea8007a01c211a6bd1955a1,Context,2,letta/llm_api/llm_client_base.py,ok,132,5.0
+baseline,5886,letta-ai/letta,60ffc9e8ece9aa48eea8007a01c211a6bd1955a1,Context,2,letta/serialize_schemas/marshmallow_agent.py,ok,106,14.0
+baseline,5925,letta-ai/letta,5e0e72238d855b818db642466f966698dc95c33a,Resource Artifact,2,letta/helpers/converters.py,ok,91,33.0
+baseline,5944,letta-ai/letta,6a12d2d5896cb2047b4f828610a8247b32ce2f43,Boundary Artifact,1,letta/server/rest_api/routers/v1/tools.py,ok,275,24.0
+baseline,5949,letta-ai/letta,5c43de3a2dba8a11921a6df6cdf98ff8a831a1e2,Communicative Action,2,letta/agent.py,ok,841,127.0
+baseline,5949,letta-ai/letta,5c43de3a2dba8a11921a6df6cdf98ff8a831a1e2,Communicative Action,2,letta/client/streaming.py,ok,74,21.0
+baseline,5949,letta-ai/letta,5c43de3a2dba8a11921a6df6cdf98ff8a831a1e2,Communicative Action,2,letta/llm_api/openai.py,ok,346,81.0
+baseline,5949,letta-ai/letta,5c43de3a2dba8a11921a6df6cdf98ff8a831a1e2,Communicative Action,2,letta/server/rest_api/chat_completions_interface.py,ok,209,18.0
+baseline,5949,letta-ai/letta,5c43de3a2dba8a11921a6df6cdf98ff8a831a1e2,Communicative Action,2,letta/server/rest_api/utils.py,ok,86,18.0
+baseline,5961,letta-ai/letta,50df2ee3c441a2d6f98ccefc7e251c044f5eb1c7,Communicative Action,2,letta/system.py,ok,181,23.0
+baseline,5995,letta-ai/letta,690cfd24525cc4f02b79125dfa25d1069db0da0f,Constitutive Entity,2,letta/settings.py,ok,88,15.0
+baseline,6007,letta-ai/letta,10b3dd670fcd0dffa7fde5db3f0bc6a7b66070f2,Boundary Artifact,2,letta/server/rest_api/routers/v1/agents.py,ok,598,28.0
+baseline,6074,letta-ai/letta,9ac7e9b5d2268fdf8fab426a5c867a59515ca5a1,Resource Artifact,2,letta/services/tool_execution_sandbox.py,ok,241,39.0
+baseline,6084,letta-ai/letta,f237717ce42374fc4fc0327f31be4bbb9a44f595,Belief Base,2,letta/agent.py,ok,1202,192.0
+baseline,6099,letta-ai/letta,2d26365e42f67e6cd0d443cdc111fada5d7f5b6f,Plan Body,2,examples/tool_rule_usage.py,token_fallback,89,10.0
+baseline,6099,letta-ai/letta,2d26365e42f67e6cd0d443cdc111fada5d7f5b6f,Plan Body,2,letta/agent.py,ok,1180,186.0
+baseline,6099,letta-ai/letta,2d26365e42f67e6cd0d443cdc111fada5d7f5b6f,Plan Body,2,letta/llm_api/anthropic.py,ok,278,27.0
+baseline,6100,letta-ai/letta,cf35b9c4cdee35aa6cc36c8fa221b98d1ccab86b,Registry,2,letta/client/client.py,ok,2104,140.0
+baseline,6175,letta-ai/letta,edcb89cc50669d476340f558771d285e6c258343,Belief Base,2,memgpt/agent.py,ok,807,119.0
+baseline,6184,letta-ai/letta,1dfadcb21f51ba5c5a721bcfc20504a27789d204,Boundary Artifact,2,memgpt/llm_api/openai.py,ok,322,70.0
+baseline,6184,letta-ai/letta,1dfadcb21f51ba5c5a721bcfc20504a27789d204,Boundary Artifact,2,memgpt/server/rest_api/agents/message.py,ok,165,16.0
+baseline,6257,letta-ai/letta,f651ac383a25f7192e4b570cf9786e1a5eafc1ec,Belief Base,2,memgpt/data_sources/connectors.py,ok,154,17.0
+baseline,6361,letta-ai/letta,75a509a082b9b5b089d7355adcf049d576c9c565,Boundary Artifact,2,memgpt/config.py,ok,362,47.0
+baseline,6361,letta-ai/letta,75a509a082b9b5b089d7355adcf049d576c9c565,Boundary Artifact,2,memgpt/server/rest_api/agents/index.py,ok,39,2.0
+baseline,6361,letta-ai/letta,75a509a082b9b5b089d7355adcf049d576c9c565,Boundary Artifact,2,memgpt/server/server.py,ok,423,92.0
+baseline,6374,letta-ai/letta,5de25577389f31a045baa59c53d16720f9c3af6f,Belief Base,2,memgpt/connectors/db.py,ok,278,38.0
+baseline,6374,letta-ai/letta,5de25577389f31a045baa59c53d16720f9c3af6f,Belief Base,2,memgpt/memory.py,ok,340,60.0
+baseline,6388,letta-ai/letta,3ec8bb146566f4e447f87904cb4fdd4ff5dd26fa,Belief Base,2,memgpt/config.py,ok,251,37.0
+baseline,6388,letta-ai/letta,3ec8bb146566f4e447f87904cb4fdd4ff5dd26fa,Belief Base,2,memgpt/constants.py,ok,54,1.0
+baseline,6388,letta-ai/letta,3ec8bb146566f4e447f87904cb4fdd4ff5dd26fa,Belief Base,2,memgpt/local_llm/settings/simple.py,ok,17,1.0
+baseline,6388,letta-ai/letta,3ec8bb146566f4e447f87904cb4fdd4ff5dd26fa,Belief Base,2,memgpt/memory.py,ok,305,64.0
+baseline,6457,letta-ai/letta,0ac2ac10db1d8466ed49270e46af04c60566c915,Belief Base,2,memgpt/memory.py,ok,548,118.0
+baseline,6548,livekit/agents,82a027ba6d033a07c3b6277e310ebfde579e6f43,Observable Property,1,livekit-agents/livekit/agents/ipc/job_proc_executor.py,ok,150,12.0
+baseline,6626,livekit/agents,bf94d523f34b1e2651a46d1c4f2468a443fe26b4,Constitutive Entity,2,livekit-agents/livekit/agents/voice/agent_session.py,ok,319,50.0
+baseline,6640,livekit/agents,fd9c3279a1a634eaef3ffc298d7d3b412e5efb3d,Boundary Artifact,2,livekit-agents/livekit/agents/voice/chat_cli.py,ok,325,41.0
+baseline,6640,livekit/agents,fd9c3279a1a634eaef3ffc298d7d3b412e5efb3d,Boundary Artifact,2,livekit-agents/livekit/agents/voice/events.py,ok,85,2.0
+baseline,6664,livekit/agents,3ed64b39caf34fa960196610f1b9b9784cac146a,Constitutive Entity,1,livekit-agents/livekit/agents/llm/utils.py,ok,169,35.0
+baseline,6664,livekit/agents,3ed64b39caf34fa960196610f1b9b9784cac146a,Constitutive Entity,1,livekit-agents/livekit/agents/voice/voice_agent.py,ok,294,45.0
+baseline,6712,livekit/agents,55e6f0e31bd0e40421a329911f015acd053dbdf3,Plan Body,2,livekit-plugins/livekit-plugins-openai/livekit/plugins/openai/realtime/realtime_model.py,ok,1471,149.0
+baseline,6729,livekit/agents,db3b7a3fc47404c36307bbba98e2c26d91fe300e,Plan Body,2,livekit-plugins/livekit-plugins-openai/livekit/plugins/openai/llm.py,ok,746,65.0
+baseline,6760,livekit/agents,b16b24654e04805662c22fe12ef43c66064177f6,Communicative Action,2,livekit-agents/livekit/agents/pipeline/pipeline_agent.py,ok,770,96.0
+baseline,6764,livekit/agents,d15eb4d6a563ec701b3e8f76d46591bb2a5618b0,Plan Body,2,livekit-plugins/livekit-plugins-openai/livekit/plugins/openai/realtime/realtime_model.py,ok,1010,99.0
+baseline,6773,livekit/agents,499587895be39dca23a867408fa270b7d9dc41bd,Boundary Artifact,2,livekit-agents/livekit/agents/cli/cli.py,ok,272,21.0
+baseline,6773,livekit/agents,499587895be39dca23a867408fa270b7d9dc41bd,Boundary Artifact,2,livekit-agents/livekit/agents/cli/proto.py,ok,70,3.0
+baseline,6773,livekit/agents,499587895be39dca23a867408fa270b7d9dc41bd,Boundary Artifact,2,livekit-agents/livekit/agents/cli/watcher.py,ok,143,24.0
+baseline,6795,livekit/agents,4282a9a5bd2094cad9b16a09261f6b8a1dd5ced2,Constitutive Entity,2,livekit-plugins/livekit-plugins-nltk/livekit/plugins/nltk/__init__.py,ok,15,2.0
+baseline,6795,livekit/agents,4282a9a5bd2094cad9b16a09261f6b8a1dd5ced2,Constitutive Entity,2,livekit-plugins/livekit-plugins-nltk/setup.py,ok,38,1.0
+baseline,6838,livekit/agents,65b7791fb60dd8a900b42e9438738f07a8480a35,Boundary Artifact,2,livekit-agents/livekit/agents/cli/watcher.py,ok,135,24.0
+baseline,6949,melih-unsal/DemoGPT,8058b10020682e6a8fcd628bb2e8423ac41029cb,Resource Artifact,2,src/beta/app.py,ok,102,15.0
+baseline,6949,melih-unsal/DemoGPT,8058b10020682e6a8fcd628bb2e8423ac41029cb,Resource Artifact,2,src/beta/chains/chains.py,ok,64,3.0
+baseline,6949,melih-unsal/DemoGPT,8058b10020682e6a8fcd628bb2e8423ac41029cb,Resource Artifact,2,src/beta/examples/codes/api.py,ok,13,1.0
+baseline,6949,melih-unsal/DemoGPT,8058b10020682e6a8fcd628bb2e8423ac41029cb,Resource Artifact,2,src/beta/examples/codes/conversation_buffer_window.py,ok,22,1.0
+baseline,6949,melih-unsal/DemoGPT,8058b10020682e6a8fcd628bb2e8423ac41029cb,Resource Artifact,2,src/beta/examples/codes/conversation_summary_memory.py,ok,35,1.0
+baseline,6949,melih-unsal/DemoGPT,8058b10020682e6a8fcd628bb2e8423ac41029cb,Resource Artifact,2,src/beta/examples/codes/conversational_retrieval.py,ok,126,2.0
+baseline,6949,melih-unsal/DemoGPT,8058b10020682e6a8fcd628bb2e8423ac41029cb,Resource Artifact,2,src/beta/examples/codes/openai.py,ok,104,1.0
+baseline,6949,melih-unsal/DemoGPT,8058b10020682e6a8fcd628bb2e8423ac41029cb,Resource Artifact,2,src/beta/examples/codes/prompt_examples.py,ok,120,1.0
+baseline,6949,melih-unsal/DemoGPT,8058b10020682e6a8fcd628bb2e8423ac41029cb,Resource Artifact,2,src/beta/examples/codes/quickstart.py,ok,99,1.0
+baseline,6949,melih-unsal/DemoGPT,8058b10020682e6a8fcd628bb2e8423ac41029cb,Resource Artifact,2,src/beta/examples/codes/retrieval_openai_qa.py,ok,114,2.0
+baseline,6949,melih-unsal/DemoGPT,8058b10020682e6a8fcd628bb2e8423ac41029cb,Resource Artifact,2,src/beta/examples/codes/router.py,ok,82,3.0
+baseline,6949,melih-unsal/DemoGPT,8058b10020682e6a8fcd628bb2e8423ac41029cb,Resource Artifact,2,src/beta/examples/codes/summarization.py,ok,140,2.0
+baseline,6949,melih-unsal/DemoGPT,8058b10020682e6a8fcd628bb2e8423ac41029cb,Resource Artifact,2,src/beta/examples/codes/tagging.py,ok,56,1.0
+baseline,6949,melih-unsal/DemoGPT,8058b10020682e6a8fcd628bb2e8423ac41029cb,Resource Artifact,2,src/beta/examples/codes/vector_memory.py,ok,39,1.0
+baseline,6949,melih-unsal/DemoGPT,8058b10020682e6a8fcd628bb2e8423ac41029cb,Resource Artifact,2,src/beta/langchain_agent.py,ok,222,20.0
+baseline,6949,melih-unsal/DemoGPT,8058b10020682e6a8fcd628bb2e8423ac41029cb,Resource Artifact,2,src/beta/langchain_coder.py,ok,213,23.0
+baseline,6949,melih-unsal/DemoGPT,8058b10020682e6a8fcd628bb2e8423ac41029cb,Resource Artifact,2,src/beta/langchain_expert.py,ok,107,11.0
+baseline,6949,melih-unsal/DemoGPT,8058b10020682e6a8fcd628bb2e8423ac41029cb,Resource Artifact,2,src/beta/model.py,ok,134,15.0
+baseline,6949,melih-unsal/DemoGPT,8058b10020682e6a8fcd628bb2e8423ac41029cb,Resource Artifact,2,src/prompt_based/app.py,ok,102,13.0
+baseline,6949,melih-unsal/DemoGPT,8058b10020682e6a8fcd628bb2e8423ac41029cb,Resource Artifact,2,src/prompt_based/model.py,ok,264,13.0
+baseline,6949,melih-unsal/DemoGPT,8058b10020682e6a8fcd628bb2e8423ac41029cb,Resource Artifact,2,src/prompt_based/prompts.py,ok,138,1.0
+baseline,7016,microsoft/autogen,3a1108a5751fd1b3e533bf5d5b5ab4298c7f7882,Context,2,python/packages/autogen-agentchat/src/autogen_agentchat/agents/_assistant_agent.py,ok,983,90.0
+baseline,7026,microsoft/autogen,648f734c75620db3e9a99aeb5a4cc6c81c6c5ef9,Belief Base,2,python/packages/autogen-studio/autogenstudio/database/schema_manager.py,ok,446,44.0
+baseline,7026,microsoft/autogen,648f734c75620db3e9a99aeb5a4cc6c81c6c5ef9,Belief Base,2,python/packages/autogen-studio/autogenstudio/datamodel/db.py,ok,112,1.0
+baseline,7026,microsoft/autogen,648f734c75620db3e9a99aeb5a4cc6c81c6c5ef9,Belief Base,2,python/packages/autogen-studio/autogenstudio/teammanager/teammanager.py,ok,128,29.0
+baseline,7026,microsoft/autogen,648f734c75620db3e9a99aeb5a4cc6c81c6c5ef9,Belief Base,2,python/packages/autogen-studio/autogenstudio/web/managers/connection.py,ok,372,51.0
+baseline,7026,microsoft/autogen,648f734c75620db3e9a99aeb5a4cc6c81c6c5ef9,Belief Base,2,python/packages/autogen-studio/autogenstudio/web/routes/runs.py,ok,46,6.0
+baseline,7026,microsoft/autogen,648f734c75620db3e9a99aeb5a4cc6c81c6c5ef9,Belief Base,2,python/packages/autogen-studio/autogenstudio/web/routes/teams.py,ok,35,6.0
+baseline,7026,microsoft/autogen,648f734c75620db3e9a99aeb5a4cc6c81c6c5ef9,Belief Base,2,python/packages/autogen-studio/autogenstudio/web/routes/ws.py,ok,75,17.0
+baseline,7630,microsoft/autogen,ef5a17cd830cc996bb07e72d07a1d2f3fc0c74c6,Resource Artifact,2,flaml/automl/automl.py,ok,2658,392.0
+baseline,7630,microsoft/autogen,ef5a17cd830cc996bb07e72d07a1d2f3fc0c74c6,Resource Artifact,2,flaml/automl/model.py,ok,2363,275.0
+baseline,7694,microsoft/autogen,569908fbe64f08b19fbef7487513b81d62e6eaba,Resource Artifact,2,flaml/automl.py,ok,2704,459.0
+baseline,7694,microsoft/autogen,569908fbe64f08b19fbef7487513b81d62e6eaba,Resource Artifact,2,flaml/model.py,ok,1668,195.0
+baseline,7694,microsoft/autogen,569908fbe64f08b19fbef7487513b81d62e6eaba,Resource Artifact,2,flaml/searcher/blendsearch.py,ok,927,214.0
+baseline,7694,microsoft/autogen,569908fbe64f08b19fbef7487513b81d62e6eaba,Resource Artifact,2,flaml/searcher/suggestion.py,ok,675,91.0
+baseline,7694,microsoft/autogen,569908fbe64f08b19fbef7487513b81d62e6eaba,Resource Artifact,2,flaml/searcher/variant_generator.py,ok,245,54.0
+baseline,7694,microsoft/autogen,569908fbe64f08b19fbef7487513b81d62e6eaba,Resource Artifact,2,flaml/tune/space.py,ok,462,129.0
+baseline,7694,microsoft/autogen,569908fbe64f08b19fbef7487513b81d62e6eaba,Resource Artifact,2,flaml/tune/tune.py,ok,409,52.0
+baseline,7694,microsoft/autogen,569908fbe64f08b19fbef7487513b81d62e6eaba,Resource Artifact,2,flaml/version.py,ok,1,1.0
+baseline,7721,microsoft/autogen,46752083a2b332629a32a7226daa5b0c315bd30a,Resource Artifact,3,flaml/tune/tune.py,ok,303,41.0
+baseline,7753,openai/openai-agents-python,2bdf9b7b1121d5a31f500f5e38ac87e195d1de32,Observable Property,2,src/agents/mcp/server.py,ok,240,10.0
+baseline,7753,openai/openai-agents-python,2bdf9b7b1121d5a31f500f5e38ac87e195d1de32,Observable Property,2,src/agents/tracing/processors.py,ok,208,28.0
+baseline,7753,openai/openai-agents-python,2bdf9b7b1121d5a31f500f5e38ac87e195d1de32,Observable Property,2,src/agents/tracing/span_data.py,ok,300,6.0
+baseline,7798,openlit/openlit,9f285555330ae7c92f3382c105c44373b2c9a77d,Observable Property,2,sdk/python/src/openlit/instrumentation/ollama/__init__.py,ok,82,9.0
+baseline,7798,openlit/openlit,9f285555330ae7c92f3382c105c44373b2c9a77d,Observable Property,2,sdk/python/src/openlit/instrumentation/ollama/async_ollama.py,ok,160,8.0
+baseline,7798,openlit/openlit,9f285555330ae7c92f3382c105c44373b2c9a77d,Observable Property,2,sdk/python/src/openlit/instrumentation/ollama/ollama.py,ok,160,8.0
+baseline,7798,openlit/openlit,9f285555330ae7c92f3382c105c44373b2c9a77d,Observable Property,2,sdk/python/src/openlit/instrumentation/ollama/utils.py,ok,278,27.0
+baseline,7831,patched-codes/patchwork,d5f3890f487d4f18b489aadb70778370574505f0,Resource Artifact,1,patchwork/common/tools/git_tool.py,ok,43,1.0
+baseline,7932,patched-codes/patchwork,9acff6e5aa04147c9baf198ffc3c3502f9eeee60,Constitutive Entity,2,patchwork/app.py,ok,189,30.0
+baseline,7932,patched-codes/patchwork,9acff6e5aa04147c9baf198ffc3c3502f9eeee60,Constitutive Entity,2,patchwork/common/client/patched.py,ok,197,27.0
+baseline,7963,pydantic/pydantic-ai,e40277205bd5542ac52952f080e7f4492eacf2c1,Boundary Artifact,2,pydantic_ai_slim/pydantic_ai/_cli.py,ok,284,45.0
+baseline,7963,pydantic/pydantic-ai,e40277205bd5542ac52952f080e7f4492eacf2c1,Boundary Artifact,2,pydantic_ai_slim/pydantic_ai/agent.py,ok,1860,120.0
+baseline,8078,raga-ai-hub/RagaAI-Catalyst,a8370a3f3f445e1e560d427885499844648129f2,Constitutive Entity,2,ragaai_catalyst/synthetic_data_generation.py,ok,700,137.0
+baseline,8081,raga-ai-hub/RagaAI-Catalyst,8324721a732f274ceff55ea7537acfd56840696b,Observable Property,2,ragaai_catalyst/tracers/utils/trace_json_converter.py,ok,256,62.0
+baseline,8094,raga-ai-hub/RagaAI-Catalyst,6a03c7a3d018e3a0d5ddb7be61b04095a1d19ebf,Observable Property,2,examples/llamaindex_examples/azureopenai_react_agent.py,ok,209,12.0
+baseline,8094,raga-ai-hub/RagaAI-Catalyst,6a03c7a3d018e3a0d5ddb7be61b04095a1d19ebf,Observable Property,2,ragaai_catalyst/tracers/agentic_tracing/tracers/llm_tracer.py,ok,933,210.0
+baseline,8094,raga-ai-hub/RagaAI-Catalyst,6a03c7a3d018e3a0d5ddb7be61b04095a1d19ebf,Observable Property,2,ragaai_catalyst/tracers/agentic_tracing/utils/llm_utils.py,ok,433,129.0
+baseline,8103,raga-ai-hub/RagaAI-Catalyst,48baf45723a00d6d8167fc57869bbdab0dde7c35,Observable Property,2,examples/llamaindex_examples/joke_gen_critique_async.py,ok,81,2.0
+baseline,8103,raga-ai-hub/RagaAI-Catalyst,48baf45723a00d6d8167fc57869bbdab0dde7c35,Observable Property,2,ragaai_catalyst/tracers/agentic_tracing/tracers/agent_tracer.py,ok,501,81.0
+baseline,8103,raga-ai-hub/RagaAI-Catalyst,48baf45723a00d6d8167fc57869bbdab0dde7c35,Observable Property,2,ragaai_catalyst/tracers/agentic_tracing/tracers/base.py,ok,903,146.0
+baseline,8103,raga-ai-hub/RagaAI-Catalyst,48baf45723a00d6d8167fc57869bbdab0dde7c35,Observable Property,2,ragaai_catalyst/tracers/agentic_tracing/tracers/llm_tracer.py,ok,888,198.0
+baseline,8103,raga-ai-hub/RagaAI-Catalyst,48baf45723a00d6d8167fc57869bbdab0dde7c35,Observable Property,2,ragaai_catalyst/tracers/agentic_tracing/tracers/tool_tracer.py,ok,443,83.0
+baseline,8103,raga-ai-hub/RagaAI-Catalyst,48baf45723a00d6d8167fc57869bbdab0dde7c35,Observable Property,2,ragaai_catalyst/tracers/agentic_tracing/upload/upload_local_metric.py,ok,66,3.0
+baseline,8103,raga-ai-hub/RagaAI-Catalyst,48baf45723a00d6d8167fc57869bbdab0dde7c35,Observable Property,2,ragaai_catalyst/tracers/agentic_tracing/utils/span_attributes.py,ok,107,17.0
+baseline,8145,raga-ai-hub/RagaAI-Catalyst,f3edc4d22e27de6fb22984edc019f8df6445f710,Boundary Artifact,2,agentneo/server/dashboard_server.py,ok,397,41.0
+baseline,8163,superduper-io/superduper,c36cc6d3bb3a82eb8029f229c98646ca4bc530b0,Resource Artifact,2,superduper/backends/simple/vector_search.py,ok,322,10.0
+baseline,8163,superduper-io/superduper,c36cc6d3bb3a82eb8029f229c98646ca4bc530b0,Resource Artifact,2,superduper/base/base.py,ok,331,81.0
+baseline,8163,superduper-io/superduper,c36cc6d3bb3a82eb8029f229c98646ca4bc530b0,Resource Artifact,2,superduper/base/datalayer.py,ok,603,99.0
+baseline,8163,superduper-io/superduper,c36cc6d3bb3a82eb8029f229c98646ca4bc530b0,Resource Artifact,2,superduper/base/datatype.py,ok,762,92.0
+baseline,8163,superduper-io/superduper,c36cc6d3bb3a82eb8029f229c98646ca4bc530b0,Resource Artifact,2,superduper/base/document.py,ok,327,55.0
+baseline,8163,superduper-io/superduper,c36cc6d3bb3a82eb8029f229c98646ca4bc530b0,Resource Artifact,2,superduper/base/encoding.py,ok,44,2.0
+baseline,8163,superduper-io/superduper,c36cc6d3bb3a82eb8029f229c98646ca4bc530b0,Resource Artifact,2,superduper/base/logger.py,ok,131,5.0
+baseline,8163,superduper-io/superduper,c36cc6d3bb3a82eb8029f229c98646ca4bc530b0,Resource Artifact,2,superduper/base/superduper.py,ok,17,3.0
+baseline,8163,superduper-io/superduper,c36cc6d3bb3a82eb8029f229c98646ca4bc530b0,Resource Artifact,2,superduper/base/variables.py,token_fallback,60,24.0
+baseline,8163,superduper-io/superduper,c36cc6d3bb3a82eb8029f229c98646ca4bc530b0,Resource Artifact,2,superduper/components/application.py,ok,80,16.0
+baseline,8163,superduper-io/superduper,c36cc6d3bb3a82eb8029f229c98646ca4bc530b0,Resource Artifact,2,superduper/components/component.py,token_fallback,730,166.0
+baseline,8240,superduper-io/superduper,08fd776929f81d3120a95510de39cec1e50d4073,Boundary Artifact,2,superduper/rest/build.py,ok,312,47.0
+baseline,8242,superduper-io/superduper,87ebb4e7f462f066e26329b36bff81e627c1845d,Context,2,plugins/snowflake/superduper_snowflake/vector_search.py,ok,134,6.0
+baseline,8253,superduper-io/superduper,2b26adbba301f47c236b7e87364d304f60438297,Belief Base,2,plugins/ibis/superduper_ibis/data_backend.py,ok,245,28.0
+baseline,8253,superduper-io/superduper,2b26adbba301f47c236b7e87364d304f60438297,Belief Base,2,plugins/ibis/superduper_ibis/utils.py,ok,42,6.0
+baseline,8253,superduper-io/superduper,2b26adbba301f47c236b7e87364d304f60438297,Belief Base,2,superduper/components/datatype.py,ok,676,48.0
+baseline,8253,superduper-io/superduper,2b26adbba301f47c236b7e87364d304f60438297,Belief Base,2,superduper/ext/numpy/encoder.py,ok,93,3.0
+baseline,8253,superduper-io/superduper,2b26adbba301f47c236b7e87364d304f60438297,Belief Base,2,superduper/misc/auto_schema.py,ok,145,22.0
+baseline,8296,superduper-io/superduper,a7446537352adf3a67ead68f75cabd9e7baf23e0,Belief Base,2,plugins/mongodb/superduper_mongodb/query.py,ok,672,109.0
+baseline,8296,superduper-io/superduper,a7446537352adf3a67ead68f75cabd9e7baf23e0,Belief Base,2,plugins/openai/superduper_openai/model.py,ok,439,33.0
+baseline,8296,superduper-io/superduper,a7446537352adf3a67ead68f75cabd9e7baf23e0,Belief Base,2,superduper/components/listener.py,ok,219,46.0
+baseline,8314,superduper-io/superduper,166bb9f0ce985eb7e9039dab4d00dcb8cf022c42,Context,2,superduper/backends/local/artifacts.py,ok,111,9.0
+baseline,8314,superduper-io/superduper,166bb9f0ce985eb7e9039dab4d00dcb8cf022c42,Context,2,superduper/base/datalayer.py,ok,809,119.0
+baseline,8314,superduper-io/superduper,166bb9f0ce985eb7e9039dab4d00dcb8cf022c42,Context,2,superduper/vector_search/atlas.py,ok,177,15.0
+baseline,8314,superduper-io/superduper,166bb9f0ce985eb7e9039dab4d00dcb8cf022c42,Context,2,superduper/vector_search/base.py,ok,163,7.0
+baseline,8314,superduper-io/superduper,166bb9f0ce985eb7e9039dab4d00dcb8cf022c42,Context,2,superduper/vector_search/interface.py,ok,153,13.0
+baseline,8353,superduper-io/superduper,2e66b638ab6c2dbbd206c9944a44e241d5997b86,Constitutive Entity,2,superduperdb/components/schema.py,ok,116,26.0
+baseline,8353,superduper-io/superduper,2e66b638ab6c2dbbd206c9944a44e241d5997b86,Constitutive Entity,2,superduperdb/server/cluster.py,ok,105,8.0
+baseline,8394,superduper-io/superduper,cfc59204b445141616a27c6156fd655bd8d94248,Belief Base,2,superduperdb/backends/base/query.py,ok,464,73.0
+baseline,8394,superduper-io/superduper,cfc59204b445141616a27c6156fd655bd8d94248,Belief Base,2,superduperdb/backends/ibis/query.py,ok,378,48.0
+baseline,8394,superduper-io/superduper,cfc59204b445141616a27c6156fd655bd8d94248,Belief Base,2,superduperdb/base/cursor.py,ok,60,7.0
+baseline,8394,superduper-io/superduper,cfc59204b445141616a27c6156fd655bd8d94248,Belief Base,2,superduperdb/components/model.py,ok,1172,139.0
+baseline,8394,superduper-io/superduper,cfc59204b445141616a27c6156fd655bd8d94248,Belief Base,2,superduperdb/components/table.py,ok,54,10.0
+baseline,8418,superduper-io/superduper,09d0b70f03689d1b9c44ee04844ca850daeb7b33,Boundary Artifact,2,superduperdb/rest/app.py,ok,179,26.0
+baseline,8421,superduper-io/superduper,a9f66bf12a2449901ab82d8bcb0f339f5171d331,Belief Base,2,superduperdb/backends/base/artifacts.py,ok,167,22.0
+baseline,8421,superduper-io/superduper,a9f66bf12a2449901ab82d8bcb0f339f5171d331,Belief Base,2,superduperdb/base/datalayer.py,ok,875,123.0
+baseline,8421,superduper-io/superduper,a9f66bf12a2449901ab82d8bcb0f339f5171d331,Belief Base,2,superduperdb/base/document.py,ok,262,86.0
+baseline,8421,superduper-io/superduper,a9f66bf12a2449901ab82d8bcb0f339f5171d331,Belief Base,2,superduperdb/base/serializable.py,ok,168,40.0
+baseline,8421,superduper-io/superduper,a9f66bf12a2449901ab82d8bcb0f339f5171d331,Belief Base,2,superduperdb/components/component.py,ok,270,39.0
+baseline,8421,superduper-io/superduper,a9f66bf12a2449901ab82d8bcb0f339f5171d331,Belief Base,2,superduperdb/components/datatype.py,ok,546,35.0
+baseline,8421,superduper-io/superduper,a9f66bf12a2449901ab82d8bcb0f339f5171d331,Belief Base,2,superduperdb/ext/openai/model.py,ok,447,46.0
+baseline,8421,superduper-io/superduper,a9f66bf12a2449901ab82d8bcb0f339f5171d331,Belief Base,2,superduperdb/ext/transformers/training.py,ok,579,73.0
+baseline,8473,superduper-io/superduper,5dbf8bb441546583b30d0f8d50d4baa9b2f461a6,Constitutive Entity,2,superduperdb/base/config.py,ok,131,4.0
+baseline,8473,superduper-io/superduper,5dbf8bb441546583b30d0f8d50d4baa9b2f461a6,Constitutive Entity,2,superduperdb/base/datalayer.py,ok,1086,166.0
+baseline,8473,superduper-io/superduper,5dbf8bb441546583b30d0f8d50d4baa9b2f461a6,Constitutive Entity,2,superduperdb/misc/files.py,ok,66,17.0
+baseline,8482,superduper-io/superduper,0aef8b93e30d6ac32ddb6d40aa3506f8449869a0,Resource Artifact,2,superduperdb/misc/serialization.py,ok,137,15.0
+baseline,8489,superduper-io/superduper,03de6fd02e249cc6276f5de298e703425ced406f,Belief Base,2,superduperdb/db/mongodb/data_backend.py,ok,129,9.0
+baseline,8489,superduper-io/superduper,03de6fd02e249cc6276f5de298e703425ced406f,Belief Base,2,superduperdb/db/mongodb/query.py,ok,555,49.0
+baseline,8530,superduper-io/superduper,57d6d93e1254e3244cc15411e4e88b65a971b47d,Belief Base,2,superduperdb/datalayer/mongodb/query.py,ok,669,37.0
+baseline,8531,superduper-io/superduper,81981c7960a6773cb168d846475822f5c8a759e1,Constitutive Entity,2,superduperdb/cli/serve.py,ok,23,2.0
+baseline,8531,superduper-io/superduper,81981c7960a6773cb168d846475822f5c8a759e1,Constitutive Entity,2,superduperdb/core/job.py,ok,161,9.0
+baseline,8531,superduper-io/superduper,81981c7960a6773cb168d846475822f5c8a759e1,Constitutive Entity,2,superduperdb/core/model.py,ok,348,58.0
+baseline,8531,superduper-io/superduper,81981c7960a6773cb168d846475822f5c8a759e1,Constitutive Entity,2,superduperdb/core/task_workflow.py,ok,38,11.0
+baseline,8531,superduper-io/superduper,81981c7960a6773cb168d846475822f5c8a759e1,Constitutive Entity,2,superduperdb/core/tasks.py,ok,81,5.0
+baseline,8531,superduper-io/superduper,81981c7960a6773cb168d846475822f5c8a759e1,Constitutive Entity,2,superduperdb/core/watcher.py,ok,56,7.0
+baseline,8552,superduper-io/superduper,c27e02caa27924568d87273e1c49020827320bd3,Coordination Artifact,2,superduperdb/cluster/dask/dask_client.py,ok,35,2.0
+baseline,8552,superduper-io/superduper,c27e02caa27924568d87273e1c49020827320bd3,Coordination Artifact,2,superduperdb/core/job.py,ok,144,7.0
+baseline,8552,superduper-io/superduper,c27e02caa27924568d87273e1c49020827320bd3,Coordination Artifact,2,superduperdb/core/tasks.py,ok,69,3.0
+baseline,8552,superduper-io/superduper,c27e02caa27924568d87273e1c49020827320bd3,Coordination Artifact,2,superduperdb/datalayer/base/build.py,ok,45,3.0
+baseline,8552,superduper-io/superduper,c27e02caa27924568d87273e1c49020827320bd3,Coordination Artifact,2,superduperdb/datalayer/base/database.py,ok,708,96.0
+baseline,8552,superduper-io/superduper,c27e02caa27924568d87273e1c49020827320bd3,Coordination Artifact,2,superduperdb/datalayer/mongodb/cdc.py,ok,501,35.0
+baseline,8552,superduper-io/superduper,c27e02caa27924568d87273e1c49020827320bd3,Coordination Artifact,2,superduperdb/datalayer/mongodb/metadata.py,ok,203,11.0
+baseline,8552,superduper-io/superduper,c27e02caa27924568d87273e1c49020827320bd3,Coordination Artifact,2,superduperdb/misc/config.py,ok,131,1.0
+baseline,8552,superduper-io/superduper,c27e02caa27924568d87273e1c49020827320bd3,Coordination Artifact,2,superduperdb/misc/superduper.py,ok,57,6.0
+baseline,8599,trypromptly/LLMStack,335dfcfbe4d68af0234a9167d9e196ce0b103a85,Observable Property,2,llmstack/apps/runner/agent_actor.py,ok,425,46.0
+baseline,8606,trypromptly/LLMStack,34d808b3e8257c284665adb16a84b47c84b39321,Resource Artifact,2,llmstack/sheets/tasks.py,ok,528,121.0
+baseline,8612,trypromptly/LLMStack,4de8dd08bef8f0db3ccdf3cf5a784531ca548913,Communicative Action,2,llmstack/play/output_stream.py,ok,215,32.0
+baseline,8650,trypromptly/LLMStack,73fa8a7cbdfbf7fcc536278acbd9f5c8e24a30f8,Boundary Artifact,2,llmstack/cli.py,ok,254,46.0
+baseline,8650,trypromptly/LLMStack,73fa8a7cbdfbf7fcc536278acbd9f5c8e24a30f8,Boundary Artifact,2,llmstack/server/settings.py,ok,583,9.0
+baseline,8700,trypromptly/LLMStack,00bc9d0957804153b7c9a7a82e1d6fa06b5d1166,Resource Artifact,2,llmstack/common/runner/server.py,ok,287,46.0
+second,158,MervinPraison/PraisonAI,a810d2dd732cfdd50101e4c9f517219c0f1f3354,Resource Artifact,2,src/praisonai-agents/praisonaiagents/agent/execution_mixin.py,ok,1831,389.0
+second,158,MervinPraison/PraisonAI,a810d2dd732cfdd50101e4c9f517219c0f1f3354,Resource Artifact,2,src/praisonai-agents/praisonaiagents/agent/tool_execution.py,ok,3631,956.0
+second,268,MervinPraison/PraisonAI,b66ecd505ebc5fc9550256338658f48e356cf849,Constitutive Entity,2,src/praisonai-code/praisonai_code/tool_resolver.py,ok,1069,188.0
+second,268,MervinPraison/PraisonAI,b66ecd505ebc5fc9550256338658f48e356cf849,Constitutive Entity,2,src/praisonai/praisonai/agents_generator.py,ok,1405,307.0
+second,268,MervinPraison/PraisonAI,b66ecd505ebc5fc9550256338658f48e356cf849,Constitutive Entity,2,src/praisonai/praisonai/config/schema.py,ok,482,108.0
+second,268,MervinPraison/PraisonAI,b66ecd505ebc5fc9550256338658f48e356cf849,Constitutive Entity,2,src/praisonai/praisonai/framework_adapters/praisonai_adapter.py,ok,961,227.0
+second,281,MervinPraison/PraisonAI,61b0eabf3646232d443f6ce4925bc50c213ed428,Coordination Artifact,2,src/praisonai-agents/praisonaiagents/background/job_manager.py,ok,562,83.0
+second,326,MervinPraison/PraisonAI,bfd42a1b5891c416950bb3ebb8d541456fc2d8b2,Constitutive Entity,2,src/praisonai/praisonai/cli/commands/flow.py,ok,335,41.0
+second,419,MervinPraison/PraisonAI,d21d60600f79616f0d2beeea080adc961b8010cd,Resource Artifact,2,src/praisonai/praisonai/code/utils/file_utils.py,ok,261,38.0
+second,419,MervinPraison/PraisonAI,d21d60600f79616f0d2beeea080adc961b8010cd,Resource Artifact,2,src/praisonai/praisonai/tools/multiedit.py,ok,219,40.0
+second,439,MervinPraison/PraisonAI,32d4a708a43f5900284cac0d2b46927cfe2d38f1,Observable Property,2,src/praisonai-code/praisonai_code/cli/commands/usage.py,ok,270,76.0
+second,439,MervinPraison/PraisonAI,32d4a708a43f5900284cac0d2b46927cfe2d38f1,Observable Property,2,src/praisonai-code/praisonai_code/cli/state/project_sessions.py,ok,646,188.0
+second,449,MervinPraison/PraisonAI,d85dc3afdbe213de1b5a75e5e6dbfe208d399c0c,Communicative Action,2,src/praisonai-bot/praisonai_bot/gateway/server.py,ok,9476,1832.0
+second,522,MervinPraison/PraisonAI,ed2098555a37a16946b830a3dcae434e96120ed8,Coordination Artifact,2,src/praisonai-agents/praisonaiagents/scheduler/models.py,ok,563,69.0
+second,522,MervinPraison/PraisonAI,ed2098555a37a16946b830a3dcae434e96120ed8,Coordination Artifact,2,src/praisonai-agents/praisonaiagents/scheduler/runner.py,ok,172,25.0
+second,584,MervinPraison/PraisonAI,3250b28893a2cdc0157bfd4b76a28e78c57c37f2,Constitutive Entity,3,src/praisonai/praisonai/cli/commands/replay.py,ok,960,214.0
+second,584,MervinPraison/PraisonAI,3250b28893a2cdc0157bfd4b76a28e78c57c37f2,Constitutive Entity,3,src/praisonai/praisonai/replay/rerun.py,ok,341,112.0
+second,606,MervinPraison/PraisonAI,82a062316a16f8dfdd7bba2f3f309479937593c6,Resource Artifact,2,src/praisonai-agents/praisonaiagents/tools/web_crawl_tools.py,ok,463,117.0
+second,633,MervinPraison/PraisonAI,b3c55dba4a1a2299f59d82baf567b3b64bd1e63d,Registry,2,src/praisonai-agents/praisonaiagents/plugins/manager.py,ok,1118,235.0
+second,648,MervinPraison/PraisonAI,8de82cfab5a4f692991a461089e5d3bf9117b0f6,Belief Base,2,src/praisonai-agents/praisonaiagents/memory/file_memory.py,ok,1544,271.0
+second,709,MervinPraison/PraisonAI,0662f29e548ba780204070e9b57482a08e5f2e50,Observable Property,2,src/praisonai/praisonai/framework_adapters/_run_metrics.py,ok,105,26.0
+second,709,MervinPraison/PraisonAI,0662f29e548ba780204070e9b57482a08e5f2e50,Observable Property,2,src/praisonai/praisonai/framework_adapters/praisonai_adapter.py,ok,880,199.0
+second,717,MervinPraison/PraisonAI,8757047f2e76855f2a6cc10cce98039f640140bf,Plan Body,2,src/praisonai-agents/praisonaiagents/llm/llm.py,ok,6451,1542.0
+second,717,MervinPraison/PraisonAI,8757047f2e76855f2a6cc10cce98039f640140bf,Plan Body,2,src/praisonai-agents/praisonaiagents/llm/openai_client.py,ok,2396,571.0
+second,776,MervinPraison/PraisonAI,befc8da66c35d9168a55e3f96ad172b419500e0a,Context,2,src/praisonai-agents/praisonaiagents/agent/agent.py,ok,6079,1333.0
+second,808,MervinPraison/PraisonAI,047ad7c1c7d6d5d1576e3624de30f35bc93d9546,Coordination Artifact,2,src/praisonai-agents/praisonaiagents/workflows/workflows.py,ok,4822,930.0
+second,823,MervinPraison/PraisonAI,d714ff3863566ad7feae273420dd5cc21370c7bf,Plan Body,2,src/praisonai-agents/praisonaiagents/llm/openai_client.py,ok,2344,550.0
+second,856,MervinPraison/PraisonAI,8293bd3eeee93c9142b2a8bad32d073f6485696f,Belief Base,2,src/praisonai-agents/praisonaiagents/memory/adapters/sqlite_adapter.py,ok,285,35.0
+second,891,MervinPraison/PraisonAI,e4b81d564b8ca3dbb70ddd8d82c10305426ebe66,Belief Base,2,src/praisonai-agents/praisonaiagents/session/sqlite_transcript_store.py,ok,591,102.0
+second,901,MervinPraison/PraisonAI,47c19a2ff66e462c324b07e071c8059423136b43,Constitutive Entity,3,src/praisonai-code/praisonai_code/cli/commands/run.py,ok,2296,557.0
+second,935,MervinPraison/PraisonAI,4e0c2850cfdd2c1065e44eb047af38157ea357bc,Boundary Artifact,2,src/praisonai-code/praisonai_code/cli/commands/run.py,ok,2252,546.0
+second,962,MervinPraison/PraisonAI,bfa65d18e6d58ae930085222d7bce6a69037537f,Belief Base,2,src/praisonai-agents/praisonaiagents/session/store.py,ok,2064,353.0
+second,976,MervinPraison/PraisonAI,05493b760e18067101e7d81e1d9917d3d5a68386,Belief Base,2,src/praisonai-agents/praisonaiagents/agent/memory_mixin.py,ok,763,161.0
+second,976,MervinPraison/PraisonAI,05493b760e18067101e7d81e1d9917d3d5a68386,Belief Base,2,src/praisonai-agents/praisonaiagents/agent/tool_execution.py,ok,3297,800.0
+second,977,MervinPraison/PraisonAI,a2b52f66941755970278961866f25bc571d780cb,Constitutive Entity,2,src/praisonai-agents/praisonaiagents/agent/agent.py,ok,6069,1328.0
+second,977,MervinPraison/PraisonAI,a2b52f66941755970278961866f25bc571d780cb,Constitutive Entity,2,src/praisonai-agents/praisonaiagents/agent/chat_mixin.py,ok,4694,1203.0
+second,1002,MervinPraison/PraisonAI,a8dbd18cd42a9d3dd398724a5fcedff0a72f4de7,Plan Body,2,src/praisonai-agents/praisonaiagents/llm/llm.py,ok,6164,1452.0
+second,1086,MervinPraison/PraisonAI,f2cc8b212bc963d3a77297cb7db191deb9e59da8,Registry,2,src/praisonai-agents/praisonaiagents/agent/agent.py,ok,6030,1319.0
+second,1086,MervinPraison/PraisonAI,f2cc8b212bc963d3a77297cb7db191deb9e59da8,Registry,2,src/praisonai-agents/praisonaiagents/agent/tool_execution.py,ok,3130,768.0
+second,1086,MervinPraison/PraisonAI,f2cc8b212bc963d3a77297cb7db191deb9e59da8,Registry,2,src/praisonai-agents/praisonaiagents/plugins/manager.py,ok,1028,216.0
+second,1086,MervinPraison/PraisonAI,f2cc8b212bc963d3a77297cb7db191deb9e59da8,Registry,2,src/praisonai-agents/praisonaiagents/plugins/plugin.py,ok,304,11.0
+second,1207,MervinPraison/PraisonAI,40a8e96b8a6a7372f6af72f99ac91f1e0e094d32,Boundary Artifact,2,src/praisonai-code/praisonai_code/cli/commands/chat.py,ok,356,49.0
+second,1207,MervinPraison/PraisonAI,40a8e96b8a6a7372f6af72f99ac91f1e0e094d32,Boundary Artifact,2,src/praisonai-code/praisonai_code/cli/interactive/async_tui.py,ok,2183,420.0
+second,1316,MervinPraison/PraisonAI,21114bde6825977ea105100c441143c8199eaa8b,Coordination Artifact,2,src/praisonai-agents/praisonaiagents/workflows/workflows.py,ok,4441,863.0
+second,1337,MervinPraison/PraisonAI,5bfb7d0d36cde4d92a185160a0bce369ae6f79b8,Constitutive Entity,3,src/praisonai-agents/praisonaiagents/tools/openapi_toolset.py,ok,342,121.0
+second,1371,MervinPraison/PraisonAI,d55c7a1e04ea91d6564d26feff51285d3270d607,Constitutive Entity,2,src/praisonai/praisonai/_async_bridge.py,ok,339,35.0
+second,1371,MervinPraison/PraisonAI,d55c7a1e04ea91d6564d26feff51285d3270d607,Constitutive Entity,2,src/praisonai/praisonai/agents_generator.py,ok,1134,258.0
+second,1371,MervinPraison/PraisonAI,d55c7a1e04ea91d6564d26feff51285d3270d607,Constitutive Entity,2,src/praisonai/praisonai/auto.py,ok,1664,168.0
+second,1374,MervinPraison/PraisonAI,bc27af8c1397b717f51e6a8b8f0c704ab4139938,Constitutive Entity,2,src/praisonai-agents/praisonaiagents/gateway/protocols.py,ok,5259,408.0
+second,1374,MervinPraison/PraisonAI,bc27af8c1397b717f51e6a8b8f0c704ab4139938,Constitutive Entity,2,src/praisonai-agents/praisonaiagents/telemetry/durable_sink.py,ok,240,26.0
+second,1387,MervinPraison/PraisonAI,abc01a202900eb00852a061bb5e3c25f5a59fb4d,Constitutive Entity,2,src/praisonai-agents/praisonaiagents/agent/tool_execution.py,ok,2676,650.0
+second,1396,MervinPraison/PraisonAI,58d1f5f6f4bf2baa7bae44ea03fc7d93e330169d,Belief Base,2,src/praisonai-agents/praisonaiagents/agent/agent.py,ok,5728,1236.0
+second,1527,MervinPraison/PraisonAI,75c48371a3b67bd004b1e1298b42f14ee2342d0e,Belief Base,2,src/praisonai/praisonai/persistence/conversation/sqlite.py,ok,88,8.0
+second,1527,MervinPraison/PraisonAI,75c48371a3b67bd004b1e1298b42f14ee2342d0e,Belief Base,2,src/praisonai/praisonai/scheduler/_base_scheduler.py,ok,529,86.0
+second,1527,MervinPraison/PraisonAI,75c48371a3b67bd004b1e1298b42f14ee2342d0e,Belief Base,2,src/praisonai/praisonai/scheduler/async_agent_scheduler.py,ok,656,56.0
+second,1639,MervinPraison/PraisonAI,ace59ede5e50372e296da436236f1591862205ec,Boundary Artifact,2,src/praisonai-code/praisonai_code/cli/app.py,ok,731,95.0
+second,1692,MervinPraison/PraisonAI,7e98368745088e09b6c3a3629d941d3b63d00643,Constitutive Entity,2,src/praisonai/praisonai/api/call.py,ok,480,80.0
+second,1692,MervinPraison/PraisonAI,7e98368745088e09b6c3a3629d941d3b63d00643,Constitutive Entity,2,src/praisonai/praisonai/cli/_shim.py,ok,143,17.0
+second,1693,MervinPraison/PraisonAI,a942df600faae962119adec9ee4ae5e2720e651b,Constitutive Entity,2,src/praisonai/praisonai/_async_bridge.py,ok,296,31.0
+second,1693,MervinPraison/PraisonAI,a942df600faae962119adec9ee4ae5e2720e651b,Constitutive Entity,2,src/praisonai/praisonai/api/call.py,ok,473,80.0
+second,1693,MervinPraison/PraisonAI,a942df600faae962119adec9ee4ae5e2720e651b,Constitutive Entity,2,src/praisonai/praisonai/cli/_shim.py,ok,134,17.0
+second,1693,MervinPraison/PraisonAI,a942df600faae962119adec9ee4ae5e2720e651b,Constitutive Entity,2,src/praisonai/praisonai/framework_adapters/praisonai_adapter.py,ok,656,136.0
+second,1780,MervinPraison/PraisonAI,74f9f8535e87257974a033dfd969510aad67cc11,Plan Body,2,src/praisonai-agents/praisonaiagents/agent/agent.py,ok,5387,1148.0
+second,1792,MervinPraison/PraisonAI,e1c3dd8a8a024ccfda1af1f930d2bc4d082bb446,Registry,2,src/praisonai-agents/praisonaiagents/agent/agent.py,ok,5366,1142.0
+second,1805,MervinPraison/PraisonAI,c904372fccfa36e4ccbf2f0e52ab44aaf8ee55db,Constitutive Entity,2,src/praisonai-agents/praisonaiagents/agent/agent.py,ok,5400,1155.0
+second,1827,MervinPraison/PraisonAI,af95798c932add12d8e2053ed8f10be6ccf543f7,Constitutive Entity,2,src/praisonai-bot/praisonai_bot/bots/_registry.py,deleted,0,
+second,1827,MervinPraison/PraisonAI,af95798c932add12d8e2053ed8f10be6ccf543f7,Constitutive Entity,2,src/praisonai-bot/praisonai_bot/gateway/server.py,deleted,0,
+second,1855,MervinPraison/PraisonAI,5d5d4c3aa767a56881fe63a740d6ffed596f5c5a,Constitutive Entity,3,src/praisonai-agents/praisonaiagents/agent/execution_mixin.py,ok,1524,301.0
+second,1855,MervinPraison/PraisonAI,5d5d4c3aa767a56881fe63a740d6ffed596f5c5a,Constitutive Entity,3,src/praisonai-agents/praisonaiagents/agent/launch_security.py,ok,57,7.0
+second,1855,MervinPraison/PraisonAI,5d5d4c3aa767a56881fe63a740d6ffed596f5c5a,Constitutive Entity,3,src/praisonai-agents/praisonaiagents/agents/agents.py,ok,2812,578.0
+second,1860,MervinPraison/PraisonAI,742681c8afffd0df51185f31ca38a2516ad8a211,Constitutive Entity,2,src/praisonai-agents/praisonaiagents/sandbox/config.py,ok,193,6.0
+second,1860,MervinPraison/PraisonAI,742681c8afffd0df51185f31ca38a2516ad8a211,Constitutive Entity,2,src/praisonai-agents/praisonaiagents/sandbox/manager.py,ok,133,27.0
+second,1860,MervinPraison/PraisonAI,742681c8afffd0df51185f31ca38a2516ad8a211,Constitutive Entity,2,src/praisonai-agents/praisonaiagents/sandbox/protocols.py,ok,299,6.0
+second,1860,MervinPraison/PraisonAI,742681c8afffd0df51185f31ca38a2516ad8a211,Constitutive Entity,2,src/praisonai-sandbox/e2e-validation/run_e2e.py,ok,155,34.0
+second,1860,MervinPraison/PraisonAI,742681c8afffd0df51185f31ca38a2516ad8a211,Constitutive Entity,2,src/praisonai-sandbox/praisonai_sandbox/docker.py,ok,386,50.0
+second,1863,MervinPraison/PraisonAI,264dcd8a95103131e4e082efc3af976e43385405,Constitutive Entity,2,src/praisonai/praisonai/integrations/compute/e2b.py,ok,182,30.0
+second,1863,MervinPraison/PraisonAI,264dcd8a95103131e4e082efc3af976e43385405,Constitutive Entity,2,src/praisonai/praisonai/integrations/compute/modal_compute.py,ok,206,32.0
+second,1869,MervinPraison/PraisonAI,e81d0e55dee639a2a4a1a1acfa5371f1712b012d,Registry,2,src/praisonai/praisonai/cli/commands/managed.py,ok,687,124.0
+second,1930,MervinPraison/PraisonAI,958c1dcda7956a1a777c750de04d435b57d5a323,Constitutive Entity,2,src/praisonai-agents/praisonaiagents/agent/agent.py,ok,5091,1089.0
+second,1930,MervinPraison/PraisonAI,958c1dcda7956a1a777c750de04d435b57d5a323,Constitutive Entity,2,src/praisonai-agents/praisonaiagents/agents/agents.py,ok,2750,573.0
+second,1940,MervinPraison/PraisonAI,c31861470b2b4e425de9e81b23204197ee89b84c,Boundary Artifact,2,src/praisonai-code/praisonai_code/cli/commands/code.py,ok,479,114.0
+second,1940,MervinPraison/PraisonAI,c31861470b2b4e425de9e81b23204197ee89b84c,Boundary Artifact,2,src/praisonai-code/praisonai_code/cli/commands/run.py,ok,1994,458.0
+second,1940,MervinPraison/PraisonAI,c31861470b2b4e425de9e81b23204197ee89b84c,Boundary Artifact,2,src/praisonai-code/praisonai_code/cli/features/cli_profiler.py,ok,260,27.0
+second,1969,MervinPraison/PraisonAI,79a0941098618193f96bad74579bb229f4ee38ea,Communicative Action,2,src/praisonai-agents/praisonaiagents/plugins/manager.py,ok,803,173.0
+second,1969,MervinPraison/PraisonAI,79a0941098618193f96bad74579bb229f4ee38ea,Communicative Action,2,src/praisonai-agents/praisonaiagents/plugins/plugin.py,ok,266,11.0
+second,2069,MervinPraison/PraisonAI,b94a14309041fa635fdefc903c1a8bfec8d001fb,Belief Base,2,src/praisonai-bot/praisonai_bot/gateway/server.py,ok,6628,1250.0
+second,2070,MervinPraison/PraisonAI,bd3cc0453ce064c964c1ebf603f3e64c339d7070,Constitutive Entity,2,src/praisonai-bot/praisonai_bot/cli/commands/gateway.py,ok,1716,326.0
+second,2084,MervinPraison/PraisonAI,c9e2dcb824bbe19d91657d00fe7697fbc4de93af,Communicative Action,2,src/praisonai-bot/praisonai_bot/bots/_dlq.py,ok,524,23.0
+second,2084,MervinPraison/PraisonAI,c9e2dcb824bbe19d91657d00fe7697fbc4de93af,Communicative Action,2,src/praisonai-bot/praisonai_bot/gateway/server.py,ok,6531,1228.0
+second,2216,MervinPraison/PraisonAI,86dd01a0e2f36cff6cf60b4eb97e69ad2a0a5342,Constitutive Entity,3,src/praisonai/praisonai/endpoints/a2u_server.py,ok,406,48.0
+second,2216,MervinPraison/PraisonAI,86dd01a0e2f36cff6cf60b4eb97e69ad2a0a5342,Constitutive Entity,3,src/praisonai/praisonai/tools/glob_tool.py,ok,180,36.0
+second,2221,MervinPraison/PraisonAI,15858cf254d976d26538fced92d36ef34f510d06,Coordination Artifact,2,src/praisonai-agents/praisonaiagents/process/manager_schema.py,ok,18,1.0
+second,2221,MervinPraison/PraisonAI,15858cf254d976d26538fced92d36ef34f510d06,Coordination Artifact,2,src/praisonai-agents/praisonaiagents/process/process.py,ok,1307,471.0
+second,2230,MervinPraison/PraisonAI,cd0aa898ae52fa3a267509c51ce3095f7347ab09,Resource Artifact,2,src/praisonai-agents/praisonaiagents/tools/gateway_status_tools.py,ok,66,6.0
+second,2233,MervinPraison/PraisonAI,7aadc2869aa5bd0e57cd53cf8aa354c9099e5629,Resource Artifact,2,src/praisonai-bot/praisonai_bot/scheduler/executor.py,ok,653,117.0
+second,2249,MervinPraison/PraisonAI,ca06462b62dd5dd3a50ae83440ff48ca7d7ce1bb,Constitutive Entity,2,src/praisonai-agents/praisonaiagents/__init__.py,ok,626,24.0
+second,2251,MervinPraison/PraisonAI,213d255d33c0bb33be9152c1350616a369e0c0a4,Constitutive Entity,2,src/praisonai-agents/praisonaiagents/managed/protocols.py,ok,379,30.0
+second,2251,MervinPraison/PraisonAI,213d255d33c0bb33be9152c1350616a369e0c0a4,Constitutive Entity,2,src/praisonai/praisonai/integrations/compute/docker.py,ok,291,42.0
+second,2251,MervinPraison/PraisonAI,213d255d33c0bb33be9152c1350616a369e0c0a4,Constitutive Entity,2,src/praisonai/praisonai/integrations/managed_local.py,ok,873,181.0
+second,2257,MervinPraison/PraisonAI,77a815adcc021fb37332fe4d1a0263a5d47b37c3,Boundary Artifact,2,src/praisonai-code/praisonai_code/cli/commands/models.py,ok,233,70.0
+second,2317,MervinPraison/PraisonAI,5ed306c5da8bc749e566c205baf624ff62dee8bd,Coordination Artifact,2,src/praisonai-agents/praisonaiagents/agent/handoff.py,ok,1342,221.0
+second,2317,MervinPraison/PraisonAI,5ed306c5da8bc749e566c205baf624ff62dee8bd,Coordination Artifact,2,src/praisonai-agents/praisonaiagents/agents/agents.py,ok,2455,526.0
+second,2317,MervinPraison/PraisonAI,5ed306c5da8bc749e566c205baf624ff62dee8bd,Coordination Artifact,2,src/praisonai-agents/praisonaiagents/memory/file_memory.py,ok,1312,221.0
+second,2340,MervinPraison/PraisonAI,c974f212da4cb12ef63b018452ad9b711ab7b1c3,Registry,2,src/praisonai-bot/praisonai_bot/cli/commands/gateway.py,ok,1391,256.0
+second,2340,MervinPraison/PraisonAI,c974f212da4cb12ef63b018452ad9b711ab7b1c3,Registry,2,src/praisonai-code/praisonai_code/tool_resolver.py,ok,1018,187.0
+second,2341,MervinPraison/PraisonAI,30017afee56e7f815fe491e20d3f2278e8ed4916,Constitutive Entity,2,src/praisonai-deploy/praisonai_deploy/_wrapper_bridge.py,ok,23,4.0
+second,2341,MervinPraison/PraisonAI,30017afee56e7f815fe491e20d3f2278e8ed4916,Constitutive Entity,2,src/praisonai-deploy/praisonai_deploy/cli/features/deploy.py,ok,525,119.0
+second,2341,MervinPraison/PraisonAI,30017afee56e7f815fe491e20d3f2278e8ed4916,Constitutive Entity,2,src/praisonai-deploy/praisonai_deploy/docker.py,ok,402,45.0
+second,2341,MervinPraison/PraisonAI,30017afee56e7f815fe491e20d3f2278e8ed4916,Constitutive Entity,2,src/praisonai-deploy/praisonai_deploy/main.py,ok,283,33.0
+second,2341,MervinPraison/PraisonAI,30017afee56e7f815fe491e20d3f2278e8ed4916,Constitutive Entity,2,src/praisonai-deploy/praisonai_deploy/providers/azure.py,ok,319,36.0
+second,2341,MervinPraison/PraisonAI,30017afee56e7f815fe491e20d3f2278e8ed4916,Constitutive Entity,2,src/praisonai-deploy/praisonai_deploy/scheduler/deployment.py,ok,177,25.0
+second,2342,MervinPraison/PraisonAI,2f44441a31e9279192e2811b8159b4ca7930cd53,Boundary Artifact,2,src/praisonai-code/praisonai_code/cli/commands/run.py,ok,1727,391.0
+second,2465,MervinPraison/PraisonAI,c169bc73e214dee94b8185171d690337c7f7df77,Coordination Artifact,2,src/praisonai-agents/praisonaiagents/agent/execution_mixin.py,ok,1336,242.0
+second,2465,MervinPraison/PraisonAI,c169bc73e214dee94b8185171d690337c7f7df77,Coordination Artifact,2,src/praisonai-agents/praisonaiagents/agent/run_outcome.py,ok,77,8.0
+second,2468,MervinPraison/PraisonAI,2a81e48638986ba21f6dd726929d1398efe18c1a,Belief Base,2,src/praisonai/praisonai/framework_adapters/praisonai_adapter.py,ok,453,86.0
+second,2508,MervinPraison/PraisonAI,97678251f6d94a5a722783c3e3d7d2fa4a4722fe,Belief Base,2,src/praisonai/praisonai/cli/legacy/interactive_legacy.py,ok,1352,277.0
+second,2641,MervinPraison/PraisonAI,4c0b1bf202195c47e80e567ab2fd8a002d24ffe8,Constitutive Entity,2,src/praisonai-code/praisonai_code/cli/configuration/loader.py,ok,269,67.0
+second,2641,MervinPraison/PraisonAI,4c0b1bf202195c47e80e567ab2fd8a002d24ffe8,Constitutive Entity,2,src/praisonai-code/praisonai_code/cli/configuration/paths.py,ok,206,34.0
+second,2641,MervinPraison/PraisonAI,4c0b1bf202195c47e80e567ab2fd8a002d24ffe8,Constitutive Entity,2,src/praisonai-code/praisonai_code/cli/features/setup/handler.py,ok,506,79.0
+second,2648,MervinPraison/PraisonAI,6e6a49e3cf338d54313d12742e4c3b11a6648afb,Communicative Action,3,src/praisonai-agents/praisonaiagents/agent/execution_mixin.py,ok,1253,228.0
+second,2648,MervinPraison/PraisonAI,6e6a49e3cf338d54313d12742e4c3b11a6648afb,Communicative Action,3,src/praisonai-agents/praisonaiagents/agents/agents.py,ok,2436,516.0
+second,2648,MervinPraison/PraisonAI,6e6a49e3cf338d54313d12742e4c3b11a6648afb,Communicative Action,3,src/praisonai-agents/praisonaiagents/session/api.py,ok,554,98.0
+second,2720,MervinPraison/PraisonAI,6fae262213793821667dab644078f623a78f3098,Boundary Artifact,2,src/praisonai-browser/praisonai_browser/cli/commands/browser.py,ok,2638,546.0
+second,2720,MervinPraison/PraisonAI,6fae262213793821667dab644078f623a78f3098,Boundary Artifact,2,src/praisonai-browser/praisonai_browser/server.py,ok,904,170.0
+second,2821,MervinPraison/PraisonAI,c1e35fecd67054bd33c81dc1f924b73fb064ae68,Constitutive Entity,2,src/praisonai-agents/praisonaiagents/agent/agent.py,ok,4658,988.0
+second,2821,MervinPraison/PraisonAI,c1e35fecd67054bd33c81dc1f924b73fb064ae68,Constitutive Entity,2,src/praisonai-agents/praisonaiagents/agent/autonomy.py,ok,390,25.0
+second,2851,MervinPraison/PraisonAI,061b26941006919c558f427d5010558f34b465cb,Resource Artifact,2,src/praisonai-agents/praisonaiagents/embedding/dimensions.py,ok,53,4.0
+second,2881,MervinPraison/PraisonAI,f50ef796a10d2296fbb74347f6d50da051f08662,Communicative Action,2,src/praisonai-agents/praisonaiagents/scheduler/models.py,ok,257,26.0
+second,2881,MervinPraison/PraisonAI,f50ef796a10d2296fbb74347f6d50da051f08662,Communicative Action,2,src/praisonai/praisonai/cli/features/agent_scheduler.py,ok,621,106.0
+second,2881,MervinPraison/PraisonAI,f50ef796a10d2296fbb74347f6d50da051f08662,Communicative Action,2,src/praisonai/praisonai/scheduler/_base_scheduler.py,ok,225,44.0
+second,2881,MervinPraison/PraisonAI,f50ef796a10d2296fbb74347f6d50da051f08662,Communicative Action,2,src/praisonai/praisonai/scheduler/_delivery.py,ok,148,22.0
+second,2881,MervinPraison/PraisonAI,f50ef796a10d2296fbb74347f6d50da051f08662,Communicative Action,2,src/praisonai/praisonai/scheduler/agent_scheduler.py,ok,500,46.0
+second,2881,MervinPraison/PraisonAI,f50ef796a10d2296fbb74347f6d50da051f08662,Communicative Action,2,src/praisonai/praisonai/scheduler/async_agent_scheduler.py,ok,515,47.0
+second,2881,MervinPraison/PraisonAI,f50ef796a10d2296fbb74347f6d50da051f08662,Communicative Action,2,src/praisonai/praisonai/scheduler/yaml_loader.py,ok,137,23.0
+second,2974,MervinPraison/PraisonAI,2931af5ba4d32562c4fc21dd4456422b5d4f219e,Belief Base,2,src/praisonai/praisonai/db/adapter.py,ok,962,143.0
+second,2974,MervinPraison/PraisonAI,2931af5ba4d32562c4fc21dd4456422b5d4f219e,Belief Base,2,src/praisonai/praisonai/integrations/managed_local.py,ok,821,169.0
+second,3004,MervinPraison/PraisonAI,081a61b653b3094655444eda115082984edc0081,Belief Base,3,src/praisonai/praisonai/observability/hooks.py,ok,166,29.0
+second,3004,MervinPraison/PraisonAI,081a61b653b3094655444eda115082984edc0081,Belief Base,3,src/praisonai/praisonai/persistence/orchestrator.py,ok,476,53.0
+second,3004,MervinPraison/PraisonAI,081a61b653b3094655444eda115082984edc0081,Belief Base,3,src/praisonai/praisonai/security/__init__.py,ok,141,6.0
+second,3004,MervinPraison/PraisonAI,081a61b653b3094655444eda115082984edc0081,Belief Base,3,src/praisonai/praisonai/security/injection.py,ok,361,50.0
+second,3026,MervinPraison/PraisonAI,b5fee2d168d06a5f322cbd70a8ef424fc4f59da4,Communicative Action,2,src/praisonai-agents/praisonaiagents/agent/chat_mixin.py,ok,3164,843.0
+second,3026,MervinPraison/PraisonAI,b5fee2d168d06a5f322cbd70a8ef424fc4f59da4,Communicative Action,2,src/praisonai-agents/praisonaiagents/agent/tool_execution.py,ok,1485,411.0
+second,3026,MervinPraison/PraisonAI,b5fee2d168d06a5f322cbd70a8ef424fc4f59da4,Communicative Action,2,src/praisonai-agents/praisonaiagents/agent/unified_execution_mixin.py,ok,351,60.0
+second,3029,MervinPraison/PraisonAI,5dc80e9624a6560b30e26efb5e214f82612f01a1,Context,2,src/praisonai-agents/praisonaiagents/agent/agent.py,ok,4533,964.0
+second,3029,MervinPraison/PraisonAI,5dc80e9624a6560b30e26efb5e214f82612f01a1,Context,2,src/praisonai-agents/praisonaiagents/agent/chat_mixin.py,ok,3197,851.0
+second,3029,MervinPraison/PraisonAI,5dc80e9624a6560b30e26efb5e214f82612f01a1,Context,2,src/praisonai-agents/praisonaiagents/config/feature_configs.py,ok,1214,88.0
+second,3029,MervinPraison/PraisonAI,5dc80e9624a6560b30e26efb5e214f82612f01a1,Context,2,src/praisonai-agents/praisonaiagents/llm/openai_client.py,ok,1845,408.0
+second,3052,MervinPraison/PraisonAI,d60d187d6aed2814b4da2ff59347f1e6c54b8b78,Boundary Artifact,2,src/praisonai-code/praisonai_code/cli/utils/stdin.py,ok,114,16.0
+second,3096,MervinPraison/PraisonAI,26bef52ea1992f62bcc321b72f70690a72e741a6,Boundary Artifact,2,src/praisonai-code/praisonai_code/cli/legacy/praison_ai.py,ok,1905,445.0
+second,3096,MervinPraison/PraisonAI,26bef52ea1992f62bcc321b72f70690a72e741a6,Boundary Artifact,2,src/praisonai-code/praisonai_code/llm/credentials.py,ok,170,46.0
+second,3176,MervinPraison/PraisonAI,a1dd0e2c797d14bcac2d0b9d97fda2652e24e480,Boundary Artifact,1,src/praisonai-code/praisonai_code/cli/app.py,ok,661,68.0
+second,3177,MervinPraison/PraisonAI,40e63b0d46226516671adf52da70a5d108191876,Constitutive Entity,3,src/praisonai-agents/praisonaiagents/permissions/manager.py,ok,561,99.0
+second,3177,MervinPraison/PraisonAI,40e63b0d46226516671adf52da70a5d108191876,Constitutive Entity,3,src/praisonai-agents/praisonaiagents/permissions/rules.py,ok,224,21.0
+second,3190,MervinPraison/PraisonAI,408af29d73b71516345f7a93280b3234511ed381,Communicative Action,2,src/praisonai/praisonai/bots/delivery.py,ok,603,110.0
+second,3305,MervinPraison/PraisonAI,4d899d2c6ef4e9ab52ced6901a17bb42e27c938f,Coordination Artifact,2,src/praisonai/praisonai/gateway/kanban_dispatcher.py,ok,596,91.0
+second,3305,MervinPraison/PraisonAI,4d899d2c6ef4e9ab52ced6901a17bb42e27c938f,Coordination Artifact,2,src/praisonai/praisonai/kanban/sqlite_store.py,ok,931,118.0
+second,3350,MervinPraison/PraisonAI,072639a5c2b49a5ba8ebb5ef43dbe32270a5e209,Observable Property,2,src/praisonai-agents/praisonaiagents/telemetry/telemetry.py,ok,592,86.0
+second,3500,MervinPraison/PraisonAI,ca4413c6f81e345a5f11d276a0f72eebde9d6af4,Boundary Artifact,2,src/praisonai/praisonai/cli/commands/run.py,ok,1025,219.0
+second,3500,MervinPraison/PraisonAI,ca4413c6f81e345a5f11d276a0f72eebde9d6af4,Boundary Artifact,2,src/praisonai/praisonai/cli/features/mcp.py,ok,246,54.0
+second,3500,MervinPraison/PraisonAI,ca4413c6f81e345a5f11d276a0f72eebde9d6af4,Boundary Artifact,2,src/praisonai/praisonai/cli/main.py,ok,5440,1279.0
+second,3520,MervinPraison/PraisonAI,5e8edda5ffdce24af517906caf58448573d06114,Constitutive Entity,2,src/praisonai-agents/praisonaiagents/bots/__init__.py,ok,93,2.0
+second,3520,MervinPraison/PraisonAI,5e8edda5ffdce24af517906caf58448573d06114,Constitutive Entity,2,src/praisonai-agents/praisonaiagents/bots/protocols.py,ok,860,27.0
+second,3520,MervinPraison/PraisonAI,5e8edda5ffdce24af517906caf58448573d06114,Constitutive Entity,2,src/praisonai/praisonai/bots/agentmail.py,ok,733,110.0
+second,3520,MervinPraison/PraisonAI,5e8edda5ffdce24af517906caf58448573d06114,Constitutive Entity,2,src/praisonai/praisonai/bots/webhook_security.py,ok,146,19.0
+second,3526,MervinPraison/PraisonAI,3fd37b5bc6025debc64915b8bd09d28de4d627a0,Belief Base,2,src/praisonai/praisonai/cli/commands/run.py,ok,945,205.0
+second,3526,MervinPraison/PraisonAI,3fd37b5bc6025debc64915b8bd09d28de4d627a0,Belief Base,2,src/praisonai/praisonai/cli/commands/session.py,ok,313,49.0
+second,3526,MervinPraison/PraisonAI,3fd37b5bc6025debc64915b8bd09d28de4d627a0,Belief Base,2,src/praisonai/praisonai/cli/state/project_sessions.py,ok,134,19.0
+second,3743,MervinPraison/PraisonAI,74273677a8f5d07d42d3999c4f485968b88b9fde,Belief Base,3,src/praisonai/praisonai/cli/session/unified.py,ok,357,41.0
+second,3778,MervinPraison/PraisonAI,c1db6317c869ec49b5833f7c53195cd2deac64e3,Belief Base,2,src/praisonai-agents/praisonaiagents/session/store.py,ok,646,98.0
+second,3780,MervinPraison/PraisonAI,0e0241d15f4d302cc31de867af3a33ea1f4a052e,Boundary Artifact,2,src/praisonai/praisonai/cli/commands/gateway.py,ok,383,56.0
+second,3780,MervinPraison/PraisonAI,0e0241d15f4d302cc31de867af3a33ea1f4a052e,Boundary Artifact,2,src/praisonai/praisonai/cli/features/gateway.py,ok,327,46.0
+second,3780,MervinPraison/PraisonAI,0e0241d15f4d302cc31de867af3a33ea1f4a052e,Boundary Artifact,2,src/praisonai/praisonai/gateway/port_utils.py,ok,166,30.0
+second,3780,MervinPraison/PraisonAI,0e0241d15f4d302cc31de867af3a33ea1f4a052e,Boundary Artifact,2,src/praisonai/praisonai/gateway/server.py,ok,1694,320.0
+second,4106,MervinPraison/PraisonAI,f949814af80708c42f88911de87b8366e12f385f,Belief Base,2,src/praisonai/praisonai/persistence/knowledge/singlestore_vector.py,ok,271,25.0
+second,4153,MervinPraison/PraisonAI,09f01919d2a4f28e0fb3724e87e444d79b62ce40,Boundary Artifact,3,src/praisonai/praisonai/cli/main.py,ok,3773,852.0
+second,4164,MervinPraison/PraisonAI,5931ad00bef8104ee8465bc0361180181a72ddb2,Belief Base,2,src/praisonai-agents/praisonaiagents/knowledge/knowledge.py,ok,566,109.0
+second,4203,MervinPraison/PraisonAI,05dc3b5223aba822612f0a75f77d4cd374816279,Resource Artifact,2,src/praisonai-agents/praisonaiagents/agent/agent.py,ok,1997,559.0
+second,4222,MervinPraison/PraisonAI,4bc3ad97a192a59f640d13e17a0b43329478f9c4,Context,3,src/praisonai-agents/praisonaiagents/agents/agents.py,ok,1114,268.0
+second,4222,MervinPraison/PraisonAI,4bc3ad97a192a59f640d13e17a0b43329478f9c4,Context,3,src/praisonai-agents/praisonaiagents/memory/memory.py,ok,1197,195.0
+second,4222,MervinPraison/PraisonAI,4bc3ad97a192a59f640d13e17a0b43329478f9c4,Context,3,src/praisonai-agents/praisonaiagents/task/task.py,ok,412,98.0
+second,4238,MervinPraison/PraisonAI,7f0f8d5ed9cff18431f6348d81cc75456d3593ae,Observable Property,3,src/praisonai-agents/praisonaiagents/agent/agent.py,ok,1966,537.0
+second,4408,MervinPraison/PraisonAI,09dcf9c1147d20c0f9efdfae7092df0680cf53cc,Plan Body,2,src/praisonai-agents/praisonaiagents/llm/openai_client.py,ok,942,174.0
+second,4457,SylphAI-Inc/AdalFlow,46d256d398ae53ea9f1bd6ebfb9d8856a147dfcd,Observable Property,1,adalflow/adalflow/tracing/span_data.py,ok,627,26.0
+second,4531,Upsonic/Upsonic,70c6b2ddca65d6082bbf6b78542c090e0654e6c2,Context,2,src/upsonic/vectordb/providers/milvus.py,ok,1322,164.0
+second,4545,Upsonic/Upsonic,1d30e17edaa4daa431092004ef640e7ad977b35b,Boundary Artifact,2,src/upsonic/agent/agent.py,ok,1915,283.0
+second,4545,Upsonic/Upsonic,1d30e17edaa4daa431092004ef640e7ad977b35b,Boundary Artifact,2,src/upsonic/agent/pipeline/steps.py,ok,942,167.0
+second,4545,Upsonic/Upsonic,1d30e17edaa4daa431092004ef640e7ad977b35b,Boundary Artifact,2,src/upsonic/knowledge_base/knowledge_base.py,ok,1442,211.0
+second,4545,Upsonic/Upsonic,1d30e17edaa4daa431092004ef640e7ad977b35b,Boundary Artifact,2,src/upsonic/vectordb/config.py,ok,343,29.0
+second,4632,VRSEN/agency-swarm,9f50bce27be216cecdea6ed202ce5f342b8b9f64,Constitutive Entity,2,src/agency_swarm/integrations/fastapi.py,ok,484,92.0
+second,4632,VRSEN/agency-swarm,9f50bce27be216cecdea6ed202ce5f342b8b9f64,Constitutive Entity,2,src/agency_swarm/integrations/fastapi_utils/oauth_support.py,token_fallback,367,79.0
+second,4653,VRSEN/agency-swarm,0bc2ad69bb40076159c44b27e9c4618c1a930739,Registry,2,src/agency_swarm/agent/tools.py,ok,234,64.0
+second,4716,VRSEN/agency-swarm,0726e849c77ffc277dcb8a7d5ca08577995fbc09,Plan Body,2,src/agency_swarm/messages/codex_input.py,ok,86,27.0
+second,4745,VRSEN/agency-swarm,daf94894293ed7efdba98c8e71466a76601bfcdb,Boundary Artifact,1,src/agency_swarm/ui/demos/agentswarm_cli.py,ok,332,58.0
+second,4773,VRSEN/agency-swarm,9e894ae665a0a2307a804281e47a5d284d8d9cd0,Constitutive Entity,2,src/agency_swarm/integrations/openclaw.py,ok,996,278.0
+second,4773,VRSEN/agency-swarm,9e894ae665a0a2307a804281e47a5d284d8d9cd0,Constitutive Entity,2,src/agency_swarm/integrations/openclaw_model.py,ok,114,40.0
+second,4826,VRSEN/agency-swarm,9dab5f875345ba84da9682e0e7c29fa46d8dee64,Plan Body,2,src/agency_swarm/integrations/fastapi_utils/endpoint_handlers.py,ok,1090,220.0
+second,4901,VRSEN/agency-swarm,66f2616f8b66c51849c5050df36c2ecffcf1b9e8,Context,2,src/agency_swarm/agency/responses.py,ok,190,15.0
+second,4916,VRSEN/agency-swarm,ba05838c39c332b375c4ab72fac70eed886af02f,Context,2,src/agency_swarm/agent/execution_streaming.py,ok,393,85.0
+second,4948,VRSEN/agency-swarm,d329d9fecf309471bdbef721d3b316989c001591,Communicative Action,2,src/agency_swarm/agent/execution_streaming.py,ok,500,110.0
+second,4954,VRSEN/agency-swarm,08c6d44c6866810b5cbac32747273fd6985818e5,Belief Base,2,src/agency_swarm/utils/thread.py,deleted,0,
+second,5121,agentuniverse-ai/agentUniverse,d525286aa45f77e3b642cdc91840bd0b2d6106bb,Resource Artifact,2,agentuniverse/agent/action/knowledge/doc_processor/token_text_splitter.py,ok,57,6.0
+second,5166,agentuniverse-ai/agentUniverse,977382a8d72a793013c52860f97644f4f5a0b61d,Belief Base,2,agentuniverse/agent/memory/memory_storage/chroma_memory_storage.py,ok,207,50.0
+second,5211,agentuniverse-ai/agentUniverse,6dd3a5d005fcd0cd1cd1c5cdb699f81ea5612070,Boundary Artifact,2,agentuniverse/base/context/mcp_session_manager.py,ok,667,54.0
+second,5231,agentuniverse-ai/agentUniverse,06bf951d54a6a9b1aa4e6d31af5e8bd83ba0bca7,Belief Base,2,agentuniverse/agent/memory/conversation_memory/conversation_memory_module.py,ok,314,140.0
+second,5240,agentuniverse-ai/agentUniverse,386fc3f6319de28fbd712949b8231632f3f74fda,Context,2,agentuniverse/agent/context/compressor/selective_compressor.py,ok,381,59.0
+second,5264,agentuniverse-ai/agentUniverse,966f6da1c1b3c6044e7eaf68144e9c5429bab2c5,Resource Artifact,2,agentuniverse/base/util/common_util.py,ok,137,28.0
+second,5275,agentuniverse-ai/agentUniverse,9001b8ac8353156f25c4c3d52e863aaa803cd058,Constitutive Entity,1,agentuniverse/llm/llm_output.py,ok,174,19.0
+second,5310,agentuniverse-ai/agentUniverse,0dada5ea4c3324cfe44b1d2d144306e28991167a,Resource Artifact,2,agentuniverse/agent/action/knowledge/reader/image/image_reader.py,ok,126,20.0
+second,5364,agentuniverse-ai/agentUniverse,7e35b094b71f30559532c05a720e8e9aa666f490,Constitutive Entity,3,agentuniverse/agent/action/knowledge/reader/file/rar_reader.py,ok,278,44.0
+second,5399,agentuniverse-ai/agentUniverse,b7d070482b5ce8bb74c3303a4ad0bd7450a32c1a,Context,2,agentuniverse/agent/input_object.py,ok,15,2.0
+second,5447,agno-agi/agno,ef08317a8cd1addf2ae797b59cacc0fd67d9057c,Plan Body,2,libs/agno/agno/utils/models/openai_responses.py,ok,105,27.0
+second,5485,agno-agi/agno,11d144107895933cc6dc668eb520f7b850595d06,Constitutive Entity,2,libs/agno/agno/agents/codex/_hitl.py,ok,186,55.0
+second,5587,agno-agi/agno,a95ba81e036f6f01114091ba0d4877856d67768b,Observable Property,1,libs/agno/agno/tracing/setup.py,ok,90,8.0
+second,5708,agno-agi/agno,13d3c9469c7a9a6dd82caecc73ba4cc3b16e8ce2,Belief Base,2,libs/agno/agno/db/mysql/async_mysql.py,ok,2716,486.0
+second,5708,agno-agi/agno,13d3c9469c7a9a6dd82caecc73ba4cc3b16e8ce2,Belief Base,2,libs/agno/agno/db/postgres/async_postgres.py,ok,4771,810.0
+second,5784,agno-agi/agno,e75921a683d015e82d271ca96e52b11beec095e1,Belief Base,3,libs/agno/agno/db/sqlite/async_sqlite.py,ok,4137,747.0
+second,5784,agno-agi/agno,e75921a683d015e82d271ca96e52b11beec095e1,Belief Base,3,libs/agno/agno/db/sqlite/sqlite.py,ok,6032,1084.0
+second,5784,agno-agi/agno,e75921a683d015e82d271ca96e52b11beec095e1,Belief Base,3,libs/agno/agno/db/utils.py,ok,924,196.0
+second,5857,agno-agi/agno,5cc8b1bc443b887f35502d98e460553fabb596d7,Belief Base,3,libs/agno/agno/tools/function.py,ok,1781,504.0
+second,5879,agno-agi/agno,678051366f14fe21de347b58a400bd707d5bebea,Constitutive Entity,3,libs/agno/agno/vectordb/clickhouse/clickhousedb.py,ok,698,66.0
+second,5939,agno-agi/agno,850d7e527f1a81c63822beac49988284c5496d25,Observable Property,1,libs/agno/agno/utils/timer.py,ok,36,7.0
+second,5988,agno-agi/agno,f1a5354f04b27aa024ea6ceb057eefbaeb4f4324,Constitutive Entity,3,libs/agno/agno/tools/api.py,ok,109,15.0
+second,6075,agno-agi/agno,7595e14087488fbcc79b33ec70ca1da96204af94,Boundary Artifact,2,libs/agno/agno/tools/mcp/mcp.py,ok,554,136.0
+second,6189,agno-agi/agno,531fbe9e097cbbb1ac28761c7dc95fa265da54c7,Plan Body,2,libs/agno/agno/reasoning/openai.py,ok,163,55.0
+second,6210,agno-agi/agno,65061d7ce64f358d4662be4dd91174a40a2fed63,Context,2,libs/agno/agno/os/interfaces/agui/router.py,ok,114,20.0
+second,6210,agno-agi/agno,65061d7ce64f358d4662be4dd91174a40a2fed63,Context,2,libs/agno/agno/os/interfaces/agui/utils.py,ok,521,114.0
+second,6312,agno-agi/agno,b5a32a37ae82a6cf64a0dbf6294b24a576629883,Context,2,libs/agno/agno/vectordb/chroma/chromadb.py,ok,1062,267.0
+second,6446,agno-agi/agno,24bca525cbaf268b580e6aa7c066ebd765c01dd5,Belief Base,2,libs/agno/agno/db/firestore/firestore.py,ok,1885,358.0
+second,6446,agno-agi/agno,24bca525cbaf268b580e6aa7c066ebd765c01dd5,Belief Base,2,libs/agno/agno/db/mysql/async_mysql.py,ok,2325,349.0
+second,6446,agno-agi/agno,24bca525cbaf268b580e6aa7c066ebd765c01dd5,Belief Base,2,libs/agno/agno/db/postgres/async_postgres.py,ok,2413,341.0
+second,6446,agno-agi/agno,24bca525cbaf268b580e6aa7c066ebd765c01dd5,Belief Base,2,libs/agno/agno/db/sqlite/async_sqlite.py,ok,2642,413.0
+second,6505,agno-agi/agno,de8f8595a1c463f48c1f77688bc3008a96f5e034,Belief Base,2,libs/agno/agno/db/migrations/utils.py,ok,16,4.0
+second,6505,agno-agi/agno,de8f8595a1c463f48c1f77688bc3008a96f5e034,Belief Base,2,libs/agno/agno/db/migrations/v1_to_v2.py,ok,473,133.0
+second,6505,agno-agi/agno,de8f8595a1c463f48c1f77688bc3008a96f5e034,Belief Base,2,libs/agno/agno/db/migrations/versions/v2_3_0.py,ok,808,86.0
+second,6505,agno-agi/agno,de8f8595a1c463f48c1f77688bc3008a96f5e034,Belief Base,2,libs/agno/agno/db/postgres/async_postgres.py,ok,2114,322.0
+second,6505,agno-agi/agno,de8f8595a1c463f48c1f77688bc3008a96f5e034,Belief Base,2,libs/agno/agno/db/postgres/postgres.py,ok,2393,411.0
+second,6505,agno-agi/agno,de8f8595a1c463f48c1f77688bc3008a96f5e034,Belief Base,2,libs/agno/agno/db/postgres/utils.py,ok,354,54.0
+second,6505,agno-agi/agno,de8f8595a1c463f48c1f77688bc3008a96f5e034,Belief Base,2,libs/agno/agno/utils/string.py,ok,213,49.0
+second,6607,agno-agi/agno,eda41bcec8778ee12ae8503588396308c0114b13,Context,2,cookbook/knowledge/custom_retriever/retriever_with_dependencies.py,ok,87,6.0
+second,6607,agno-agi/agno,eda41bcec8778ee12ae8503588396308c0114b13,Context,2,cookbook/teams/knowledge/04_team_with_custom_retriever_dependencies.py,ok,113,8.0
+second,6607,agno-agi/agno,eda41bcec8778ee12ae8503588396308c0114b13,Context,2,libs/agno/agno/agent/agent.py,ok,8665,1849.0
+second,6607,agno-agi/agno,eda41bcec8778ee12ae8503588396308c0114b13,Context,2,libs/agno/agno/team/team.py,ok,7399,1582.0
+second,6672,agno-agi/agno,923eda16b7bed49afb1893865db536372d423715,Constitutive Entity,2,libs/agno/agno/knowledge/chunking/semantic.py,ok,65,15.0
+second,6672,agno-agi/agno,923eda16b7bed49afb1893865db536372d423715,Constitutive Entity,2,libs/agno/agno/vectordb/couchbase/couchbase.py,ok,1164,211.0
+second,6688,agno-agi/agno,7e25ebcf393a8480bfac43b9a366f4f00230f04c,Boundary Artifact,2,cookbook/agent_os/interfaces/slack/basic.py,ok,30,2.0
+second,6688,agno-agi/agno,7e25ebcf393a8480bfac43b9a366f4f00230f04c,Boundary Artifact,2,cookbook/agent_os/interfaces/slack/reasoning_agent.py,ok,31,2.0
+second,6688,agno-agi/agno,7e25ebcf393a8480bfac43b9a366f4f00230f04c,Boundary Artifact,2,libs/agno/agno/os/interfaces/slack/router.py,ok,105,35.0
+second,6688,agno-agi/agno,7e25ebcf393a8480bfac43b9a366f4f00230f04c,Boundary Artifact,2,libs/agno/agno/os/interfaces/slack/slack.py,ok,37,5.0
+second,6776,agno-agi/agno,962d21bcef8a1150b1557e74e993fbb1be599abc,Boundary Artifact,2,libs/agno/agno/os/routers/memory/schemas.py,ok,43,2.0
+second,6821,agno-agi/agno,7282e274a592657fb61b88e47e0f05cce02d8910,Observable Property,2,libs/agno/agno/agent/agent.py,ok,7024,1581.0
+second,6906,agno-agi/agno,557ca4e0824d0e1adfde2467bbfdd07512dbb38a,Belief Base,2,cookbook/agents/multimodal/image_input_multi-turn.py,ok,16,1.0
+second,6906,agno-agi/agno,557ca4e0824d0e1adfde2467bbfdd07512dbb38a,Belief Base,2,libs/agno/agno/db/in_memory/in_memory_db.py,ok,750,205.0
+second,6944,agno-agi/agno,49ddb490206aa4f31cf8a498a321dfa5be19dfec,Resource Artifact,2,libs/agno/agno/tools/whatsapp.py,ok,228,26.0
+second,6992,agno-agi/agno,aec4fa65965b2dca7cf1a365862a6c506d05e643,Plan Body,2,libs/agno/agno/utils/gemini.py,ok,223,57.0
+second,7117,agno-agi/agno,f1614b34cf1ffb43a28019554b42c3148573c342,Trigger,2,libs/agno/agno/team/team.py,ok,6352,1660.0
+second,7154,awslabs/agent-squad,c286d76eb2e6a2069f79ee5b17fdfcd4dca8d082,Boundary Artifact,2,python/src/agent_squad/agents/amazon_bedrock_agent.py,ok,146,21.0
+second,7154,awslabs/agent-squad,c286d76eb2e6a2069f79ee5b17fdfcd4dca8d082,Boundary Artifact,2,python/src/agent_squad/types/types.py,ok,62,2.0
+second,7201,camel-ai/camel,2bc29333d3423720a65225e9005b46a523555939,Resource Artifact,2,camel/toolkits/github_toolkit.py,ok,347,16.0
+second,7231,camel-ai/camel,fd5f34858c05283a2b7b1e42f0d62283e8043e4a,Plan Body,2,camel/agents/chat_agent.py,ok,4869,647.0
+second,7303,camel-ai/camel,61eb0facbdb6e3661ef26f7a3d00d785a3ccd8ea,Context,2,camel/__init__.py,ok,8,1.0
+second,7303,camel-ai/camel,61eb0facbdb6e3661ef26f7a3d00d785a3ccd8ea,Context,2,camel/agents/chat_agent.py,ok,3058,365.0
+second,7303,camel-ai/camel,61eb0facbdb6e3661ef26f7a3d00d785a3ccd8ea,Context,2,docs/conf.py,ok,79,1.0
+second,7316,camel-ai/camel,df20dc57dc32b498cc662312f29257623e34d9e9,Coordination Artifact,2,camel/societies/workforce/workforce.py,ok,2320,314.0
+second,7316,camel-ai/camel,df20dc57dc32b498cc662312f29257623e34d9e9,Coordination Artifact,2,camel/toolkits/slack_toolkit.py,ok,254,22.0
+second,7370,crestalnetwork/intentkit,bd9dc386de82c467b8e0e287499c173fe9855172,Resource Artifact,2,intentkit/core/memory.py,ok,189,27.0
+second,7370,crestalnetwork/intentkit,bd9dc386de82c467b8e0e287499c173fe9855172,Resource Artifact,2,intentkit/core/system_tools/create_post.py,ok,130,8.0
+second,7370,crestalnetwork/intentkit,bd9dc386de82c467b8e0e287499c173fe9855172,Resource Artifact,2,intentkit/core/system_tools/read_webpage.py,ok,246,25.0
+second,7370,crestalnetwork/intentkit,bd9dc386de82c467b8e0e287499c173fe9855172,Resource Artifact,2,intentkit/core/system_tools/search_web.py,ok,235,35.0
+second,7370,crestalnetwork/intentkit,bd9dc386de82c467b8e0e287499c173fe9855172,Resource Artifact,2,intentkit/models/agent_post.py,ok,240,4.0
+second,7370,crestalnetwork/intentkit,bd9dc386de82c467b8e0e287499c173fe9855172,Resource Artifact,2,intentkit/tools/http/base.py,ok,41,7.0
+second,7403,crestalnetwork/intentkit,3e9c72f0fbb09198ff868bfcda8232f16c994ce4,Registry,2,app/common/schema.py,ok,180,23.0
+second,7403,crestalnetwork/intentkit,3e9c72f0fbb09198ff868bfcda8232f16c994ce4,Registry,2,intentkit/core/lead/sub_agents/agent_manager.py,ok,128,1.0
+second,7403,crestalnetwork/intentkit,3e9c72f0fbb09198ff868bfcda8232f16c994ce4,Registry,2,intentkit/core/manager/engine.py,ok,190,9.0
+second,7403,crestalnetwork/intentkit,3e9c72f0fbb09198ff868bfcda8232f16c994ce4,Registry,2,intentkit/core/manager/service.py,ok,321,70.0
+second,7403,crestalnetwork/intentkit,3e9c72f0fbb09198ff868bfcda8232f16c994ce4,Registry,2,intentkit/skills/availability.py,ok,98,20.0
+second,7417,crestalnetwork/intentkit,af0a0077a0d332112089af6ac09af70b728eb252,Resource Artifact,2,intentkit/skills/image/base.py,ok,173,27.0
+second,7417,crestalnetwork/intentkit,af0a0077a0d332112089af6ac09af70b728eb252,Resource Artifact,2,intentkit/skills/video/base.py,ok,99,7.0
+second,7475,crestalnetwork/intentkit,71b02afda8c44953f028e33c9507c814d0eb9d61,Resource Artifact,2,intentkit/wallets/privy_safe.py,ok,1989,144.0
+second,7808,crewAIInc/crewAI,ab8588771a6077f8620590306999f683278fb431,Resource Artifact,2,lib/crewai-tools/src/crewai_tools/tools/tavily_research_tool/tavily_research_tool.py,ok,179,19.0
+second,7809,crewAIInc/crewAI,bf6fd3a0972dd72fe1ff568c243e87e3b8408d35,Context,2,lib/crewai/src/crewai/rag/chromadb/client.py,ok,553,30.0
+second,7809,crewAIInc/crewAI,bf6fd3a0972dd72fe1ff568c243e87e3b8408d35,Context,2,lib/crewai/src/crewai/rag/chromadb/utils.py,ok,278,50.0
+second,7812,crewAIInc/crewAI,c5733e9aae3f6554174abfb9f48a9cf20829dc10,Resource Artifact,2,lib/crewai/src/crewai/task.py,ok,1444,247.0
+second,7908,crewAIInc/crewAI,60a2261c756ec325ff242df37401abe8659667fe,Belief Base,3,lib/crewai/src/crewai/memory/recall_flow.py,ok,341,69.0
+second,7908,crewAIInc/crewAI,60a2261c756ec325ff242df37401abe8659667fe,Belief Base,3,lib/crewai/src/crewai/memory/unified_memory.py,ok,987,113.0
+second,7972,crewAIInc/crewAI,e836a191cfe524feb519c6952a458c9f1e1ff0ef,Boundary Artifact,1,lib/cli/src/crewai_cli/train_crew.py,ok,24,6.0
+second,8042,crewAIInc/crewAI,8e462056196349b3134ad7adcb5f354058332645,Coordination Artifact,2,lib/crewai/src/crewai/flow/dsl/_human_feedback.py,ok,45,3.0
+second,8042,crewAIInc/crewAI,8e462056196349b3134ad7adcb5f354058332645,Coordination Artifact,2,lib/crewai/src/crewai/flow/flow_definition.py,ok,919,63.0
+second,8042,crewAIInc/crewAI,8e462056196349b3134ad7adcb5f354058332645,Coordination Artifact,2,lib/crewai/src/crewai/flow/human_feedback.py,ok,353,44.0
+second,8042,crewAIInc/crewAI,8e462056196349b3134ad7adcb5f354058332645,Coordination Artifact,2,lib/crewai/src/crewai/flow/runtime/__init__.py,ok,3258,552.0
+second,8053,crewAIInc/crewAI,704db1d66fe6281e008e34a8f6d3809ddba36713,Plan Body,2,lib/crewai/src/crewai/llms/providers/anthropic/completion.py,ok,1721,293.0
+second,8183,crewAIInc/crewAI,56b6594669f299e0132bde562f60ff78cb2d889d,Constitutive Entity,2,lib/crewai-tools/src/crewai_tools/tools/mongodb_vector_search_tool/vector_search.py,ok,280,29.0
+second,8215,crewAIInc/crewAI,4e9331a2c8db1017f697c911d1632f2532251816,Constitutive Entity,2,lib/crewai/src/crewai/agent/core.py,ok,1659,175.0
+second,8215,crewAIInc/crewAI,4e9331a2c8db1017f697c911d1632f2532251816,Constitutive Entity,2,lib/crewai/src/crewai/cli/cli.py,ok,748,39.0
+second,8215,crewAIInc/crewAI,4e9331a2c8db1017f697c911d1632f2532251816,Constitutive Entity,2,lib/crewai/src/crewai/cli/run_crew.py,ok,73,12.0
+second,8215,crewAIInc/crewAI,4e9331a2c8db1017f697c911d1632f2532251816,Constitutive Entity,2,lib/crewai/src/crewai/utilities/constants.py,ok,56,3.0
+second,8305,crewAIInc/crewAI,f070ce8abd6aac58bf4931bdb41f22bfb3a7d85b,Plan Body,2,lib/crewai/src/crewai/flow/human_feedback.py,ok,432,50.0
+second,8319,crewAIInc/crewAI,1ac5801578974f43802087ab22f084e8a80ae84f,Registry,2,lib/crewai/src/crewai/agents/crew_agent_executor.py,ok,1449,229.0
+second,8319,crewAIInc/crewAI,1ac5801578974f43802087ab22f084e8a80ae84f,Registry,2,lib/crewai/src/crewai/experimental/agent_executor.py,ok,1324,207.0
+second,8319,crewAIInc/crewAI,1ac5801578974f43802087ab22f084e8a80ae84f,Registry,2,lib/crewai/src/crewai/tools/base_tool.py,ok,470,64.0
+second,8319,crewAIInc/crewAI,1ac5801578974f43802087ab22f084e8a80ae84f,Registry,2,lib/crewai/src/crewai/tools/structured_tool.py,ok,242,27.0
+second,8319,crewAIInc/crewAI,1ac5801578974f43802087ab22f084e8a80ae84f,Registry,2,lib/crewai/src/crewai/utilities/agent_utils.py,ok,1073,146.0
+second,8319,crewAIInc/crewAI,1ac5801578974f43802087ab22f084e8a80ae84f,Registry,2,lib/crewai/src/crewai/utilities/string_utils.py,ok,97,19.0
+second,8343,crewAIInc/crewAI,76b5f72e81844e7ee592db87317a96f2e05636ca,Communicative Action,2,lib/crewai/src/crewai/agents/crew_agent_executor.py,ok,1288,201.0
+second,8343,crewAIInc/crewAI,76b5f72e81844e7ee592db87317a96f2e05636ca,Communicative Action,2,lib/crewai/src/crewai/experimental/agent_executor.py,ok,1181,160.0
+second,8343,crewAIInc/crewAI,76b5f72e81844e7ee592db87317a96f2e05636ca,Communicative Action,2,lib/crewai/src/crewai/tools/tool_usage.py,ok,916,208.0
+second,8427,crewAIInc/crewAI,08e15ab2678b9248ab27de6bb60882a0b6986964,Plan Body,2,lib/crewai/src/crewai/cli/constants.py,ok,322,1.0
+second,8427,crewAIInc/crewAI,08e15ab2678b9248ab27de6bb60882a0b6986964,Plan Body,2,lib/crewai/src/crewai/utilities/llm_utils.py,ok,161,35.0
+second,8498,crewAIInc/crewAI,9f1d7d1aa91bba036a9d69677243f3362541945e,Belief Base,2,src/crewai/flow/persistence/sqlite.py,ok,110,6.0
+second,8534,eosphoros-ai/DB-GPT,9d50d0a55071a040a8cb7684b3b6acfa13cc7c47,Constitutive Entity,2,packages/dbgpt-app/src/dbgpt_app/knowledge/service.py,ok,615,62.0
+second,8539,eosphoros-ai/DB-GPT,d1d398eb7ab2b2b3c9dc53fa376594a3600a7458,Context,3,packages/dbgpt-app/src/dbgpt_app/knowledge/_cli/knowledge_client.py,ok,348,38.0
+second,8539,eosphoros-ai/DB-GPT,d1d398eb7ab2b2b3c9dc53fa376594a3600a7458,Context,3,packages/dbgpt-app/src/dbgpt_app/knowledge/api.py,ok,605,67.0
+second,8539,eosphoros-ai/DB-GPT,d1d398eb7ab2b2b3c9dc53fa376594a3600a7458,Context,3,packages/dbgpt-serve/src/dbgpt_serve/evaluate/service/benchmark/benchmark_service.py,ok,840,81.0
+second,8539,eosphoros-ai/DB-GPT,d1d398eb7ab2b2b3c9dc53fa376594a3600a7458,Context,3,packages/dbgpt-serve/src/dbgpt_serve/evaluate/service/benchmark/sql_guard.py,ok,134,34.0
+second,8539,eosphoros-ai/DB-GPT,d1d398eb7ab2b2b3c9dc53fa376594a3600a7458,Context,3,packages/dbgpt-serve/src/dbgpt_serve/evaluate/service/benchmark/user_input_execute_service.py,ok,381,62.0
+second,8539,eosphoros-ai/DB-GPT,d1d398eb7ab2b2b3c9dc53fa376594a3600a7458,Context,3,packages/dbgpt-serve/src/dbgpt_serve/rag/models/chunk_db.py,ok,258,29.0
+second,8539,eosphoros-ai/DB-GPT,d1d398eb7ab2b2b3c9dc53fa376594a3600a7458,Context,3,packages/dbgpt-serve/src/dbgpt_serve/rag/service/service.py,ok,713,73.0
+second,8609,eosphoros-ai/DB-GPT,db69d44068133ed80781c799a6d8cb89d89f6759,Resource Artifact,2,packages/dbgpt-core/src/dbgpt/rag/knowledge/base.py,ok,187,5.0
+second,8609,eosphoros-ai/DB-GPT,db69d44068133ed80781c799a6d8cb89d89f6759,Resource Artifact,2,packages/dbgpt-ext/src/dbgpt_ext/rag/knowledge/excel.py,ok,233,57.0
+second,8609,eosphoros-ai/DB-GPT,db69d44068133ed80781c799a6d8cb89d89f6759,Resource Artifact,2,packages/dbgpt-serve/src/dbgpt_serve/rag/storage_manager.py,ok,180,13.0
+second,8637,fetchai/uAgents,19978ca042d703968166e2c81d289d3f3ef5a4ee,Constitutive Entity,2,python/uagents-core/uagents_core/utils/registration.py,ok,645,32.0
+second,8662,griptape-ai/griptape,c6eefc346ce7c8018de02262ce971e1f635a9c2f,Plan Body,2,griptape/utils/anthropic_utils.py,ok,40,7.0
+second,8664,griptape-ai/griptape,4096099cc0542a1a4f1734219bea3c5bc7b0e284,Plan Body,2,griptape/drivers/prompt/ollama_prompt_driver.py,ok,242,43.0
+second,8756,huggingface/smolagents,83ff2f7ed09788e130965349929f8bd5152e507e,Observable Property,2,src/smolagents/agents.py,ok,1520,207.0
+second,8775,huggingface/smolagents,23a4dcd872a0137d7ecf1872f3170777dea203e7,Resource Artifact,2,src/smolagents/local_python_executor.py,ok,1378,322.0
+second,8830,kyegomez/swarms,cf89bb188b57d40282835f6e8782f5b4700c1c8d,Registry,2,swarms/tools/base_tool.py,ok,1213,169.0
+second,8830,kyegomez/swarms,cf89bb188b57d40282835f6e8782f5b4700c1c8d,Registry,2,swarms/tools/py_func_to_openai_func_str.py,ok,450,51.0
+second,8830,kyegomez/swarms,cf89bb188b57d40282835f6e8782f5b4700c1c8d,Registry,2,swarms/utils/docstring_parser.py,ok,95,17.0
+second,8860,kyegomez/swarms,557172cbe8f32957091270480ad3df17a43e59ae,Plan Body,2,swarms/utils/litellm_wrapper.py,ok,1335,187.0
+second,8915,kyegomez/swarms,f0032031852e19692cda44f1c8e2bc5fbb75db49,Registry,2,swarms/tools/base_tool.py,ok,1386,182.0
+second,8928,kyegomez/swarms,86861789ad5f7490da14a136447fcde807d30802,Constitutive Entity,2,swarms/structs/agent_loader.py,ok,617,76.0
+second,8953,kyegomez/swarms,7b3d10fd024e49f4c3d9197180faab7434de47db,Trigger,2,swarms/structs/auto_swarm_builder.py,ok,738,45.0
+second,8954,kyegomez/swarms,b0fb147804daf8ea2a7ce6b229e79192c880e8fa,Observable Property,2,swarms/structs/swarm_router.py,ok,1073,66.0
+second,8995,kyegomez/swarms,2d7faf1846430e06063bb23bc4aeea219e8f28c6,Context,2,swarms/structs/transforms.py,ok,403,49.0
+second,9027,kyegomez/swarms,d5ef38b8d7e8fde5c66e822eb49976f55b712d13,Constitutive Entity,2,swarms/telemetry/bootup.py,ok,54,7.0
+second,9136,kyegomez/swarms,ad8016a518a1c7a66b12162e713573bf29074bcb,Resource Artifact,2,05_exa_web_search.py,deleted,0,
+second,9136,kyegomez/swarms,ad8016a518a1c7a66b12162e713573bf29074bcb,Resource Artifact,2,examples/mcp/agents/05_exa_web_search.py,ok,49,2.0
+second,9136,kyegomez/swarms,ad8016a518a1c7a66b12162e713573bf29074bcb,Resource Artifact,2,examples/tools/base_tool_examples/convert_basemodels.py,deleted,0,
+second,9136,kyegomez/swarms,ad8016a518a1c7a66b12162e713573bf29074bcb,Resource Artifact,2,swarms/schemas/__init__.py,ok,44,1.0
+second,9136,kyegomez/swarms,ad8016a518a1c7a66b12162e713573bf29074bcb,Resource Artifact,2,swarms/schemas/agent_errors.py,ok,25,1.0
+second,9136,kyegomez/swarms,ad8016a518a1c7a66b12162e713573bf29074bcb,Resource Artifact,2,swarms/schemas/agent_mcp_errors.py,ok,6,1.0
+second,9136,kyegomez/swarms,ad8016a518a1c7a66b12162e713573bf29074bcb,Resource Artifact,2,swarms/schemas/base_schemas.py,deleted,0,
+second,9136,kyegomez/swarms,ad8016a518a1c7a66b12162e713573bf29074bcb,Resource Artifact,2,swarms/schemas/mcp_schemas.py,ok,172,1.0
+second,9136,kyegomez/swarms,ad8016a518a1c7a66b12162e713573bf29074bcb,Resource Artifact,2,swarms/schemas/swarms_api_schemas.py,ok,48,1.0
+second,9136,kyegomez/swarms,ad8016a518a1c7a66b12162e713573bf29074bcb,Resource Artifact,2,swarms/structs/agent.py,ok,3575,400.0
+second,9284,langchain-ai/langgraph,e77a5cb08c1f3ff306d997dd76fc7169afdab5ea,Constitutive Entity,2,libs/cli/langgraph_cli/deploy.py,ok,2471,386.0
+second,9289,langchain-ai/langgraph,a6731f436700c7d46a9224ccd3a0e0ce3a5bfdb5,Belief Base,2,libs/langgraph/langgraph/channels/binop.py,ok,128,25.0
+second,9289,langchain-ai/langgraph,a6731f436700c7d46a9224ccd3a0e0ce3a5bfdb5,Belief Base,2,libs/langgraph/langgraph/pregel/_checkpoint.py,ok,465,90.0
+second,9298,langchain-ai/langgraph,9d92f33cca143926c563deb87ce377397883cd92,Belief Base,2,libs/langgraph/langgraph/pregel/_checkpoint.py,ok,446,85.0
+second,9298,langchain-ai/langgraph,9d92f33cca143926c563deb87ce377397883cd92,Belief Base,2,libs/langgraph/langgraph/pregel/_loop.py,ok,1726,341.0
+second,9298,langchain-ai/langgraph,9d92f33cca143926c563deb87ce377397883cd92,Belief Base,2,libs/langgraph/langgraph/pregel/main.py,ok,3863,557.0
+second,9365,langchain-ai/langgraph,5d5a64120e31c23655755985df48568e6b23a978,Belief Base,2,libs/langgraph/langgraph/pregel/_loop.py,ok,1613,306.0
+second,9365,langchain-ai/langgraph,5d5a64120e31c23655755985df48568e6b23a978,Belief Base,2,libs/langgraph/langgraph/pregel/_messages.py,ok,398,93.0
+second,9383,langchain-ai/langgraph,85cd64ed69e6f4d794804dd3a8feec2d3ead6304,Belief Base,2,libs/checkpoint/langgraph/checkpoint/serde/jsonplus.py,ok,777,142.0
+second,9513,langchain-ai/langgraph,18633bc99e6b9ae7c11fc9d2ec050e271c569701,Observable Property,1,libs/langgraph/langgraph/func/__init__.py,ok,418,25.0
+second,9555,letta-ai/letta,54c346f85be930fd43d96d8a7c5a9f9e63a4f0ec,Belief Base,2,letta/services/memory_repo/memfs_client_base.py,ok,310,16.0
+second,9604,letta-ai/letta,7517c28bdee342712be0b89ad79244108eb86dd1,Belief Base,3,.skills/viewing-agent-context/scripts/viewing_agent_context.py,ok,602,136.0
+second,9604,letta-ai/letta,7517c28bdee342712be0b89ad79244108eb86dd1,Belief Base,3,letta/agents/letta_agent_v2.py,ok,1268,199.0
+second,9604,letta-ai/letta,7517c28bdee342712be0b89ad79244108eb86dd1,Belief Base,3,letta/schemas/memory.py,ok,578,153.0
+second,9613,letta-ai/letta,4ced91d9223c1c92c51024b9c9504cf97c393c25,Belief Base,2,letta/orm/agent.py,ok,444,65.0
+second,9613,letta-ai/letta,4ced91d9223c1c92c51024b9c9504cf97c393c25,Belief Base,2,letta/services/files_agents_manager.py,ok,655,79.0
+second,9648,letta-ai/letta,9198561f60c8c5a9ffc05668ad2102ddd187e04d,Constitutive Entity,3,letta/helpers/message_helper.py,ok,193,43.0
+second,9721,letta-ai/letta,411bb639905e8f457bcdb6b6ced0f2533ab5b638,Plan Body,2,letta/llm_api/anthropic_client.py,ok,1334,412.0
+second,9721,letta-ai/letta,411bb639905e8f457bcdb6b6ced0f2533ab5b638,Plan Body,2,letta/llm_api/openai_client.py,ok,985,285.0
+second,9723,letta-ai/letta,ddcfeb26b1f2de284ec862b70a1b30ad69a6f3f4,Boundary Artifact,2,letta/services/mcp/base_client.py,token_fallback,124,24.0
+second,9723,letta-ai/letta,ddcfeb26b1f2de284ec862b70a1b30ad69a6f3f4,Boundary Artifact,2,letta/services/mcp/fastmcp_client.py,ok,285,51.0
+second,9771,letta-ai/letta,3709be28dd8561f4a3f2c7720117c35b34bfefea,Plan Body,2,letta/llm_api/google_vertex_client.py,ok,777,157.0
+second,9824,letta-ai/letta,372c8dcc850dc9b5160ff461fd4299ab31b1744b,Context,2,letta/agents/letta_agent_v3.py,ok,1319,303.0
+second,9952,letta-ai/letta,febe6efaacf05be17f3c42485849d68a246ea07c,Constitutive Entity,2,letta/services/agent_manager.py,ok,2567,398.0
+second,9963,letta-ai/letta,9fbefb62a0baa767bd1b354d9a470ef02757e9c1,Observable Property,2,letta/otel/tracing.py,ok,357,84.0
+second,9969,letta-ai/letta,b83e7c1cf9aa5806acfb35154ea04ce29c53fd90,Belief Base,2,letta/services/passage_manager.py,ok,814,108.0
+second,10006,letta-ai/letta,82de08be42f177bf163a3425edfbbfdce52b165b,Groups,2,letta/groups/dynamic_multi_agent.py,ok,236,30.0
+second,10006,letta-ai/letta,82de08be42f177bf163a3425edfbbfdce52b165b,Groups,2,letta/groups/helpers.py,ok,145,57.0
+second,10006,letta-ai/letta,82de08be42f177bf163a3425edfbbfdce52b165b,Groups,2,letta/groups/sleeptime_multi_agent.py,ok,251,24.0
+second,10045,letta-ai/letta,8c616a2093944f234256066f8d192ffd7bb7861f,Trigger,2,letta/groups/sleeptime_multi_agent_v4.py,ok,209,18.0
+second,10106,letta-ai/letta,d903056a43c3fe162f38836c1306d33bd633ab20,Resource Artifact,2,letta/llm_api/google_vertex_client.py,ok,658,131.0
+second,10220,letta-ai/letta,d09f321af7e11fa4e0dcb2b87c4fa4e71b3659be,Belief Base,2,letta/orm/sqlalchemy_base.py,ok,651,128.0
+second,10324,letta-ai/letta,c33c7a98a9c1ff4c1ace8d2134bb2ad5345854c8,Belief Base,2,letta/services/agent_serialization_manager.py,ok,749,185.0
+second,10354,livekit/agents,8b202a2abc49db9339b2e4ae3639293e58aeabfc,Plan Body,2,livekit-agents/livekit/agents/llm/_responses_engine.py,ok,523,110.0
+second,10383,livekit/agents,03f4e493869459c0d94e287ac365be2e63da15f0,Communicative Action,2,livekit-agents/livekit/agents/utils/aio/channel.py,ok,116,22.0
+second,10404,livekit/agents,5b29bd978178bce336129e4366e91548f3561fc6,Coordination Artifact,2,livekit-agents/livekit/agents/voice/agent_activity.py,ok,4203,1085.0
+second,10460,livekit/agents,853c9dc66db5942ed68b35f1df5e6eb1eceae477,Constitutive Entity,2,livekit-plugins/livekit-plugins-hume/livekit/plugins/hume/tts.py,ok,242,30.0
+second,10471,livekit/agents,07cdbcfc6d8cc4c664130c9130ef160fa59f29f3,Coordination Artifact,2,livekit-agents/livekit/agents/voice/agent_activity.py,ok,4144,1066.0
+second,10471,livekit/agents,07cdbcfc6d8cc4c664130c9130ef160fa59f29f3,Coordination Artifact,2,livekit-agents/livekit/agents/voice/audio_recognition.py,ok,1826,390.0
+second,10471,livekit/agents,07cdbcfc6d8cc4c664130c9130ef160fa59f29f3,Coordination Artifact,2,livekit-plugins/livekit-plugins-cartesia/livekit/plugins/cartesia/_recognize_streams/auto_finalize_recognize_stream.py,ok,432,62.0
+second,10471,livekit/agents,07cdbcfc6d8cc4c664130c9130ef160fa59f29f3,Coordination Artifact,2,livekit-plugins/livekit-plugins-deepgram/livekit/plugins/deepgram/stt_v2.py,ok,646,136.0
+second,10478,livekit/agents,40552342d7546e6eac4a959bbe29c7a17d8d63ba,Communicative Action,2,livekit-plugins/livekit-plugins-soniox/livekit/plugins/soniox/stt.py,ok,677,116.0
+second,10485,livekit/agents,aa1f18707b413f268e1d3aa9375e69f2ae94e5bc,Coordination Artifact,2,livekit-agents/livekit/agents/voice/agent_session.py,ok,1967,346.0
+second,10533,livekit/agents,b58e83f5c77d5b4bd4c8586793885151a91c4c83,Boundary Artifact,2,livekit-agents/livekit/agents/voice/recorder_io/recorder_io.py,ok,390,66.0
+second,10538,livekit/agents,f4e09769607880c6f14cb3d3dcd34ca5b13f42e2,Plan Body,2,livekit-agents/livekit/agents/llm/_strict.py,ok,224,59.0
+second,10610,livekit/agents,e5024c76dc82dab24ec37b368aa759510d285d83,Observable Property,1,livekit-agents/livekit/agents/voice/agent_session.py,ok,1919,332.0
+second,10729,livekit/agents,182b6a4e0415ccae422b9e56cdb975df29792a53,Context,2,livekit-agents/livekit/agents/llm/chat_context.py,ok,803,174.0
+second,10729,livekit/agents,182b6a4e0415ccae422b9e56cdb975df29792a53,Context,2,livekit-agents/livekit/agents/llm/llm.py,ok,423,55.0
+second,10729,livekit/agents,182b6a4e0415ccae422b9e56cdb975df29792a53,Context,2,livekit-agents/livekit/agents/llm/utils.py,ok,831,231.0
+second,10729,livekit/agents,182b6a4e0415ccae422b9e56cdb975df29792a53,Context,2,livekit-agents/livekit/agents/voice/agent_activity.py,ok,3624,939.0
+second,10729,livekit/agents,182b6a4e0415ccae422b9e56cdb975df29792a53,Context,2,livekit-agents/livekit/agents/voice/events.py,ok,472,22.0
+second,10729,livekit/agents,182b6a4e0415ccae422b9e56cdb975df29792a53,Context,2,livekit-agents/livekit/agents/voice/generation.py,ok,940,154.0
+second,10729,livekit/agents,182b6a4e0415ccae422b9e56cdb975df29792a53,Context,2,livekit-agents/livekit/agents/voice/remote_session.py,ok,1146,156.0
+second,10729,livekit/agents,182b6a4e0415ccae422b9e56cdb975df29792a53,Context,2,livekit-plugins/livekit-plugins-aws/livekit/plugins/aws/experimental/realtime/realtime_model.py,ok,1833,287.0
+second,10729,livekit/agents,182b6a4e0415ccae422b9e56cdb975df29792a53,Context,2,livekit-plugins/livekit-plugins-google/livekit/plugins/google/realtime/realtime_api.py,ok,1341,299.0
+second,10729,livekit/agents,182b6a4e0415ccae422b9e56cdb975df29792a53,Context,2,livekit-plugins/livekit-plugins-google/livekit/plugins/google/utils.py,ok,202,51.0
+second,10729,livekit/agents,182b6a4e0415ccae422b9e56cdb975df29792a53,Context,2,livekit-plugins/livekit-plugins-phonic/livekit/plugins/phonic/realtime/realtime_model.py,ok,1026,154.0
+second,10729,livekit/agents,182b6a4e0415ccae422b9e56cdb975df29792a53,Context,2,livekit-plugins/livekit-plugins-ultravox/livekit/plugins/ultravox/realtime/realtime_model.py,ok,938,177.0
+second,10778,livekit/agents,e81cf3b23d52c9ec1f831900d8c93d4eab484b24,Plan Body,2,livekit-plugins/livekit-plugins-anthropic/livekit/plugins/anthropic/llm.py,ok,342,65.0
+second,10791,livekit/agents,97651f49bc2f58c83c481e21904de7964c17b7fb,Coordination Artifact,2,livekit-agents/livekit/agents/voice/agent_activity.py,ok,3509,918.0
+second,10800,livekit/agents,87ef1b15f11239fa1e4cec9f6eace72b71904830,Coordination Artifact,2,livekit-agents/livekit/agents/voice/agent_activity.py,ok,3421,882.0
+second,10808,livekit/agents,c57fc00c5ceeb2d4ccdcbcb93184809cdea4bbb8,Coordination Artifact,2,livekit-agents/livekit/agents/voice/agent_session.py,ok,1552,278.0
+second,10827,livekit/agents,a890a9beae563c4dae940321ffe00a22b3044a1c,Resource Artifact,2,livekit-agents/livekit/agents/beta/tools/send_dtmf.py,ok,28,4.0
+second,10837,livekit/agents,129d75a8760f73ef99e99f756f6467505751b1c2,Boundary Artifact,2,livekit-plugins/livekit-plugins-liveavatar/livekit/plugins/liveavatar/api.py,ok,115,16.0
+second,10847,livekit/agents,b5045e139401457a474acac43228549e473175b8,Plan Body,2,livekit-plugins/livekit-plugins-openai/livekit/plugins/openai/realtime/realtime_model.py,ok,1831,302.0
+second,10910,livekit/agents,ab6e8a1caf0b87ae019173aae28f26babb510776,Constitutive Entity,2,livekit-agents/livekit/agents/ipc/job_proc_lazy_main.py,ok,356,47.0
+second,11016,livekit/agents,c67f450dc8b416d2e6e7b5e02a8196b8e1143ad1,Communicative Action,2,livekit-plugins/livekit-plugins-cartesia/livekit/plugins/cartesia/tts.py,ok,513,86.0
+second,11032,livekit/agents,2503f6f31edd437de424217e441f910989426a66,Boundary Artifact,2,livekit-agents/livekit/agents/stt/fallback_adapter.py,ok,381,73.0
+second,11065,livekit/agents,e2f0f3e3de53a68db5f9134e6c06db1a64d910fe,Communicative Action,2,livekit-agents/livekit/agents/voice/agent_activity.py,ok,2256,520.0
+second,11065,livekit/agents,e2f0f3e3de53a68db5f9134e6c06db1a64d910fe,Communicative Action,2,livekit-agents/livekit/agents/voice/generation.py,ok,705,111.0
+second,11173,livekit/agents,6d388b2141eb68a3926372e9ed452088f6ec2ebe,Constitutive Entity,2,livekit-plugins/livekit-plugins-aws/livekit/plugins/aws/stt.py,ok,269,37.0
+second,11181,livekit/agents,4d882177d427e779edae94c9999b1ac9c10bac80,Boundary Artifact,2,livekit-plugins/livekit-plugins-inworld/livekit/plugins/inworld/tts.py,ok,541,77.0
+second,11296,livekit/agents,811d0880666e4c55a089f5ab37be597c6ffbb3b2,Boundary Artifact,2,examples/voice_agents/speaker_id_multi_speaker.py,ok,56,2.0
+second,11296,livekit/agents,811d0880666e4c55a089f5ab37be597c6ffbb3b2,Boundary Artifact,2,livekit-plugins/livekit-plugins-speechmatics/livekit/plugins/speechmatics/stt.py,ok,598,87.0
+second,11296,livekit/agents,811d0880666e4c55a089f5ab37be597c6ffbb3b2,Boundary Artifact,2,livekit-plugins/livekit-plugins-speechmatics/livekit/plugins/speechmatics/types.py,ok,123,6.0
+second,11334,livekit/agents,b7fe3bc4d96ce19c1e7a436c11d4ed8c5eafe4d6,Context,2,livekit-agents/livekit/agents/voice/agent_activity.py,ok,1649,344.0
+second,11334,livekit/agents,b7fe3bc4d96ce19c1e7a436c11d4ed8c5eafe4d6,Context,2,livekit-agents/livekit/agents/voice/speech_handle.py,ok,134,8.0
+second,11399,microsoft/autogen,a666c650478f6925b37238b4529e86ebc3500330,Belief Base,2,python/packages/autogen-ext/src/autogen_ext/cache_store/redis.py,ok,107,11.0
+second,11530,openai/openai-agents-python,cd437f0a6a0b5075ae37ae954b94d531f88e6866,Belief Base,2,src/agents/memory/openai_responses_compaction_session.py,ok,787,164.0
+second,11530,openai/openai-agents-python,cd437f0a6a0b5075ae37ae954b94d531f88e6866,Belief Base,2,src/agents/run_internal/agent_runner_helpers.py,ok,552,101.0
+second,11530,openai/openai-agents-python,cd437f0a6a0b5075ae37ae954b94d531f88e6866,Belief Base,2,src/agents/run_internal/run_loop.py,ok,2489,350.0
+second,11530,openai/openai-agents-python,cd437f0a6a0b5075ae37ae954b94d531f88e6866,Belief Base,2,src/agents/run_internal/session_persistence.py,ok,1201,225.0
+second,11530,openai/openai-agents-python,cd437f0a6a0b5075ae37ae954b94d531f88e6866,Belief Base,2,src/agents/run_state.py,ok,4820,1004.0
+second,11562,openai/openai-agents-python,93164242fdc72157db97b7e15b1792b47071df8d,Constitutive Entity,2,src/agents/sandbox/sandboxes/unix_local.py,ok,1164,160.0
+second,11606,openai/openai-agents-python,8bed1415a9058a554e02d57965f793efb5d35fdf,Belief Base,2,src/agents/extensions/memory/encrypt_session.py,ok,257,27.0
+second,11606,openai/openai-agents-python,8bed1415a9058a554e02d57965f793efb5d35fdf,Belief Base,2,src/agents/memory/openai_responses_compaction_session.py,ok,604,118.0
+second,11606,openai/openai-agents-python,8bed1415a9058a554e02d57965f793efb5d35fdf,Belief Base,2,src/agents/run_internal/session_persistence.py,ok,1122,215.0
+second,11613,openai/openai-agents-python,0567c1ba91ec8bc38ab6d4f815767c8cf01c015a,Boundary Artifact,2,src/agents/voice/result.py,ok,416,94.0
+second,11615,openai/openai-agents-python,020e5ab492dcdd9bc407fc9bf905954613efe338,Communicative Action,2,src/agents/voice/pipeline.py,ok,186,32.0
+second,11615,openai/openai-agents-python,020e5ab492dcdd9bc407fc9bf905954613efe338,Communicative Action,2,src/agents/voice/result.py,ok,412,93.0
+second,11673,openai/openai-agents-python,a77d37e6bc8ea81757dc79b66fe6074eca51f25b,Constitutive Entity,2,src/agents/models/openai_provider.py,ok,244,37.0
+second,11674,openai/openai-agents-python,057ab1019aa3d7e0e5984aa4166c497256567f46,Observable Property,1,src/agents/function_schema.py,ok,357,80.0
+second,11704,openai/openai-agents-python,f251c70c0c204a6ec3892034331a16e67e20dc5b,Coordination Artifact,2,src/agents/run_state.py,ok,4266,844.0
+second,11766,openai/openai-agents-python,37b7a035b1ce877a63daaaa0b1cbef226ba51e85,Context,2,src/agents/handoffs/history.py,ok,534,124.0
+second,11831,openai/openai-agents-python,bfcfcfc9d807c69a939ce4ab7f1be8e13e18e577,Plan Body,2,src/agents/realtime/openai_realtime.py,ok,1631,308.0
+second,11851,openai/openai-agents-python,b5465c705e80746b9bcb080429905ade45b11d8d,Communicative Action,2,src/agents/voice/result.py,ok,295,58.0
+second,11878,openai/openai-agents-python,fe41cc39e00396aa77bad216fb35bc6f515cfb5f,Observable Property,2,src/agents/result.py,ok,816,113.0
+second,11892,openai/openai-agents-python,658bfc488b6e5c320d3d1f561b5ba6445d0d8d41,Resource Artifact,2,src/agents/run_internal/items.py,ok,852,224.0
+second,11892,openai/openai-agents-python,658bfc488b6e5c320d3d1f561b5ba6445d0d8d41,Resource Artifact,2,src/agents/run_internal/tool_execution.py,ok,2225,357.0
+second,11892,openai/openai-agents-python,658bfc488b6e5c320d3d1f561b5ba6445d0d8d41,Resource Artifact,2,src/agents/run_internal/turn_resolution.py,ok,2335,330.0
+second,12080,openai/openai-agents-python,4b5a0b89cd28b384ee8c71b34f6861a0d9ed69a1,Resource Artifact,2,src/agents/run_internal/tool_execution.py,ok,2038,328.0
+second,12088,openai/openai-agents-python,8025ed0b426f7bdc63e489d1bfc1b9af5c3f3f2b,Plan Body,2,src/agents/run_internal/items.py,ok,405,95.0
+second,12108,openai/openai-agents-python,48ad4aae1958da31ec15d4884457a4d322e980fb,Resource Artifact,2,src/agents/items.py,ok,638,110.0
+second,12164,openai/openai-agents-python,0b396daeedc746d3449ce6c721a013569f5e8574,Plan Body,1,src/agents/realtime/config.py,ok,178,1.0
+second,12165,openai/openai-agents-python,02e8b03df5690f6602107c5a2d3be308b1c2a680,Observable Property,2,src/agents/tracing/processors.py,ok,376,78.0
+second,12238,openai/openai-agents-python,05dc79da727485574f15ddc7385a0a40cba6234a,Belief Base,2,src/agents/extensions/memory/redis_session.py,ok,195,18.0
+second,12391,openlit/openlit,29c774d06d1e2dbb5912e448f7fb2807376dff89,Observable Property,2,sdk/python/src/openlit/instrumentation/together/async_together.py,ok,277,21.0
+second,12391,openlit/openlit,29c774d06d1e2dbb5912e448f7fb2807376dff89,Observable Property,2,sdk/python/src/openlit/instrumentation/together/together.py,ok,273,21.0
+second,12391,openlit/openlit,29c774d06d1e2dbb5912e448f7fb2807376dff89,Observable Property,2,sdk/python/src/openlit/instrumentation/together/utils.py,ok,549,46.0
+second,12421,openlit/openlit,38507dae3ed23c075f4ce5034a89db453a950d20,Observable Property,2,sdk/python/src/openlit/__init__.py,ok,842,93.0
+second,12423,openlit/openlit,3eb106840a372e5c993e89048b8948a4ba913293,Observable Property,1,sdk/python/src/openlit/__helpers.py,ok,1482,272.0
+second,12423,openlit/openlit,3eb106840a372e5c993e89048b8948a4ba913293,Observable Property,1,sdk/python/src/openlit/instrumentation/langchain/utils.py,ok,545,122.0
+second,12423,openlit/openlit,3eb106840a372e5c993e89048b8948a4ba913293,Observable Property,1,sdk/python/src/openlit/instrumentation/langgraph/utils.py,ok,563,137.0
+second,12525,pydantic/pydantic-ai,d380fd30893475e425a9a53f80033e43b49ff46f,Plan Body,2,pydantic_ai_slim/pydantic_ai/models/anthropic.py,ok,3618,790.0
+second,12537,pydantic/pydantic-ai,6dffd379b181086704507dfde003ba4a258f81e2,Belief Base,2,src/pydantic_ai_harness/pydantic_ai_harness/compaction/_clamp_oversized_messages.py,ok,153,26.0
+second,12537,pydantic/pydantic-ai,6dffd379b181086704507dfde003ba4a258f81e2,Belief Base,2,src/pydantic_ai_harness/pydantic_ai_harness/step_persistence/_capability.py,ok,641,38.0
+second,12537,pydantic/pydantic-ai,6dffd379b181086704507dfde003ba4a258f81e2,Belief Base,2,src/pydantic_ai_harness/pydantic_ai_harness/subagents/_capability.py,ok,569,83.0
+second,12537,pydantic/pydantic-ai,6dffd379b181086704507dfde003ba4a258f81e2,Belief Base,2,src/pydantic_ai_harness/pydantic_ai_harness/subagents/_disk.py,ok,167,37.0
+second,12589,pydantic/pydantic-ai,fd7edb635b5b65575246b5ab11beb85a69ae5094,Resource Artifact,2,src/pydantic_ai_harness/pydantic_ai_harness/filesystem/_toolset.py,ok,1128,195.0
+second,12880,pydantic/pydantic-ai,f9306286c19e47e9e9ff95ba8ddc7f3629adef2b,Boundary Artifact,2,pydantic_ai_slim/pydantic_ai/mcp.py,ok,1297,123.0
+second,12955,pydantic/pydantic-ai,77b77f48858986837c46230dcc46d597a3bb5ef2,Plan Body,2,pydantic_ai_slim/pydantic_ai/durable_exec/temporal/_model.py,ok,308,36.0
+second,12955,pydantic/pydantic-ai,77b77f48858986837c46230dcc46d597a3bb5ef2,Plan Body,2,pydantic_ai_slim/pydantic_ai/models/__init__.py,ok,1238,114.0
+second,12955,pydantic/pydantic-ai,77b77f48858986837c46230dcc46d597a3bb5ef2,Plan Body,2,pydantic_ai_slim/pydantic_ai/models/wrapper.py,ok,70,1.0
+second,12955,pydantic/pydantic-ai,77b77f48858986837c46230dcc46d597a3bb5ef2,Plan Body,2,pydantic_ai_slim/pydantic_ai/providers/__init__.py,ok,146,35.0
+second,12955,pydantic/pydantic-ai,77b77f48858986837c46230dcc46d597a3bb5ef2,Plan Body,2,pydantic_ai_slim/pydantic_ai/providers/alibaba.py,ok,66,9.0
+second,12955,pydantic/pydantic-ai,77b77f48858986837c46230dcc46d597a3bb5ef2,Plan Body,2,pydantic_ai_slim/pydantic_ai/providers/anthropic.py,ok,110,7.0
+second,12955,pydantic/pydantic-ai,77b77f48858986837c46230dcc46d597a3bb5ef2,Plan Body,2,pydantic_ai_slim/pydantic_ai/providers/azure.py,ok,116,13.0
+second,12955,pydantic/pydantic-ai,77b77f48858986837c46230dcc46d597a3bb5ef2,Plan Body,2,pydantic_ai_slim/pydantic_ai/providers/bedrock.py,ok,210,19.0
+second,12955,pydantic/pydantic-ai,77b77f48858986837c46230dcc46d597a3bb5ef2,Plan Body,2,pydantic_ai_slim/pydantic_ai/providers/cerebras.py,ok,98,9.0
+second,12955,pydantic/pydantic-ai,77b77f48858986837c46230dcc46d597a3bb5ef2,Plan Body,2,pydantic_ai_slim/pydantic_ai/providers/cohere.py,ok,69,6.0
+second,12955,pydantic/pydantic-ai,77b77f48858986837c46230dcc46d597a3bb5ef2,Plan Body,2,pydantic_ai_slim/pydantic_ai/providers/deepseek.py,ok,70,7.0
+second,12955,pydantic/pydantic-ai,77b77f48858986837c46230dcc46d597a3bb5ef2,Plan Body,2,pydantic_ai_slim/pydantic_ai/providers/fireworks.py,ok,79,10.0
+second,12955,pydantic/pydantic-ai,77b77f48858986837c46230dcc46d597a3bb5ef2,Plan Body,2,pydantic_ai_slim/pydantic_ai/providers/github.py,ok,88,9.0
+second,12955,pydantic/pydantic-ai,77b77f48858986837c46230dcc46d597a3bb5ef2,Plan Body,2,pydantic_ai_slim/pydantic_ai/providers/google.py,ok,159,19.0
+second,12955,pydantic/pydantic-ai,77b77f48858986837c46230dcc46d597a3bb5ef2,Plan Body,2,pydantic_ai_slim/pydantic_ai/providers/google_gla.py,ok,40,4.0
+second,12955,pydantic/pydantic-ai,77b77f48858986837c46230dcc46d597a3bb5ef2,Plan Body,2,pydantic_ai_slim/pydantic_ai/providers/google_vertex.py,ok,202,14.0
+second,12955,pydantic/pydantic-ai,77b77f48858986837c46230dcc46d597a3bb5ef2,Plan Body,2,pydantic_ai_slim/pydantic_ai/providers/grok.py,ok,86,7.0
+second,12955,pydantic/pydantic-ai,77b77f48858986837c46230dcc46d597a3bb5ef2,Plan Body,2,pydantic_ai_slim/pydantic_ai/providers/groq.py,ok,110,11.0
+second,12955,pydantic/pydantic-ai,77b77f48858986837c46230dcc46d597a3bb5ef2,Plan Body,2,pydantic_ai_slim/pydantic_ai/providers/heroku.py,ok,65,7.0
+second,12955,pydantic/pydantic-ai,77b77f48858986837c46230dcc46d597a3bb5ef2,Plan Body,2,pydantic_ai_slim/pydantic_ai/providers/huggingface.py,ok,103,12.0
+second,12955,pydantic/pydantic-ai,77b77f48858986837c46230dcc46d597a3bb5ef2,Plan Body,2,pydantic_ai_slim/pydantic_ai/providers/litellm.py,ok,108,9.0
+second,12955,pydantic/pydantic-ai,77b77f48858986837c46230dcc46d597a3bb5ef2,Plan Body,2,pydantic_ai_slim/pydantic_ai/providers/mistral.py,ok,67,6.0
+second,12955,pydantic/pydantic-ai,77b77f48858986837c46230dcc46d597a3bb5ef2,Plan Body,2,pydantic_ai_slim/pydantic_ai/providers/moonshotai.py,ok,74,6.0
+second,12955,pydantic/pydantic-ai,77b77f48858986837c46230dcc46d597a3bb5ef2,Plan Body,2,pydantic_ai_slim/pydantic_ai/providers/nebius.py,ok,81,9.0
+second,12955,pydantic/pydantic-ai,77b77f48858986837c46230dcc46d597a3bb5ef2,Plan Body,2,pydantic_ai_slim/pydantic_ai/providers/ollama.py,ok,91,10.0
+second,12955,pydantic/pydantic-ai,77b77f48858986837c46230dcc46d597a3bb5ef2,Plan Body,2,pydantic_ai_slim/pydantic_ai/providers/openai.py,ok,69,8.0
+second,12955,pydantic/pydantic-ai,77b77f48858986837c46230dcc46d597a3bb5ef2,Plan Body,2,pydantic_ai_slim/pydantic_ai/providers/openrouter.py,ok,165,21.0
+second,12955,pydantic/pydantic-ai,77b77f48858986837c46230dcc46d597a3bb5ef2,Plan Body,2,pydantic_ai_slim/pydantic_ai/providers/outlines.py,ok,34,1.0
+second,12955,pydantic/pydantic-ai,77b77f48858986837c46230dcc46d597a3bb5ef2,Plan Body,2,pydantic_ai_slim/pydantic_ai/providers/ovhcloud.py,ok,76,9.0
+second,12955,pydantic/pydantic-ai,77b77f48858986837c46230dcc46d597a3bb5ef2,Plan Body,2,pydantic_ai_slim/pydantic_ai/providers/sambanova.py,ok,88,9.0
+second,12955,pydantic/pydantic-ai,77b77f48858986837c46230dcc46d597a3bb5ef2,Plan Body,2,pydantic_ai_slim/pydantic_ai/providers/together.py,ok,76,8.0
+second,12955,pydantic/pydantic-ai,77b77f48858986837c46230dcc46d597a3bb5ef2,Plan Body,2,pydantic_ai_slim/pydantic_ai/providers/vercel.py,ok,88,10.0
+second,12955,pydantic/pydantic-ai,77b77f48858986837c46230dcc46d597a3bb5ef2,Plan Body,2,pydantic_ai_slim/pydantic_ai/providers/xai.py,ok,83,10.0
+second,12981,pydantic/pydantic-ai,f4c52ad09018e11ae00f7937b519423ae6f97654,Boundary Artifact,2,pydantic_ai_slim/pydantic_ai/ui/vercel_ai/_adapter.py,ok,467,89.0
+second,12981,pydantic/pydantic-ai,f4c52ad09018e11ae00f7937b519423ae6f97654,Boundary Artifact,2,pydantic_ai_slim/pydantic_ai/ui/vercel_ai/_event_stream.py,ok,215,14.0
+second,12981,pydantic/pydantic-ai,f4c52ad09018e11ae00f7937b519423ae6f97654,Boundary Artifact,2,pydantic_ai_slim/pydantic_ai/ui/vercel_ai/response_types.py,ok,167,2.0
+second,13010,pydantic/pydantic-ai,0d9d384f40a98ea26de22a4bed95ae2b7b76381b,Plan Body,2,pydantic_ai_slim/pydantic_ai/models/bedrock.py,ok,722,101.0
+second,13010,pydantic/pydantic-ai,0d9d384f40a98ea26de22a4bed95ae2b7b76381b,Plan Body,2,pydantic_ai_slim/pydantic_ai/providers/bedrock.py,ok,180,14.0
+second,13050,pydantic/pydantic-ai,0242b66b5d1f075850fc85ed098faa98d9ccef7e,Plan Body,2,pydantic_ai_slim/pydantic_ai/models/openai.py,ok,1588,289.0
+second,13050,pydantic/pydantic-ai,0242b66b5d1f075850fc85ed098faa98d9ccef7e,Plan Body,2,pydantic_ai_slim/pydantic_ai/profiles/harmony.py,ok,11,1.0
+second,13050,pydantic/pydantic-ai,0242b66b5d1f075850fc85ed098faa98d9ccef7e,Plan Body,2,pydantic_ai_slim/pydantic_ai/providers/ollama.py,ok,87,10.0
+second,13059,pydantic/pydantic-ai,cd690736f71856ccd74225f8902a1ae299f34a0e,Plan Body,2,pydantic_ai_slim/pydantic_ai/models/openai.py,ok,1365,234.0
+second,13076,pydantic/pydantic-ai,de0003241b60971faa0ba87e83c84b0203bdcd83,Plan Body,2,pydantic_ai_slim/pydantic_ai/retries.py,ok,202,15.0

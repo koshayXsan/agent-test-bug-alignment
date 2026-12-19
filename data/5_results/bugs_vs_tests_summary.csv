@@ -1,0 +1,5 @@
+period,subset,sampled_commits,real_fixes,not_bugs,tests,fix_added_test_n,fix_added_test_pct,chi2,df,p,cramers_v,cells_expected_lt5,cells
+up to June 2025,all,369,210,159,374,52,24.8,40.4,12,6.063685388749626e-05,0.26,5,26
+up to June 2025,no top3,325,191,134,290,43,22.5,32.4,12,0.0012043632670075848,0.26,5,26
+June 2025 to Nov 2026,all,374,263,111,384,193,73.4,29.5,12,0.0033082307933970253,0.21,5,26
+June 2025 to Nov 2026,no top3,183,134,49,161,96,71.6,26.5,12,0.009225886576258453,0.3,6,26

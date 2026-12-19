@@ -1,0 +1,10 @@
+,June 2025 %,Nov 2026 %,Change
+Parameterized Testing,6.8,8.7,1.9
+Test Double (mock),17.4,10.5,-6.9
+Negative Test,10.3,12.6,2.3
+Snapshot Testing,4.1,4.7,0.6
+Property-based (hypothesis),0.0,0.0,0.0
+Hyperparameter Control,0.7,0.3,-0.4
+DeepEval / LLM eval tools,0.0,0.0,0.0
+Fake LLM (TestModel/FakeLLM),2.5,4.3,1.8
+Async test,22.6,31.3,8.7

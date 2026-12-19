@@ -1,0 +1,36 @@
+item_id,period,test_id,repo,human,AI,kind,bug_id
+T04,June 2025,2571.0,agno-agi/agno,Plan Body,Resource Artifact,test component,
+T11,Nov 2026,97016.0,kyegomez/swarms,Context,Groups,test component,
+T21,Nov 2026,27637.0,MervinPraison/PraisonAI,Resource Artifact,Registry,test component,
+T25,June 2025,10669.0,langchain-ai/langgraph,Coordination Artifact,Communicative Action,test component,
+T27,June 2025,533.0,FoundationAgents/MetaGPT,Role,Belief Base,test component,
+T29,June 2025,5632.0,camel-ai/camel,Boundary Artifact,Resource Artifact,test component,
+T30,Nov 2026,50417.0,agno-agi/agno,Boundary Artifact,Constitutive Entity,test component,
+T33,Nov 2026,110244.0,openai/openai-agents-python,Constitutive Entity,Resource Artifact,test component,
+T36,Nov 2026,138767.0,pydantic/pydantic-ai,Plan Body,Trigger,test component,
+T40,Nov 2026,26052.0,MervinPraison/PraisonAI,Boundary Artifact,Resource Artifact,test component,
+T41,June 2025,12401.0,openai/openai-agents-python,Role,Constitutive Entity,test component,
+T45,June 2025,6295.0,crewAIInc/crewAI,Resource Artifact,Context,test component,
+T47,June 2025,11480.0,microsoft/autogen,Communicative Action,Coordination Artifact,test component,
+T48,June 2025,12434.0,openai/openai-agents-python,Constitutive Entity,Observable Property,test component,
+T49,June 2025,12317.0,openai/openai-agents-python,Resource Artifact,Plan Body,test component,
+T55,Nov 2026,38986.0,TransformerOptimus/SuperAGI,Resource Artifact,Constitutive Entity,test component,
+B01,up to June 2025,,FoundationAgents/MetaGPT,No,Yes,bug real/not,729.0
+B22,June 2025 to Nov 2026,,openai/openai-agents-python,Yes,No,bug real/not,11519.0
+B34,up to June 2025,,patched-codes/patchwork,Yes,No,bug real/not,7870.0
+B03,up to June 2025,,trypromptly/LLMStack,Constitutive Entity,Boundary Artifact,bug component,8650.0
+B12,up to June 2025,,TransformerOptimus/SuperAGI,Resource Artifact,Registry,bug component,1344.0
+B14,up to June 2025,,TransformerOptimus/SuperAGI,Coordination Artifact,Resource Artifact,bug component,1611.0
+B16,up to June 2025,,eosphoros-ai/DB-GPT,Resource Artifact,Plan Body,bug component,4414.0
+B24,up to June 2025,,SylphAI-Inc/AdalFlow,Plan Body,Resource Artifact,bug component,1287.0
+B37,up to June 2025,,TransformerOptimus/SuperAGI,Constitutive Entity,Registry,bug component,1340.0
+B38,up to June 2025,,crestalnetwork/intentkit,Boundary Artifact,Communicative Action,bug component,3719.0
+B42,June 2025 to Nov 2026,,MervinPraison/PraisonAI,Boundary Artifact,Resource Artifact,bug component,606.0
+B49,June 2025 to Nov 2026,,pydantic/pydantic-ai,Boundary Artifact,Plan Body,bug component,13076.0
+B51,up to June 2025,,agno-agi/agno,Plan Body,Communicative Action,bug component,2532.0
+B61,June 2025 to Nov 2026,,huggingface/smolagents,Plan Body,Observable Property,bug component,8756.0
+B63,June 2025 to Nov 2026,,agno-agi/agno,Resource Artifact,Belief Base,bug component,6505.0
+B67,up to June 2025,,superduper-io/superduper,Resource Artifact,Belief Base,bug component,8253.0
+B68,June 2025 to Nov 2026,,livekit/agents,Coordination Artifact,Constitutive Entity,bug component,10910.0
+B72,June 2025 to Nov 2026,,openai/openai-agents-python,Resource Artifact,Boundary Artifact,bug component,11613.0
+B74,up to June 2025,,FoundationAgents/MetaGPT,Role,Resource Artifact,bug component,232.0

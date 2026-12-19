@@ -1,0 +1,3 @@
+measure,n,agree_pct,kappa,kappa_ci_low,kappa_ci_high
+Bugs 2026 real fix? (Yes/No),40,92.5,0.78,0.48,1.0
+Bugs 2026 component (both say real),30,63.3,0.58,0.38,0.76

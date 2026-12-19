@@ -1,0 +1,973 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{multirow}
+\usepackage{amsmath}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{caption}
+\usepackage{float}
+\usepackage[section]{placeins}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,fit,backgrounds,calc}
+\usepackage[most]{tcolorbox}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+
+\captionsetup{font=small,labelfont=bf}
+% Float layout: fill pages before making float-only pages, and top-align float-only pages.
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\bottomfraction}{0.8}
+\renewcommand{\textfraction}{0.07}
+\renewcommand{\floatpagefraction}{0.8}
+\setcounter{topnumber}{3}\setcounter{bottomnumber}{2}\setcounter{totalnumber}{4}
+\setlength{\floatsep}{14pt plus 2pt minus 2pt}
+\setlength{\textfloatsep}{16pt plus 2pt minus 4pt}
+\makeatletter\setlength{\@fptop}{0pt}\setlength{\@fpsep}{14pt}\makeatother
+\setlist{nosep,leftmargin=1.5em,topsep=3pt,partopsep=0pt,itemsep=1pt}
+\newcommand{\RQ}[1]{\textbf{RQ#1}}
+% Visible marker for open items. Remove before submission (search for \todo).
+\newcommand{\todo}[1]{\textcolor{red!70!black}{[TODO: #1]}}
+% Boxed summary at the end of each research question.
+\newtcolorbox{finding}{enhanced,breakable,colback=black!4,colframe=black!55,boxrule=0.5pt,arc=1pt,left=6pt,right=6pt,top=4pt,bottom=4pt,fontupper=\itshape}
+
+% DECIDE: confirm Dr. Rahim's affiliation line; anonymize the authors if the venue is double-blind.
+\title{\textbf{Testing Where It Matters: Aligning Tests with Bugs in AI Agent Frameworks}}
+\author{
+Joshua Vivian Francis \quad Peter Van Vooren \quad Alperen Sonmez\\ Muhammad Abdul Basit Ur Rahim\\[4pt]
+\small Department of Computer Engineering and Computer Science\\ \small California State University, Long Beach, CA, USA
+}
+\date{}
+
+\begin{document}
+\maketitle
+
+%==========================================================
+\begin{abstract}
+\noindent
+\textbf{Context.} AI agents built on large language models (LLMs) are developed with open-source agent frameworks. It is unclear whether these frameworks are tested where they actually fail.
+\textbf{Objective.} We propose a five-stage \emph{test--bug alignment} framework (Collect, Classify, Validate, Align, Track) that compares each component's share of verified bug fixes with its share of the test suite and tracks this comparison over time.
+\textbf{Method.} We apply the framework to 38 agent frameworks at two snapshots 17 months apart (13,836 and 150,982 test functions; 210 and 263 verified bug fixes), check the AI-assisted labels against blind human labels ($\kappa$ = 0.69 for test components, 0.88 for whether a commit is a bug fix, 0.71 for bug components), and compare the test profile with a recent study of the same frameworks.
+\textbf{Results.} In June 2025, testing effort was misaligned with bugs ($\chi^2 = 40.4$, $p < 0.001$, Cram\'er's $V = 0.26$). Configuration and security code had 19.5\% of bug fixes but 7.2\% of tests, tools and data handling had 32.6\% of tests but 19.0\% of fixes, and only 24.8\% of fixes changed a test. By November 2026 the misalignment was weaker ($V = 0.21$) and 73.4\% of fixes changed a test, but the gap had moved: memory and knowledge stores had 16.3\% of fixes and 8.9\% of tests. Using human labels instead of AI labels changes no gap by more than 1.0 point, and weighting fixes by severity, size and complexity leaves memory and knowledge stores the most under-tested component in November 2026. No sampled test uses an LLM evaluation library.
+\textbf{Conclusion.} Test--bug alignment is not a fixed property of a project. The framework offers a repeatable way to track it.
+\end{abstract}
+
+\noindent\textbf{Keywords:} AI agents; large language models; software testing; test--bug alignment; mining software repositories; replication
+
+%==========================================================
+\section{Introduction}
+\label{sec:intro}
+
+An AI agent is a program in which a large language model (LLM) works toward a goal over several steps: it decides on an action, calls a tool, observes the result and repeats until the task is done~\cite{wang2024survey}. Developers rarely build this loop from scratch. They use agent frameworks, which provide the loop, memory, tool handling and model connections, and build agentic applications on top of them. These systems now book travel, write code and answer customers, so their failures have real consequences.
+
+Testing such systems is hard. The same input can produce different outputs, which breaks the fixed expected output that conventional tests assume~\cite{dobslaw2025taxonomy}. Most existing work evaluates agents on benchmarks rather than studying how they are tested during development~\cite{mohammadi2025survey}.
+
+Hasan et al.~\cite{hasan2025testing} (hereafter, the original study) conducted a large-scale study of how developers test agent frameworks and agentic applications. They found that developers mostly test deterministic parts with conventional techniques. This tells us where tests are, but not whether those are the places where agents break. Bug studies of agent frameworks~\cite{zhu2026frameworks,zhang2026dissecting,islam2026agentsfail} tell us where agents break, but not whether tests are there. Both kinds of study also describe a single point in time, in a field that changes monthly.
+
+What is missing is a repeatable way to put tests and bugs on the same scale, per component, and to follow that comparison over time. If tests are concentrated where bugs are rare, developers spend effort without reducing risk, and the components that fail most remain unprotected.
+
+We address this gap with a \emph{test--bug alignment framework}. For each component of a system, it measures the difference between the component's share of verified bug fixes and its share of the existing test suite, and tracks this difference across snapshots. Labeling thousands of tests and commits by hand is costly, so the framework uses an AI rater and adds an explicit stage that checks the AI labels against blind human labels. We apply the framework to 38 open-source agent frameworks. Its first two stages repeat the method of Hasan et al., which also lets us compare our test profile with theirs.
+
+We answer four research questions:
+\begin{itemize}
+  \item \RQ{1}: Which testing patterns do developers use in agent frameworks and agentic applications, and how do they compare with the original study?
+  \item \RQ{2}: Which agent components do these tests target?
+  \item \RQ{3}: Is testing effort aligned with the components where bugs are fixed?
+  \item \RQ{4}: How did testing practices and test--bug alignment change over the following 17 months?
+\end{itemize}
+
+This paper makes three contributions:
+\begin{itemize}
+  \item A five-stage test--bug alignment framework (Collect, Classify, Validate, Align, Track) with formal metric definitions. The framework is not specific to agents.
+  \item Evidence that testing effort in agent frameworks was misaligned with bugs, and that over 17 months the misalignment weakened and moved to a different component rather than disappearing.
+  \item An independent comparison with the original study's test profile, and data-quality findings for mining agent repositories (copied third-party tests and non-bug ``fix'' commits).
+\end{itemize}
+
+We study open-source Python projects on GitHub. \RQ{1} and \RQ{2} cover the 38 frameworks and the agentic applications in the original study's replication package; \RQ{3} and \RQ{4} cover the frameworks only. The first snapshot is 14 June 2025, the date used by the original study, and the second is 26 November 2026; we refer to them as June 2025 and November 2026. Bug fixes are grouped into \emph{fixes up to June 2025} and \emph{fixes from June 2025 to November 2026} (2025--26 fixes for short). We analyze existing test code and commit history; we do not run tests.
+
+Section~\ref{sec:related} reviews related work. Section~\ref{sec:framework} presents the framework and Section~\ref{sec:design} the study design. Section~\ref{sec:results} answers the research questions, Section~\ref{sec:discussion} discusses the results, Section~\ref{sec:threats} covers threats to validity, and Section~\ref{sec:conclusion} concludes.
+
+%==========================================================
+\section{Background and Related Work}
+\label{sec:related}
+
+\subsection{Testing Practices in AI Agent Systems}
+Hasan et al.~\cite{hasan2025testing} classified test functions in agent frameworks and applications by \emph{testing pattern} (how a test checks) and by \emph{component} (which part of the agent it checks). Tests concentrate on deterministic components, chiefly Resource Artifacts and Coordination Artifacts. The foundation model and its prompts receive little testing, and LLM evaluation tools are rarely used.
+
+Three studies from 2026 extend this picture. Pan et al.~\cite{pan2026tangent} manually labeled 2,572 test methods from 12 agent applications and found that 61.8\% exercise a tool or agent in isolation. Dai et al.~\cite{dai2026qagaps} analyzed 157 agent projects against a four-layer quality-assurance rubric and report that tests rarely target boundary, adversarial or multi-step tool-use failures. Xiong et al.~\cite{xiong2026shallow} measured test adequacy for the LLM-dependent harness code of 10 agentic systems: average line coverage was 44.27\% and average mutation score 33.60\%.
+
+These studies describe where tests are written, how and how thoroughly. None relates the distribution of tests across components to the distribution of bugs in the same repositories, and each describes a single point in time.
+
+\subsection{Bugs and Failures in AI Agent Systems}
+Zhu et al.~\cite{zhu2026frameworks} classified 5,669 bug reports from five agent frameworks by root cause and symptom. Islam et al.~\cite{islam2026agentsfail} built a bug taxonomy from 1,268 posts and used an LLM agent to label bugs automatically, a precedent for the AI-assisted labeling we use. Chen et al.~\cite{chen2026agentreactive} studied harness bugs triggered by unexpected model behavior, and Rahardja et al.~\cite{rahardja2025agentissues} showed that issues in agent systems are hard to fix even for automated repair agents. Cemri et al.~\cite{cemri2025mast} classified runtime failures of multi-agent systems from execution traces; we instead study code defects fixed in commits.
+
+The closest work is Zhang et al.~\cite{zhang2026dissecting}, who studied 409 fixed bugs from five frameworks grouped into six layers. Their \emph{Tested} column reports ``the percentage of bug fixes accompanied by test cases''. The Intelligence (model) layer had the most bugs (24.69\%), but only 46.53\% of its fixes included tests, which the authors read as a potential misalignment between testing focus and bugs. This column measures the same property as our fix-with-test rate, although the values are not directly comparable because frameworks, bug definitions and sampling differ.
+
+Our study differs in three ways. We compare each component's share of bugs with its share of the \emph{existing test suite}, not only with tests added in fixes. We cover 38 frameworks (four of their five overlap: CrewAI, AutoGen, LangGraph and smolagents) and use the component scheme of Hasan et al., so bug and test shares are directly comparable. And we measure alignment at two snapshots 17 months apart.
+
+\subsection{Risk-Based Testing and Test--Bug Alignment}
+Risk-based testing directs effort to the parts of a system where risk, usually the probability of failure times its impact, is highest~\cite{felderer2014rbt}. It plans tests from predicted risk. Our gap metric instead checks after the fact whether testing effort followed observed risk, measured by verified bug fixes.
+
+Ghafari et al.~\cite{ghafari2019testability} asked this question for one industrial system. Of the 244 components affected by 200 sampled bugs, only 8 were covered by unit tests, and the authors judged 140 cases hard to test, partly because correct behavior was not exactly defined. The same testability argument may apply to LLM-facing components, whose output is non-deterministic. We ask the question at the level of architectural components, across 38 frameworks and over time.
+
+Two results limit what a test count can show. Coverage is not strongly correlated with test-suite effectiveness once suite size is controlled~\cite{inozemtseva2014coverage}, and coverage showed an insignificant correlation with post-release defects in 100 open-source projects~\cite{kochhar2017coverage}. We therefore treat the gap as a signal of mismatch, not as evidence that more tests would have prevented the bugs. Finally, defect prediction~\cite{hall2012faultprediction} is the standard way to decide where to focus testing; ranking components by their gap is a lightweight alternative that uses past bug fixes instead of a trained model.
+
+To our knowledge, this is the first study to compare each component's share of verified bug fixes with its share of the existing test suite, and to track this alignment over time.
+
+%==========================================================
+\section{The Test--Bug Alignment Framework}
+\label{sec:framework}
+
+The framework is a generic sequence of steps for measuring where a system is tested, where it fails, and how the two relate over time. Figure~\ref{fig:framework} shows its five stages. Stages~1 and~2 follow the original study~\cite{hasan2025testing}; Stages~3 to~5 are new.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[
+  node distance=5mm and 3.6mm,
+  st/.style={draw=black!70,fill=black!6,rounded corners=2pt,text width=2.5cm,minimum height=19mm,align=center,font=\scriptsize},
+  nw/.style={st,fill=black!18,draw=black},
+  res/.style={draw=black!50,fill=white,rounded corners=2pt,text width=2.5cm,minimum height=10mm,align=center,font=\scriptsize},
+  ar/.style={-{Stealth[length=2mm]},thick,gray!80!black},
+  da/.style={-{Stealth[length=2mm]},thick,dashed,gray!80!black},
+  lb/.style={font=\scriptsize\itshape,text=black!70}]
+\node[st] (s1) {\textbf{1. Collect}\\select repositories, pin a snapshot, extract tests, drop duplicates};
+\node[st,right=of s1] (s2) {\textbf{2. Classify}\\sample tests; an AI rater labels pattern and component};
+\node[nw,right=of s2] (s3) {\textbf{3. Validate}\\a human labels a blind sample; measure agreement};
+\node[nw,right=of s3] (s4) {\textbf{4. Align}\\mine and verify bug fixes; label component; compute the gap};
+\node[nw,right=of s4] (s5) {\textbf{5. Track}\\repeat at a later snapshot; compare gaps and growth};
+\node[res,below=of s1] (o1) {Test corpus};
+\node[res,below=of s2] (o2) {Test profile\\(\RQ{1}, \RQ{2})};
+\node[res,below=of s3] (o3) {Label quality\\($\kappa$, sensitivity)};
+\node[res,below=of s4] (o4) {Alignment map\\(\RQ{3})};
+\node[res,below=of s5] (o5) {Trend\\(\RQ{4})};
+\draw[ar] (s1)--(s2); \draw[ar] (s2)--(s3); \draw[ar] (s3)--(s4); \draw[ar] (s4)--(s5);
+\foreach \i in {1,...,5} {\draw[ar] (s\i)--(o\i);}
+\draw[da] (s4.north) to[bend right=40] node[lb,above]{bug labels} (s3.north);
+\draw[ar] (s5.north) -- ++(0,1.3) -| node[lb,pos=0.25,above]{re-run Stages 1, 2 and 4 at a new snapshot} (s1.north);
+\end{tikzpicture}
+\caption{The test--bug alignment framework. Stages 1--2 follow the original study; the shaded Stages 3--5 are new. Each stage produces an output that answers one or more research questions.}
+\label{fig:framework}
+\end{figure}
+
+
+
+\subsection{Stages}
+
+\textbf{Stage 1: Collect.} Select repositories with explicit criteria (for example contributors, stars, language and presence of tests). Pin a snapshot by checking out each repository at the last commit before a fixed date. Extract test functions with a parser rather than text search: we use Python's abstract syntax tree (AST) module to extract every function whose name starts with \texttt{test\_} in files named \texttt{test\_*.py}, with its decorators. Remove duplicates by hashing each function's source with SHA-256 and discarding tests copied from upstream dependencies.
+
+\textbf{Stage 2: Classify.} Draw a sample with Cochran's formula with finite population correction~\cite{cochran1977sampling} at 95\% confidence and a 5\% margin of error:
+\[
+  n_0 = \frac{1.96^2 \cdot 0.25}{0.05^2} = 384.16,
+  \qquad
+  n = \frac{n_0}{1 + (n_0 - 1)/N},
+\]
+where $N$ is the population size and $n$ is rounded up. Allocate the sample to repositories in proportion to their size (largest-remainder rounding, fixed seed). Label each sampled test with one or more of the ten testing patterns and exactly one of the 13 components in Table~\ref{tab:taxonomy}, via its system under test (SUT).
+
+\textbf{Stage 3: Validate.} Check the labels before using them. A human labels a blind sample of tests and bug-fix commits, including commits the AI rater rejected as non-bugs, without seeing the AI labels. Agreement is measured with the metrics in Section~\ref{sec:metrics}, and the main result is recomputed with the human labels in place of the AI labels.
+
+\textbf{Stage 4: Align.} Mine bug-fix commits: non-merge commits before the snapshot whose message contains ``fix'' or ``bug'' and that change at least one non-test source file, a standard keyword heuristic~\cite{sliwerski2005szz}. Record whether the commit also changes a test file (a \texttt{.py} file with ``test'' in its path). Sample with the Stage~2 procedure, read each message and diff, and discard commits that are not bug fixes (features, documentation, formatting, version bumps). Label the component of each verified fix and compute the gap and fix-with-test rate.
+
+\textbf{Stage 5: Track.} Re-collect the same repositories at a later snapshot and report growth per repository. Scan all tests at both snapshots with fixed keyword rules (for example \texttt{parametrize}, \texttt{pytest.raises} and \texttt{deepeval}), so pattern changes cover full populations rather than samples. Repeat Stage~2 and Stage~4 for the bug fixes made between the snapshots, and repeat the comparison without the repositories that dominate the growth.
+
+\begin{table}[H]
+\centering\small
+\caption{Classification scheme from the original study~\cite{hasan2025testing}. Components follow the JaCaMo multi-agent model~\cite{boissier2013jacamo} plus Registry.}
+\label{tab:taxonomy}
+\begin{tabularx}{\textwidth}{@{}lX@{}}
+\toprule
+\multicolumn{2}{@{}l}{\textbf{Testing patterns (how a test checks; a test can have several)}}\\
+\midrule
+Assertion Based Testing & Plain assertions on outputs \\
+Test Double & Replaces a real dependency (external service, model, database) with a mock or fake \\
+Mock Assertion & Verifies how a mock was called \\
+Parameterized Testing & Runs one test over many inputs \\
+Negative Test & Expects a correct failure on invalid input \\
+Membership Testing & Checks that a value belongs to a collection or type \\
+Value Range Analysis & Checks that a value lies within bounds \\
+Snapshot Testing & Compares output with a stored reference \\
+Hyperparameter Control & Fixes model settings (e.g.\ temperature, seed) for repeatability \\
+DeepEval & Uses an LLM evaluation library to judge model output \\
+\midrule
+\multicolumn{2}{@{}l}{\textbf{Components (what a test or bug fix concerns; exactly one each)}}\\
+\midrule
+Plan Body & Foundation models: LLM calls, reasoning, plan generation \\
+Trigger & Prompts that instruct the model \\
+Belief Base & Memory, cache, document and knowledge stores \\
+Context & Retrieval-augmented generation (RAG), vector databases, conversation context \\
+Resource Artifact & Internal tools, Model Context Protocol (MCP) tools, data processors and parsers, databases, embeddings, tokenizers, rankers, evaluators \\
+Boundary Artifact & Connectors to external services \\
+Coordination Artifact & Workflows and orchestration \\
+Communicative Action & Messages and events \\
+Observable Property & Loggers, metrics, watchers, outputs \\
+Constitutive Entity & Configuration, security, rate limits, timeouts, guardrails, concurrency, hosting \\
+Registry & Tool and agent registration and discovery \\
+Role & Agent roles and personas \\
+Groups & Multi-agent teams (agencies) \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Metrics}
+\label{sec:metrics}
+
+The framework uses seven measures. Each one answers a single question.
+
+\textbf{Notation.} Let $\mathcal{C}$ be the set of 13 components, $T$ the labeled sample of test functions and $B$ the sample of verified bug-fix commits. For a test or fix $x$, $\mathrm{comp}(x) \in \mathcal{C}$ is its component. For a component $c$, $T_c = \{t \in T : \mathrm{comp}(t) = c\}$ and $B_c = \{b \in B : \mathrm{comp}(b) = c\}$.
+
+\textbf{1. Test--bug gap.} \emph{Does a component receive as large a share of tests as of bug fixes?} The test share and bug share of $c$, in percent, are
+\begin{equation}
+  \mathrm{TestShare}(c) = 100 \cdot \frac{|T_c|}{|T|},
+  \qquad
+  \mathrm{BugShare}(c) = 100 \cdot \frac{|B_c|}{|B|},
+  \label{eq:shares}
+\end{equation}
+and the gap, in percentage points, is
+\begin{equation}
+  \mathrm{Gap}(c) = \mathrm{BugShare}(c) - \mathrm{TestShare}(c).
+  \label{eq:gap}
+\end{equation}
+A positive gap means that $c$ receives a smaller share of tests than of bug fixes (under-tested); a negative gap means the opposite (over-tested). Both shares sum to 100, so the gaps sum to zero: a gap is always relative.
+
+\textbf{2. Fix-with-test rate.} \emph{How often does a bug fix come with a test?} Let $\tau(b) = 1$ if fix $b$ also adds or modifies at least one test file, and $0$ otherwise. For a component and overall,
+\begin{equation}
+  \mathrm{FWT}(c) = 100 \cdot \frac{\sum_{b \in B_c} \tau(b)}{|B_c|},
+  \qquad
+  \mathrm{FWT} = 100 \cdot \frac{\sum_{b \in B} \tau(b)}{|B|}.
+  \label{eq:fwt}
+\end{equation}
+
+\textbf{3. Weighted gap.} \emph{Does the gap change if bug fixes are weighted by how severe they are and by how large and complex the fixed code is?} Let $\sigma(b) \in \{1, 2, 3\}$ be the severity of fix $b$ (low, medium, high) from a written rubric. Let $S(c)$ and $K(c)$ be the source lines of code (non-blank, non-comment) and the total cyclomatic complexity~\cite{mccabe1976} of the distinct non-test Python files changed by the fixes in $B_c$, measured on each file as it was after the fix. These are the files where $c$'s bugs were fixed, not all code that belongs to $c$. The three shares are
+\begin{equation}
+\begin{gathered}
+  \mathrm{BugShare}_\sigma(c) = 100 \cdot \frac{\sum_{b \in B_c} \sigma(b)}{\sum_{b \in B} \sigma(b)},\\
+  \mathrm{SizeShare}(c) = 100 \cdot \frac{S(c)}{\sum_{c'} S(c')},
+  \qquad
+  \mathrm{CxShare}(c) = 100 \cdot \frac{K(c)}{\sum_{c'} K(c')},
+\end{gathered}
+  \label{eq:wshares}
+\end{equation}
+and, with non-negative weights $w_B + w_S + w_K = 1$,
+\begin{equation}
+\begin{gathered}
+  \mathrm{Risk}(c) = w_B\,\mathrm{BugShare}_\sigma(c) + w_S\,\mathrm{SizeShare}(c) + w_K\,\mathrm{CxShare}(c),\\
+  \mathrm{WGap}(c) = \mathrm{Risk}(c) - \mathrm{TestShare}(c).
+\end{gathered}
+  \label{eq:wgap}
+\end{equation}
+With $w_B = 1$ and $\sigma(b) = 1$ for all fixes, $\mathrm{WGap}(c) = \mathrm{Gap}(c)$. We use equal weights ($w_B = w_S = w_K = 1/3$). This is a choice, not an estimate, so we also report each single-driver gap (for example $\mathrm{SizeShare}(c) - \mathrm{TestShare}(c)$) and check whether the ranking of the most under-tested components is stable.
+
+\textbf{4. Coverage.} \emph{Does the existing test suite execute the code where bugs were fixed?} For frameworks whose test suites can be run, we report the line coverage of each component's fix-touched files: the share of their executable lines that the test suite executes.
+
+\textbf{5. Growth.} \emph{How much did the test suites grow between the snapshots?} Let $N_r^{(1)}$ and $N_r^{(2)}$ be the number of test functions in framework $r$ at the two snapshots, and $R$ the set of frameworks. Then
+\begin{equation}
+  G_r = \frac{N_r^{(2)}}{N_r^{(1)}},
+  \qquad
+  G = \frac{\sum_{r \in R} N_r^{(2)}}{\sum_{r \in R} N_r^{(1)}}.
+  \label{eq:growth}
+\end{equation}
+Because $G$ is dominated by the largest frameworks, we also report the median $G_r$ and $G$ without the largest contributors.
+
+\textbf{6. Statistical test.} \emph{Is a difference between two distributions larger than chance?} To test whether two component distributions differ (bugs versus tests, or tests at two snapshots), we use a $\chi^2$ test of independence on the $2 \times |\mathcal{C}|$ table and report Cram\'er's $V = \sqrt{\chi^2 / n}$ as the effect size.
+
+\textbf{7. Label agreement.} \emph{Can the AI labels be trusted?} For agreement between a human and the AI rater we report Cohen's $\kappa = (p_o - p_e)/(1 - p_e)$~\cite{cohen1960} with a 95\% percentile-bootstrap interval (2,000 resamples), and for multi-label patterns the mean Jaccard similarity~\cite{jaccard1912} $J = |P_h \cap P_a| / |P_h \cup P_a|$ between the human and AI pattern sets. For proportions, such as the share of AI-accepted commits that a human rejects, we report a Wilson 95\% interval~\cite{wilson1927}.
+
+The framework is not specific to agents. Replacing the component scheme, for example with the stages of a machine learning pipeline or the services of a microservice system, makes it applicable to other systems.
+
+%==========================================================
+\section{Study Design}
+\label{sec:design}
+
+We implemented every stage as Python scripts and stored the results in an SQLite database, in place of the Elasticsearch store used by the original study. Figure~\ref{fig:design} summarizes the design and Table~\ref{tab:data} the datasets.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[scale=0.9, transform shape,
+  fb/.style={draw=black!70,fill=black!8,minimum height=6mm,align=center,font=\scriptsize},
+  bx/.style={draw=black!60,fill=white,rounded corners=2pt,text width=2.75cm,minimum height=11mm,align=center,font=\scriptsize},
+  rq/.style={draw=black,fill=black!18,rounded corners=2pt,text width=2.75cm,minimum height=5.5mm,align=center,font=\scriptsize\bfseries},
+  ar/.style={-{Stealth[length=1.8mm]},thick,gray!80!black},
+  da/.style={-{Stealth[length=1.8mm]},thick,dashed,gray!70!black}]
+% framework funnel
+\node[fb,minimum width=6.4cm] (f1) at (0.6,0)     {Framework repositories mined: \textbf{107}};
+\node[fb,minimum width=5.6cm] (f2) at (0.6,-0.7)  {Contributors $\geq 2$: \textbf{104}};
+\node[fb,minimum width=4.8cm] (f3) at (0.6,-1.4)  {Stars $\geq 1{,}000$: \textbf{69}};
+\node[fb,minimum width=4.0cm] (f4) at (0.6,-2.1)  {Written in Python: \textbf{46}};
+\node[fb,minimum width=3.2cm] (f5) at (0.6,-2.8)  {Contains test files: \textbf{41}};
+\node[fb,minimum width=2.4cm,fill=black!22] (f6) at (0.6,-3.5) {Frameworks: \textbf{38}};
+% applications (separate source)
+\node[bx,text width=2.3cm] (a0) at (-6.9,0) {Applications in original package: \textbf{439}};
+\node[bx,text width=2.3cm,below=3mm of a0] (a1) {Available: \textbf{391}; \textbf{107,666} tests$^{a}$};
+\node[bx,text width=2.3cm,below=3mm of a1] (a2) {Labeled sample \textbf{383} (94 copied third-party)};
+\draw[ar] (a0)--(a1); \draw[ar] (a1)--(a2);
+% four framework streams
+\node[bx] (t1) at (-4.95,-5.0) {Tests, 14 Jun 2025\\\textbf{13,836}};
+\node[bx] (b1) at (-1.65,-5.0) {Fix commits up to 14 Jun 2025: \textbf{8,727}};
+\node[bx] (n1) at ( 1.65,-5.0) {Tests, 26 Nov 2026\\\textbf{150,982}};
+\node[bx] (c1) at ( 4.95,-5.0) {Fix commits after 14 Jun 2025: \textbf{13,126}};
+\node[bx,below=3mm of t1] (t2) {Labeled sample \textbf{374}};
+\node[bx,below=3mm of b1] (b2) {Sampled \textbf{369}; 159 not bugs; \textbf{210} verified};
+\node[bx,below=3mm of n1] (n2) {Labeled sample \textbf{384}};
+\node[bx,below=3mm of c1] (c2) {Sampled \textbf{374}; 111 not bugs; \textbf{263} verified};
+\node[rq,below=3mm of t2] (t3) {\RQ{1}, \RQ{2}};
+\node[rq,below=3mm of b2] (b3) {\RQ{3}};
+\node[rq,below=3mm of n2] (n3) {\RQ{4} (tests)};
+\node[rq,below=3mm of c2] (c3) {\RQ{4} (alignment)};
+\foreach \x in {t1,b1,n1,c1} {\draw[ar] (f6.south) -- ++(0,-0.4) -| (\x.north);}
+\draw[ar] (t1)--(t2); \draw[ar] (t2)--(t3);
+\draw[ar] (b1)--(b2); \draw[ar] (b2)--(b3);
+\draw[ar] (n1)--(n2); \draw[ar] (n2)--(n3);
+\draw[ar] (c1)--(c2); \draw[ar] (c2)--(c3);
+\draw[ar] (a2.south) |- (t3.west);
+% validation sample
+\node[bx,dashed,text width=12.5cm,minimum height=6mm] (v) at (0,-8.9) {\textbf{Validate:} blind human check of 60 tests (30 per snapshot) and 40 bug-fix commits per period};
+\end{tikzpicture}
+\caption{Study design. Frameworks pass five selection filters; the 38 remaining frameworks feed four test and bug-fix streams at two snapshots. Applications (left) contribute a separate labeled sample to \RQ{1} and \RQ{2}. The dashed box is the Stage~3 validation sample. $^{a}$Of 180,216 extracted, after removing 6,390 duplicates of framework tests and one dataset repository (66,160 tests).}
+\label{fig:design}
+\end{figure}
+
+
+
+\subsection{Repositories and Tests}
+We started from the 107 framework repositories in the original replication package and applied its filters (Figure~\ref{fig:design}). Our star filter kept 69 repositories rather than 67, most likely because star counts changed after the original data collection. The original text reports 39 frameworks, but its framework table lists 38; we used those 38. For applications we used the 439 repositories in the replication package, of which 391 were still available.
+
+From the frameworks we extracted 13,836 test functions from 2,203 files. The original study reports 15,964; we attribute the difference to counting rules, since we count only \texttt{test\_} functions in \texttt{test\_*.py} files. From the applications we extracted 180,216 test functions and removed 6,390 that duplicated tests of the frameworks each application imports.
+
+We found two data-quality problems that the original pipeline does not address. One repository, \url{KaziQuader/Detecting-Refactoring-Python-Code-Smell}, held 66,160 tests but is a test-smell dataset rather than an application, so we excluded it. This left 107,666 application tests, close to the 110,891 reported by the original study. In addition, 94 of the 383 sampled application tests (24.5\%) were copied third-party library tests, for example sympy and networkx tests inside a \texttt{temp\_crewai\_install/} folder. We report application results with and without these tests.
+
+\begin{table}[H]
+\centering\small
+\caption{Datasets used in this study.}
+\label{tab:data}
+\begin{tabular}{lrrrr}
+\toprule
+ & \multicolumn{2}{c}{Snapshot 14 Jun 2025} & & Snapshot 26 Nov 2026 \\
+\cmidrule(lr){2-3}\cmidrule(lr){5-5}
+ & Frameworks & Applications & & Frameworks \\
+\midrule
+Repositories & 38 & 391 of 439 & & 38 \\
+Test functions & 13,836 & 107,666$^{a}$ & & 150,982 \\
+Original study's count & 15,964 & 110,891 & & -- \\
+Labeled test sample & 374 & 383 & & 384 \\
+Bug-fix commits mined$^{b}$ & 8,727 & -- & & 13,126 \\
+Bug-fix sample (verified) & 369 (210) & -- & & 374 (263) \\
+Human validation sample & 30 tests, 40 fixes & -- & & 30 tests, 40 fixes \\
+\bottomrule
+\end{tabular}\\[2pt]
+{\footnotesize $^{a}$Of 180,216 extracted, after removing 6,390 duplicates of framework tests and one dataset repository (66,160 tests).\\ $^{b}$Up to 14 June 2025, and from 15 June 2025 to 26 November 2026.}
+\end{table}
+
+\subsection{Labeling}
+We sampled 374 framework tests and 383 application tests and labeled each with its patterns, SUT and component. One AI rater, a large language model (LLM), labeled every sampled test and bug-fix commit, following a written labeling prompt that gives the original study's component definitions, a test for deciding whether a commit is a bug fix, and tie-break rules for components that are easily confused. The same prompt was used for both snapshots and both groups of fixes. The label quality is assessed in Section~\ref{sec:validation}.
+
+\subsection{Bug-Fix Commits}
+The git history of the 38 frameworks before 14 June 2025 yielded 8,727 candidate bug-fix commits, of which 25.2\% also changed a test file. We sampled 369. A commit counted as a bug fix only if its message or diff named a concrete wrong behavior that it corrects. By this rule, 159 (43.1\%) were not bug fixes, mainly new features (including messages that mention ``debug''), documentation and example changes, test or build changes, refactoring and version bumps. The remaining 210 verified fixes were labeled by component.
+
+For the 2025--26 fixes (15 June 2025 to 26 November 2026) the same mining code found 13,126 candidates, of which 65.5\% changed a test file. One framework, PraisonAI, contributed 33.3\% of them; up to June 2025, the largest contributor (agno) contributed 9.6\%. We drew a stratified sample of 374 commits with the same allocation. The AI rater classified 111 (29.7\%) as non-bugs and labeled the remaining 263 verified fixes by component.
+
+\subsection{November 2026 Snapshot}
+We updated the 38 frameworks to their latest commits on 26 November 2026 and re-extracted 150,982 test functions, 10.9 times the June 2025 count. We scanned all tests at both snapshots for pattern keywords and labeled a new stratified sample of 384 tests by component.
+
+Table~\ref{tab:activity} shows that the growth comes from actively maintained frameworks. Seven frameworks received no commits after June 2025, and superduper received its last commit in September 2025. Letta remained active, but in August 2026 it moved its code to a separate TypeScript repository, so its Python test suite went from 490 tests to none.
+
+\begin{table}[H]
+\centering\small
+\caption{Framework activity between the two snapshots (date of latest commit).}
+\label{tab:activity}
+\begin{tabularx}{\textwidth}{@{}lr>{\raggedright\arraybackslash\hyphenpenalty=10000\exhyphenpenalty=10000}X@{}}
+\toprule
+Status & \# & Frameworks \\
+\midrule
+Active (Oct--Nov 2026) & 20 & crewAI, AutoGen, LangGraph, \mbox{pydantic-ai}, \mbox{openai-agents-python}, smolagents, agno, CAMEL, Letta$^{a}$, livekit/agents, PraisonAI, swarms, agency-swarm, DB-GPT, griptape, AdalFlow, agentUniverse, agent-squad, uAgents, openlit \\
+Slowing (Jan--Sep 2026) & 10 & MetaGPT, Qwen-Agent, DemoGPT, lagent, openai/swarm, AgentOps, Upsonic, cheshire-cat, ii-agent, intentkit \\
+Inactive (2025 or earlier) & 8 & nextpy, LLMStack, LaVague, SuperAGI, agent-protocol, patchwork, RagaAI-Catalyst (no commits after 14 Jun 2025); superduper (last commit Sep 2025) \\
+\bottomrule
+\end{tabularx}\\[2pt]
+{\footnotesize $^{a}$Python code removed from the main branch in August 2026 (moved to TypeScript).}
+\end{table}
+
+\subsection{Label Quality}
+\label{sec:validation}
+We checked the AI labels against blind human labels. An earlier check of a first set of AI labels ($\kappa$ from 0.51 to 0.78) showed that the AI rater accepted feature additions and documentation changes as bug fixes and confused a few component pairs, so we tightened the labeling prompt, relabeled every sampled test and commit, and checked the new labels on fresh items; all results in this paper use the new labels.
+
+\textbf{Blind sample.} We drew new items that no human had labeled before (fixed seed): 60 tests (30 from each snapshot's sample) and 80 bug-fix commits, 40 from each period, of which 32 were accepted and 8 rejected by the AI rater. A co-author (Rater~2) labeled all 140 items without seeing the AI labels, using a rater guide with the same component definitions and rules as the prompt. Table~\ref{tab:validation} reports the agreement.
+
+\begin{table}[H]
+\centering\small
+\caption{Agreement between the blind human rater (Rater~2) and the AI rater on 60 tests and 80 bug-fix commits not used in any earlier check.}
+\label{tab:validation}
+\begin{tabular}{lrrrr}
+\toprule
+Measure & $n$ & Agreement (\%) & $\kappa$ & 95\% CI \\
+\midrule
+Test component, all items & 60 & 73.3 & 0.69 & 0.56--0.82 \\
+\quad June 2025 items & 30 & 70.0 & 0.65 & 0.44--0.82 \\
+\quad November 2026 items & 30 & 76.7 & 0.73 & 0.53--0.88 \\
+Bug fix real? (yes/no), all items & 80 & 96.2 & 0.88 & 0.72--1.00 \\
+\quad Fixes up to June 2025 & 40 & 95.0 & 0.84 & 0.55--1.00 \\
+\quad 2025--26 fixes & 40 & 97.5 & 0.92 & 0.69--1.00 \\
+Bug component, both say real & 63 & 74.6 & 0.71 & 0.57--0.82 \\
+\quad Fixes up to June 2025 & 31 & 67.7 & 0.63 & 0.43--0.81 \\
+\quad 2025--26 fixes & 32 & 81.2 & 0.77 & 0.59--0.92 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Agreement on test components was substantial ($\kappa = 0.69$), and agreement on whether a commit is a bug fix was almost perfect ($\kappa = 0.88$): Rater~2 rejected 1 of the 64 commits that the AI rater accepted (1.6\%, Wilson 95\% CI 0.3--8.3\%) and accepted 2 of its 16 rejections. Bug components agreed substantially overall ($\kappa = 0.71$), with the lowest value for fixes up to June 2025 ($\kappa = 0.63$). The disagreements were spread over many component pairs; no pair occurred more than twice. Pattern labels were not relabeled; in the earlier check, another co-author (Rater~1) gave the same pattern set as the AI rater for 20 of 30 June 2025 tests (mean Jaccard 0.86).
+
+\textbf{Sensitivity.} We recomputed the alignment (\RQ{3}, \RQ{4}) with Rater~2's labels in place of the AI labels for the 40 validated commits of each period. No component's gap moves by more than 1.0 point. For fixes up to June 2025, Constitutive Entity changes from +12.3 to +13.3 and the difference stays significant ($\chi^2 = 42.0$, $p < 0.001$, $V = 0.27$). For the 2025--26 fixes, the verified fixes change from 263 to 264, Belief Base remains the most under-tested component (+7.0, from +7.4), and the difference stays significant ($\chi^2 = 28.3$, $p = 0.005$, $V = 0.21$). We report all results with the AI labels.
+
+%==========================================================
+\section{Results}
+\label{sec:results}
+
+\subsection{RQ1: Which Testing Patterns Do Developers Use?}
+
+Table~\ref{tab:rq1} and Figure~\ref{fig:rq1} compare the share of sampled tests that use each pattern with the original study's values.
+
+Assertion Based Testing dominates, in frameworks (81.6\% versus 81.5\% originally) and in applications (77.5\% versus 72.9\%). Test Double is the second most common pattern in both of our samples. Removing copied third-party tests from the application sample changes most values by less than three percentage points; the exception is Test Double (23.2\% to 30.1\%).
+
+Patterns designed for LLM non-determinism are rare. No sampled test uses DeepEval, and Hyperparameter Control appears in at most 0.5\% of tests. Because we analyze only test files, this does not rule out evaluation carried out elsewhere, for example in custom scripts or benchmark harnesses.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{../data/7_figures/fig_rq1_patterns.pdf}
+\caption{\RQ{1}: testing patterns in frameworks and applications, this study versus the original study~\cite{hasan2025testing} (Table~5 of arXiv:2509.19185v2).}
+\label{fig:rq1}
+\end{figure}
+
+\begin{table}[H]
+\centering\small
+\caption{\RQ{1}: share of sampled tests using each pattern (\%). ``Clean'' excludes copied third-party tests.}
+\label{tab:rq1}
+\begin{tabular}{lrrrrr}
+\toprule
+ & \multicolumn{2}{c}{Frameworks} & \multicolumn{3}{c}{Applications} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-6}
+Pattern & Ours & Original & Ours & Clean & Original \\
+\midrule
+Assertion Based Testing & 81.6 & 81.5 & 77.5 & 78.5 & 72.9 \\
+Test Double & 31.3 & 23.9 & 23.2 & 30.1 & 20.5 \\
+Membership Testing & 17.9 & 15.9 & 12.3 & 14.2 & 21.6 \\
+Negative Test & 16.0 & 27.4 & 18.5 & 17.6 & 22.9 \\
+Parameterized Testing & 9.1 & 28.7 & 10.4 & 11.4 & 26.1 \\
+Mock Assertion & 8.3 & 14.5 & 8.9 & 11.4 & 10.0 \\
+Value Range Analysis & 4.0 & 3.5 & 6.3 & 5.5 & 6.0 \\
+Snapshot Testing & 2.9 & 5.3 & 2.6 & 3.5 & 0.5 \\
+Hyperparameter Control & 0.5 & 0.5 & 0.3 & 0.3 & 0.8 \\
+DeepEval & 0.0 & 0.0 & 0.0 & 0.0 & 1.1 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The largest differences from the original study are in Parameterized Testing (9.1\% versus 28.7\% in frameworks) and Negative Test (16.0\% versus 27.4\%). Our extractor keeps only each function's own code and decorators, so class-level \texttt{parametrize}, parametrized fixtures and \texttt{pytest.raises} inside helpers are not visible to the labeler or to any keyword rule. The keyword scan over all 13,836 framework tests (Table~\ref{tab:rq4p}), which reads the same function-level code, finds \texttt{parametrize} in 6.8\% and \texttt{pytest.raises} in 10.3\% of tests, close to our labeled rates. The labels therefore match the extracted code, and the remaining difference from the original study most likely comes from what the extraction leaves out.
+
+\FloatBarrier
+\begin{finding}
+\textbf{Finding 1.} Agent systems are tested with conventional assertions and test doubles, as the original study found. LLM evaluation libraries are practically absent from their test suites.
+\end{finding}
+
+\FloatBarrier
+\subsection{RQ2: Which Components Do Tests Target?}
+
+Table~\ref{tab:rq2} and Figure~\ref{fig:rq2} show the components targeted by the sampled tests.
+
+Resource Artifact receives the most tests, in frameworks (32.6\%) and in applications (46.0\%). The LLM-facing components receive less: Plan Body has 13.9\% in frameworks and 4.7\% in applications, and Trigger (prompts) 1.9\% and 0.5\%.
+
+The four most-tested components in the original study (Resource Artifact, Coordination Artifact, Observable Property and Constitutive Entity) account for 53.4\% of our framework tests and 68.5\% of our application tests, compared with 65\% and 75.6\% originally.
+
+The original study shows per-component shares only in a chart; Table~\ref{tab:rq2} lists the values given in its text~\cite[arXiv v3, Sec.~7.2.2]{hasan2025testing}. Our Resource Artifact shares are higher (32.6\% versus 29.7\% in frameworks, 46.0\% versus 39.2\% in applications). Our framework Plan Body share is also much higher (13.9\% versus 4.8\%), while the application values are close (4.7\% versus 5.0\%). Trigger receives about 1\% to 2\% of tests in both studies. Both studies sampled the same snapshot, so these differences come from different random samples and different labeling. The Plan Body difference is larger than sampling error alone. It suggests that the two studies draw the line between model calls and the code that connects to model providers in different places.
+
+\begin{table}[H]
+\centering\small
+\caption{\RQ{2}: share of sampled tests per component (\%). ``Original'' lists only the values printed in the text of the original study~\cite[arXiv v3, Sec.~7.2.2]{hasan2025testing}; other components are shown there only in a chart (--).}
+\label{tab:rq2}
+\begin{tabular}{lrrrr}
+\toprule
+ & \multicolumn{2}{c}{Frameworks} & \multicolumn{2}{c}{Applications} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Component & Ours & Original & Ours & Original \\
+\midrule
+Resource Artifact & 32.6 & 29.7 & 46.0 & 39.2$^{a}$ \\
+Plan Body & 13.9 & 4.8 & 4.7 & 5.0 \\
+Belief Base & 9.4 & -- & 8.9 & -- \\
+Context & 7.8 & -- & 2.6 & -- \\
+Coordination Artifact & 7.5 & -- & 2.1 & -- \\
+Constitutive Entity & 7.2 & -- & 12.0 & -- \\
+Observable Property & 6.1 & -- & 8.4 & -- \\
+Boundary Artifact & 4.5 & -- & 8.9 & -- \\
+Communicative Action & 3.7 & -- & 2.6 & -- \\
+Registry & 3.2 & -- & 3.4 & -- \\
+Trigger & 1.9 & $\approx$1 & 0.5 & $\approx$1 \\
+Groups & 1.9 & -- & 0.0 & -- \\
+Role & 0.3 & -- & 0.0 & -- \\
+\midrule
+Top four combined$^{b}$ & 53.4 & 65.0 & 68.5 & 75.6 \\
+\bottomrule
+\end{tabular}\\[2pt]
+{\footnotesize $^{a}$The original study's introduction gives 40.1\%; its results section gives 39.2\% (149 of 382 tests), which we use.\\ $^{b}$Resource Artifact, Coordination Artifact, Observable Property and Constitutive Entity.}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.72\textwidth]{../data/7_figures/fig_rq2_components.pdf}
+\caption{\RQ{2}: components targeted by sampled tests in frameworks and applications.}
+\label{fig:rq2}
+\end{figure}
+
+\FloatBarrier
+\begin{finding}
+\textbf{Finding 2.} Testing concentrates on deterministic components, chiefly tools and data handling. The LLM and its prompts receive a small share of tests, especially in applications.
+\end{finding}
+
+\FloatBarrier
+\subsection{RQ3: Is Testing Effort Aligned with Where Bugs Are Fixed?}
+\label{sec:rq3}
+
+If tests followed bugs, each component's share of tests would be close to its share of bug fixes. Table~\ref{tab:rq3} (left half) and Figure~\ref{fig:rq3}a compare the two shares for the 210 verified fixes up to June 2025 and the 374 sampled June 2025 tests.
+
+The two distributions differ significantly ($\chi^2 = 40.4$, $\mathrm{df} = 12$, $p < 0.001$), with a moderate effect size (Cram\'er's $V = 0.26$). Testing effort was therefore not aligned with bugs.
+
+The largest positive gap is in Constitutive Entity, which covers configuration, security, rate limits, timeouts and hosting. It accounts for 19.5\% of bug fixes but only 7.2\% of tests (+12.3). Boundary Artifact, the connectors to external services, is also under-tested (+5.0); all other positive gaps are 2.0 points or less.
+
+At the other end, Resource Artifact (tools, parsers and data handling) receives 32.6\% of tests but accounts for 19.0\% of fixes ($-13.6$). The LLM-facing components are roughly balanced: Plan Body and Trigger together account for 13.3\% of fixes and 15.8\% of tests.
+
+Most bugs were fixed without adding a test. Only 24.8\% of verified fixes changed a test file. Among components with at least five fixes, the rate ranges from 10.0\% in Boundary Artifact to 62.5\% in Registry.
+
+The same picture holds without the three largest frameworks (191 fixes, 290 tests; $\chi^2 = 32.4$, $p = 0.001$, $V = 0.26$; Constitutive Entity +11.4, Resource Artifact $-13.4$), and with the human labels no gap moves by more than 1.0 point (Section~\ref{sec:validation}).
+
+
+\begin{table}[H]
+\centering\footnotesize
+\caption{\RQ{3} and \RQ{4}: bug-fix share, test share, gap (positive = under-tested) and fix-with-test rate (FWT) per component (\%), for June 2025 (fixes up to June 2025) and November 2026 (fixes from June 2025 to November 2026). Rows are sorted by the June 2025 gap. $\chi^2$ test (df = 12): June 2025 $\chi^2 = 40.4$, $p < 0.001$, $V = 0.26$; November 2026 $\chi^2 = 29.5$, $p = 0.003$, $V = 0.21$. FWT is not defined (--) for components without fixes.}
+\label{tab:rq3}
+\setlength{\tabcolsep}{3.6pt}
+\begin{tabular}{lrrrrcrrrr}
+\toprule
+ & \multicolumn{4}{c}{June 2025} & & \multicolumn{4}{c}{November 2026} \\
+\cmidrule(lr){2-5}\cmidrule(lr){7-10}
+Component & Bugs & Tests & Gap & FWT & & Bugs & Tests & Gap & FWT \\
+\midrule
+Constitutive Entity & 19.5 & 7.2 & \textbf{+12.3} & 17.1 & & 18.3 & 19.5 & $-$1.2 & 79.2 \\
+Boundary Artifact & 9.5 & 4.5 & \textbf{+5.0} & 10.0 & & 11.4 & 7.6 & +3.8 & 63.3 \\
+Belief Base & 11.4 & 9.4 & +2.0 & 33.3 & & 16.3 & 8.9 & \textbf{+7.4} & 72.1 \\
+Communicative Action & 5.2 & 3.7 & +1.5 & 36.4 & & 5.7 & 6.0 & $-$0.3 & 66.7 \\
+Observable Property & 6.7 & 6.1 & +0.6 & 14.3 & & 7.2 & 5.7 & +1.5 & 63.2 \\
+Registry & 3.8 & 3.2 & +0.6 & 62.5 & & 3.8 & 6.5 & $-$2.7 & 100.0 \\
+Role & 0.0 & 0.3 & $-$0.3 & -- & & 0.0 & 0.3 & $-$0.3 & -- \\
+Trigger & 1.4 & 1.9 & $-$0.5 & 0.0 & & 1.1 & 2.1 & $-$1.0 & 33.3 \\
+Context & 7.1 & 7.8 & $-$0.7 & 20.0 & & 7.2 & 4.7 & +2.5 & 78.9 \\
+Groups & 0.0 & 1.9 & $-$1.9 & -- & & 0.4 & 0.8 & $-$0.4 & 0.0 \\
+Plan Body & 11.9 & 13.9 & $-$2.0 & 32.0 & & 12.2 & 9.1 & +3.1 & 78.1 \\
+Coordination Artifact & 4.3 & 7.5 & $-$3.2 & 22.2 & & 6.5 & 8.3 & $-$1.8 & 94.1 \\
+Resource Artifact & 19.0 & 32.6 & \textbf{$-$13.6} & 27.5 & & 9.9 & 20.6 & \textbf{$-$10.7} & 61.5 \\
+\midrule
+All components ($n$) & 210 & 374 & & 24.8 & & 263 & 384 & & 73.4 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{../data/7_figures/fig_rq3_alignment.pdf}
+\caption{Share of verified bug fixes (circles) versus share of sampled tests (squares) per component, (a) in June 2025 (\RQ{3}) and (b) in November 2026 (\RQ{4}, Section~\ref{sec:rq4}). The number on the right is the gap; gaps of 5 points or more are printed darker. Rows are sorted by the June 2025 gap.}
+\label{fig:rq3}
+\end{figure}
+
+\FloatBarrier
+\begin{finding}
+\textbf{Finding 3.} In June 2025, testing effort in agent frameworks was misaligned with bugs. Configuration and security code was the most under-tested component (19.5\% of fixes, 7.2\% of tests), followed by connectors to external services, tools and data handling were strongly over-tested, and only 25\% of fixes changed a test.
+\end{finding}
+
+\FloatBarrier
+\subsection{RQ4: How Did Testing and Alignment Change over 17 Months?}
+\label{sec:rq4}
+
+\subsubsection*{Growth}
+Test suites grew from 13,836 to 150,982 functions ($G = 10.9$). The growth is concentrated: \mbox{pydantic-ai}, agno and PraisonAI together hold 87,932 of the November 2026 tests (58.2\%). Without them, growth is 5.9 (from 10,727 to 63,050 tests). Across the 37 frameworks that still have Python code, the median framework doubled its tests ($G_r = 2.0$), and 12 frameworks added no tests at all.
+
+\subsubsection*{Testing patterns}
+Table~\ref{tab:rq4p} and Figure~\ref{fig:rq4p} compare pattern keywords across all tests at the two snapshots.
+
+Asynchronous tests rose from 22.6\% to 31.3\% (21.6\% to 31.9\% without the three largest frameworks), which is consistent with increasingly concurrent agent designs.
+
+Generic mocks fell from 17.4\% to 10.5\%, but only to 14.9\% without the three largest frameworks, so most of the drop comes from them. Dedicated fake LLMs that return scripted model responses rose from 2.5\% to 4.3\%, also driven by the largest frameworks (2.1\% to 0.5\% without them).
+
+LLM evaluation libraries (e.g.\ DeepEval, Ragas) stayed at 0.0\% at both snapshots, and fixed model settings fell from 0.7\% to 0.3\%.
+
+\begin{table}[H]
+\centering\footnotesize
+\caption{\RQ{4}: share of all framework tests matching each pattern keyword rule (\%), for all 38 frameworks and without \mbox{pydantic-ai}, agno and PraisonAI.}
+\label{tab:rq4p}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrcrrr}
+\toprule
+ & \multicolumn{3}{c}{All frameworks} & & \multicolumn{3}{c}{Without top 3} \\
+\cmidrule(lr){2-4}\cmidrule(lr){6-8}
+Pattern signal & Jun 2025 & Nov 2026 & Change & & Jun 2025 & Nov 2026 & Change \\
+\midrule
+Asynchronous test & 22.6 & 31.3 & +8.7 & & 21.6 & 31.9 & +10.3 \\
+Test Double (generic mock) & 17.4 & 10.5 & $-$6.9 & & 17.4 & 14.9 & $-$2.5 \\
+Negative Test & 10.3 & 12.6 & +2.3 & & 11.1 & 13.8 & +2.7 \\
+Parameterized Testing & 6.8 & 8.7 & +1.9 & & 8.1 & 8.6 & +0.5 \\
+Snapshot Testing & 4.1 & 4.7 & +0.6 & & 0.9 & 1.9 & +1.0 \\
+Fake LLM (e.g.\ \texttt{TestModel}, \texttt{FakeLLM}) & 2.5 & 4.3 & +1.8 & & 2.1 & 0.5 & $-$1.6 \\
+Hyperparameter Control & 0.7 & 0.3 & $-$0.4 & & 0.9 & 0.5 & $-$0.4 \\
+LLM evaluation library (e.g.\ DeepEval, Ragas) & 0.0 & 0.0 & 0.0 & & 0.0 & 0.0 & 0.0 \\
+Property-based testing & 0.0 & 0.0 & 0.0 & & 0.0 & 0.0 & 0.0 \\
+\midrule
+Number of tests & 13,836 & 150,982 & $\times$10.9 & & 10,727 & 63,050 & $\times$5.9 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{../data/7_figures/fig_rq4_patterns.pdf}
+\caption{\RQ{4}: pattern keywords across all framework tests at the two snapshots, (a) all frameworks and (b) without the three largest. Gray dots are June 2025, blue dots November 2026; arrows run from old to new, and the number on the right is the change in percentage points. LLM evaluation libraries and property-based testing were at 0.0\% at both snapshots and are omitted.}
+\label{fig:rq4p}
+\end{figure}
+
+\subsubsection*{Components tested}
+Table~\ref{tab:rq4c} and Figure~\ref{fig:rq4c} compare component shares in the two labeled test samples, which differ significantly ($\chi^2 = 49.4$, $\mathrm{df} = 12$, $p < 0.001$, $V = 0.26$).
+
+The two components that were under-tested in June 2025 gained share: Constitutive Entity (+12.3) and Boundary Artifact (+3.1). Registry (+3.3) and Communicative Action (+2.3) also gained. Over-tested Resource Artifact lost 12.0 points.
+
+Without the three largest frameworks (290 and 161 sampled tests), the direction is the same for Constitutive Entity (+7.8), Registry (+3.7), Communicative Action (+3.0) and Resource Artifact ($-6.7$), but Boundary Artifact gains only 0.3 points, and the change is not significant ($\chi^2 = 17.9$, $p = 0.12$, $V = 0.20$).
+
+The LLM-facing components did not gain share. Plan Body fell from 13.9\% to 9.1\%, and Trigger moved from 1.9\% to 2.1\%.
+
+\begin{table}[H]
+\centering\footnotesize
+\caption{\RQ{4}: share of sampled framework tests per component (\%), for all frameworks and without \mbox{pydantic-ai}, agno and PraisonAI, and the June 2025 gap from \RQ{3}.}
+\label{tab:rq4c}
+\begin{tabular}{lrrrcrrrr}
+\toprule
+ & \multicolumn{3}{c}{All frameworks} & & \multicolumn{3}{c}{Without top 3} & \\
+\cmidrule(lr){2-4}\cmidrule(lr){6-8}
+Component & Jun 2025 & Nov 2026 & Change & & Jun 2025 & Nov 2026 & Change & Jun 2025 gap \\
+\midrule
+Resource Artifact & 32.6 & 20.6 & $-$12.0 & & 32.8 & 26.1 & $-$6.7 & $-$13.6 \\
+Constitutive Entity & 7.2 & 19.5 & +12.3 & & 9.0 & 16.8 & +7.8 & +12.3 \\
+Plan Body & 13.9 & 9.1 & $-$4.8 & & 7.2 & 3.7 & $-$3.5 & $-$2.0 \\
+Belief Base & 9.4 & 8.9 & $-$0.5 & & 8.6 & 8.7 & +0.1 & +2.0 \\
+Coordination Artifact & 7.5 & 8.3 & +0.8 & & 9.3 & 8.7 & $-$0.6 & $-$3.2 \\
+Boundary Artifact & 4.5 & 7.6 & +3.1 & & 5.9 & 6.2 & +0.3 & +5.0 \\
+Registry & 3.2 & 6.5 & +3.3 & & 3.1 & 6.8 & +3.7 & +0.6 \\
+Communicative Action & 3.7 & 6.0 & +2.3 & & 4.5 & 7.5 & +3.0 & +1.5 \\
+Observable Property & 6.1 & 5.7 & $-$0.4 & & 7.6 & 8.7 & +1.1 & +0.6 \\
+Context & 7.8 & 4.7 & $-$3.1 & & 7.2 & 3.1 & $-$4.1 & $-$0.7 \\
+Trigger & 1.9 & 2.1 & +0.2 & & 2.4 & 1.9 & $-$0.5 & $-$0.5 \\
+Groups & 1.9 & 0.8 & $-$1.1 & & 2.1 & 1.2 & $-$0.9 & $-$1.9 \\
+Role & 0.3 & 0.3 & 0.0 & & 0.3 & 0.6 & +0.3 & $-$0.3 \\
+\midrule
+Sampled tests & 374 & 384 & & & 290 & 161 & & \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{../data/7_figures/fig_rq4_components.pdf}
+\caption{\RQ{4}: components targeted by sampled framework tests at the two snapshots, (a) all frameworks and (b) without the three largest. Gray dots are June 2025, blue dots November 2026; arrows run from old to new, and the number on the right is the change in percentage points.}
+\label{fig:rq4c}
+\end{figure}
+
+\subsubsection*{Alignment in November 2026}
+We repeated Stage~4 for the 263 verified fixes made between the snapshots (Table~\ref{tab:rq3}, right half, and Figure~\ref{fig:rq3}b). The bug and test distributions still differ, but less strongly ($\chi^2 = 29.5$, $\mathrm{df} = 12$, $p = 0.003$, $V = 0.21$, compared with $V = 0.26$ in June 2025). With the human labels for the 40 validated commits, the result is the same ($p = 0.005$; Section~\ref{sec:validation}).
+
+The largest June 2025 gap closed. Constitutive Entity now has 18.3\% of fixes and 19.5\% of tests ($-1.2$, from +12.3). The gap of Boundary Artifact narrowed (+3.8, from +5.0), and the over-testing of Resource Artifact shrank from $-13.6$ to $-10.7$.
+
+A new gap opened in Belief Base (memory, cache and knowledge stores), which has 16.3\% of fixes but 8.9\% of tests (+7.4, from +2.0). Plan Body (+3.1, from $-2.0$) and Context (+2.5, from $-0.7$) also turned under-tested.
+
+Without the three largest frameworks (134 verified fixes of 183 sampled commits, 161 tests), Belief Base remains under-tested (+5.5) and Constitutive Entity stays closed ($-3.4$), but Plan Body (+9.7) and Context (+6.6) have larger gaps; only 6 and 5 of these 161 tests target them. The overall difference is significant ($\chi^2 = 26.5$, $p = 0.009$, $V = 0.30$), although 6 of 26 cells have expected counts below 5.
+
+\subsubsection*{Fix-with-test rate}
+The share of verified fixes that changed a test rose from 24.8\% (52 of 210) to 73.4\% (193 of 263). Both values come from the same mining code and the same rule.
+
+Figure~\ref{fig:fwt} shows that the rise happened mainly in 2026. Across all keyword-matched fix commits, the rate was 20.9\% in 2023, 25.8\% in 2024 and from January to 14 June 2025, 35.0\% from 15 June to the end of 2025, and 74.3\% in 2026 (74.3\% also without the three largest frameworks).
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.6\textwidth]{../data/7_figures/fig_fix_with_test_by_period.pdf}
+\caption{\RQ{4}: share of keyword-matched (unverified) fix commits that change a test file, by period, over all 38 frameworks; $n$ is shown in each bar. The 96 commits from 2020--2022 are omitted because there are too few (56 of them, 58.3\%, changed a test). The dashed line marks the June 2025 snapshot (14 June 2025).}
+\label{fig:fwt}
+\end{figure}
+
+
+\FloatBarrier
+\begin{finding}
+\textbf{Finding 4.} Test suites grew elevenfold, mostly in three frameworks, and shifted toward the configuration code that \RQ{3} found most under-tested. The test--bug gap is moving, not gone: the June 2025 configuration gap closed, but memory and knowledge stores became the most under-tested component. The overall misalignment is weaker than in June 2025 but still significant, also without the three largest frameworks. Bug fixes now usually come with a test, yet no test uses an LLM evaluation library (0.0\% of all tests at both dates).
+\end{finding}
+
+\FloatBarrier
+\subsection{Robustness: Severity, Size and Complexity}
+\label{sec:wgap}
+
+The gap in \RQ{3} and \RQ{4} counts every bug fix once. Here we weight the fixes by severity and add the size and complexity of the code they changed (Eqs.~\ref{eq:wshares} and~\ref{eq:wgap}). Table~\ref{tab:wgap} reports the gap, the three single-driver gaps and the combined weighted gap for both dates.
+
+\textbf{Severity.} The AI rater rated every verified fix with a written three-level rubric. A fix is high when the bug crashes or hangs the framework in normal use, gives a wrong result without warning, loses data or is a security problem; low when it only affects log or error wording, type hints, documentation or the framework's own tests; and medium otherwise. Most fixes were medium (180 of 210 fixes up to June 2025, 230 of 263 2025--26 fixes), and 21 in each group were high (10.0\% and 8.0\%). Among the 2025--26 fixes, Constitutive Entity had the most high-severity fixes (10 of 48, 20.8\%), all of them security problems such as path traversal, SQL injection and leaked credentials; 6 of the 10 come from PraisonAI. This association between severity and component is significant for the 2025--26 fixes ($\chi^2 = 21.2$, $\mathrm{df} = 9$, $p = 0.012$) but not for the earlier fixes ($p = 0.27$), and half of the cells have expected counts below 5, so it is only an indication. Severity weighting moves no gap by more than 0.9 points in June 2025 and 1.3 points in November 2026 (Constitutive Entity, from $-1.2$ to +0.1).
+
+\textbf{Size and complexity.} We measured 953 changed file versions across all 473 verified fixes. Size and complexity change the gaps more than severity does. In June 2025, Communicative Action (+1.5 to +7.9) and Registry (+0.6 to +7.3) rise to the level of Constitutive Entity (+7.2), because their fixes changed large, complex files. Two agno files (\texttt{agent.py} and \texttt{team.py}, about 5,900 lines each) were changed by fixes of both components and make up 69\% of Registry's size and 66\% of Communicative Action's. In November 2026, Belief Base grows from +7.4 to +9.5 and Context from +2.5 to +7.0.
+
+\textbf{Ranking stability.} In June 2025, Constitutive Entity is among the three largest positive gaps under all five measures; Registry and Communicative Action join it only when size or complexity is included. In November 2026, Belief Base has the largest positive gap under all five measures. Resource Artifact has the largest negative gap under every measure at both dates.
+
+\begin{table}[H]
+\centering\scriptsize
+\caption{Gap (\RQ{3}, \RQ{4}), single-driver gaps for severity (Sev), size and complexity (Cx), and the equal-weight combined gap (WGap) per component, in percentage points; positive = under-tested. Absolute values of 5 points or more are in bold. Coverage is the line coverage of the component's fix-touched files in five frameworks (both groups of fixes pooled). Rows are sorted by the June 2025 gap.}
+\label{tab:wgap}
+\setlength{\tabcolsep}{2.8pt}
+\begin{tabular}{lrrrrrcrrrrrcr}
+\toprule
+ & \multicolumn{5}{c}{June 2025} & & \multicolumn{5}{c}{November 2026} & & \\
+\cmidrule(lr){2-6}\cmidrule(lr){8-12}
+Component & Gap & Sev & Size & Cx & WGap & & Gap & Sev & Size & Cx & WGap & & Coverage \\
+\midrule
+Constitutive Entity & \textbf{+12.3} & \textbf{+13.2} & \textbf{+5.1} & +3.3 & \textbf{+7.2} & & $-$1.2 & +0.1 & $-$4.9 & \textbf{$-$6.1} & $-$3.6 & & 81.4 \\
+Boundary Artifact & \textbf{+5.0} & +4.8 & +2.7 & +0.8 & +2.8 & & +3.8 & +3.2 & 0.0 & 0.0 & +1.1 & & 95.9 \\
+Belief Base & +2.0 & +1.9 & +4.1 & +2.2 & +2.7 & & \textbf{+7.4} & \textbf{+8.3} & \textbf{+10.2} & \textbf{+10.0} & \textbf{+9.5} & & 54.1$^{a}$ \\
+Communicative Action & +1.5 & +1.6 & \textbf{+8.2} & \textbf{+13.9} & \textbf{+7.9} & & $-$0.3 & $-$0.2 & +1.2 & +1.6 & +0.9 & & 82.1 \\
+Observable Property & +0.6 & $-$0.3 & +0.7 & +1.2 & +0.6 & & +1.5 & +0.3 & $-$0.1 & 0.0 & +0.1 & & 89.8 \\
+Registry & +0.6 & +0.7 & \textbf{+8.3} & \textbf{+12.8} & \textbf{+7.3} & & $-$2.7 & $-$2.8 & $-$1.5 & $-$1.5 & $-$1.9 & & 91.0 \\
+Role & $-$0.3 & $-$0.3 & $-$0.3 & $-$0.3 & $-$0.3 & & $-$0.3 & $-$0.3 & $-$0.3 & $-$0.3 & $-$0.3 & & -- \\
+Trigger & $-$0.5 & $-$0.5 & $-$1.5 & $-$1.7 & $-$1.2 & & $-$1.0 & $-$1.0 & $-$0.4 & +0.1 & $-$0.4 & & 89.5 \\
+Context & $-$0.7 & $-$0.4 & $-$3.7 & $-$4.7 & $-$2.9 & & +2.5 & +2.8 & \textbf{+8.8} & \textbf{+9.3} & \textbf{+7.0} & & 84.3 \\
+Groups & $-$1.9 & $-$1.9 & $-$1.9 & $-$1.9 & $-$1.9 & & $-$0.4 & $-$0.4 & $-$0.6 & $-$0.7 & $-$0.6 & & -- \\
+Plan Body & $-$2.0 & $-$1.9 & $-$4.0 & \textbf{$-$5.5} & $-$3.8 & & +3.1 & +2.7 & +1.1 & +1.3 & +1.7 & & 91.8 \\
+Coordination Artifact & $-$3.2 & $-$3.3 & $-$3.0 & $-$3.9 & $-$3.4 & & $-$1.8 & $-$1.9 & +0.1 & +0.3 & $-$0.5 & & 91.5 \\
+Resource Artifact & \textbf{$-$13.6} & \textbf{$-$13.6} & \textbf{$-$14.7} & \textbf{$-$16.2} & \textbf{$-$14.8} & & \textbf{$-$10.7} & \textbf{$-$10.9} & \textbf{$-$13.8} & \textbf{$-$14.2} & \textbf{$-$13.0} & & 92.6 \\
+\bottomrule
+\end{tabular}\\[2pt]
+{\footnotesize $^{a}$78.3\% without five agno database backend files that need live database servers.}
+\end{table}
+
+\textbf{Coverage.} We ran the test suites of five frameworks at the November 2026 snapshot offline with \texttt{pytest-cov}, without API keys or external services: LangGraph, smolagents, agno, \mbox{pydantic-ai} and \mbox{openai-agents-python}. Of the 168 files that verified fixes changed in these frameworks, 114 still existed at the snapshot. Over these files, counted once per component, line coverage was 72.3\%. Without five agno files for the PostgreSQL, MySQL and Firestore backends, which need live database servers (the four main backend files were 11\% to 21\% covered offline), it was 85.5\%. Coverage was lowest in Belief Base (54.1\%, or 78.3\% without these files), the component with the largest positive gap in November 2026, followed by Constitutive Entity (81.4\%) and Communicative Action (82.1\%). Per framework, coverage ranged from 53.3\% (agno) to 98.6\% (\mbox{pydantic-ai}). Because it covers only 5 of 38 frameworks and depends on which tests can run offline, we report coverage as context rather than as a weight.
+
+\FloatBarrier
+\begin{finding}
+\textbf{Finding 5.} Weighting bug fixes by severity, size and complexity does not change the November 2026 result: memory and knowledge stores remain the most under-tested component, and tools and data handling the most over-tested, at both dates. In June 2025, configuration code stays among the most under-tested, while registration and messaging code join it only when the size of the fixed files counts. In the five frameworks where coverage could be measured, the code of Belief Base had the lowest line coverage.
+\end{finding}
+
+%==========================================================
+\section{Discussion}
+\label{sec:discussion}
+
+\subsection{Tests Follow Control, Bugs Follow Integration}
+Developers test the code they control and can check deterministically: tools, parsers and data \mbox{handling}. In June 2025, bug fixes outweighed tests in the code where agents meet the outside world: configuration, security and connectors to external services.
+
+Over 17 months, testing effort moved toward these integration areas. This suggests that projects may respond, at least partly, to where they experience failures. The gap did not vanish, however. It moved to memory and knowledge stores, whose share of bug fixes rose from 11.4\% to 16.3\% while their share of tests stayed at about 9\%. A single snapshot would have missed this shift, which is why we see repeated measurement (Stage~5) as the most useful part of the framework for practitioners.
+
+The share of fixes that come with a test also rose sharply, mainly in 2026 (Figure~\ref{fig:fwt}). One possible cause is the wider use of AI coding assistants, which we did not measure.
+
+\subsection{The Model Itself Remains Untested}
+The LLM-facing components did not follow the general trend: Plan Body's share of tests fell from 13.9\% to 9.1\% while its share of bug fixes stayed at about 12\%. Fake LLMs that return scripted responses rose from 2.5\% to 4.3\% of all tests, but only in the three largest frameworks; without them, their share fell from 2.1\% to 0.5\%. Where they are used, developers test the code around the model while replacing the model itself. This keeps tests fast and repeatable but leaves the model's behavior unchecked by the test suite. No test at either date uses an LLM evaluation library. Teams may still evaluate model behavior elsewhere, for example with evaluation scripts, benchmarks or production monitoring, which our method does not observe.
+
+\subsection{Connecting Testing and Bug Studies}
+Prior bug studies classify the root causes and symptoms of agent-framework bugs~\cite{zhu2026frameworks,zhang2026dissecting,islam2026agentsfail}, and the original study describes testing practices~\cite{hasan2025testing}. Our results connect the two by measuring, on the same repositories, whether tests are located where bugs occur.
+
+Our data-quality findings matter for future mining studies. One in four sampled application tests was copied third-party code, and more than one in three keyword-matched ``fix'' commits (270 of 743) was not a bug fix, so unverified counts can be misleading.
+
+\subsection{Implications}
+For agent framework developers, the alignment map points to components where tests lag behind bug fixes; in November 2026 this is memory and knowledge stores. Re-running the measurement periodically shows whether new tests follow new failures.
+
+For tool builders, the absence of LLM evaluation libraries in test suites, together with the use of fake LLMs in the largest frameworks, suggests demand for cheap, deterministic ways to check model behavior inside normal unit tests.
+
+Beyond agents, much of the complexity and technical debt of production machine learning systems lies in the configuration and glue code around the models~\cite{sculley2015debt,amershi2019se4ml}; the framework can measure whether their testing follows that risk. In safety-critical and regulated domains such as healthcare and finance, an alignment map could give auditors more informative evidence than overall test counts.
+
+For researchers who mine repositories, copied third-party code and keyword false positives can distort results, and AI raters need to be checked against humans; Stages~1, 3 and~4 make these checks explicit.
+
+%==========================================================
+\section{Threats to Validity}
+\label{sec:threats}
+
+\subsection{Construct Validity}
+The gap compares shares of bug fixes and tests. The weighted gap (Section~\ref{sec:wgap}) adds severity, size and complexity, but its equal weights are a choice, the severity ratings come from the AI rater and were not checked by a human, and size and complexity are measured only on the files that fixes changed, where a few very large files dominate; 12 files deleted by a fix count as size zero, and for 9 files that Python's parser could not read, complexity was estimated from keyword counts. Severity was rated before the labels were revised; 470 of the 473 verified fixes keep that rating, and the 3 commits that became verified fixes only with the revised labels were rated afterwards by the AI rater with the same rubric. Coverage was measured offline for 5 of the 38 frameworks; tests that need API keys or live services did not run, so those values are lower bounds. Test counts are a coarse measure of testing effort, and coverage is not strongly related to test effectiveness~\cite{inozemtseva2014coverage}.
+
+Keyword-selected commits include non-bugs, and some bug fixes do not use these keywords. Assigning a fix to a single component is a judgment, especially for fixes that touch several files. The \RQ{4} pattern rules can miss custom techniques and can match unrelated names (e.g.\ a variable called \texttt{mock\_data} or a non-LLM \texttt{seed}). Only \texttt{test\_*.py} files were scanned, so our findings on LLM evaluation concern test files only. Our extractor keeps each test function with its own decorators, so parametrization at class or fixture level is not counted.
+
+\subsection{Internal Validity}
+All labels come from an AI rater. Section~\ref{sec:validation} checks them against a single human rater, a co-author, so it cannot separate AI error from disagreement between humans, and a co-author may share the authors' view of the categories. The rater used a guide with the same definitions and tie-break rules as the AI rater's prompt, which makes the labels consistent but can raise agreement. The confidence intervals are wide (for example 0.43--0.81 for bug components up to June 2025, and 0.55--1.00 for real-or-not on the same 40 commits) because each check covers 30 to 80 items. The prompt was revised after an earlier check, but the new labels were checked only on items that were not used in that check. With the human labels in place of the AI labels, no gap moved by more than 1.0 point.
+
+\subsection{External Validity}
+We studied Python repositories on GitHub, and \RQ{3} and \RQ{4} cover frameworks only. The November 2026 snapshot is dominated by a few large, active frameworks: \mbox{pydantic-ai}, agno and PraisonAI hold 58.2\% of its tests, and PraisonAI 33.3\% of its candidate fix commits. We therefore report results with and without them. One framework (Letta) left the Python ecosystem between the snapshots. For the comparison with the original study, test counts depend on extraction rules that the original does not fully specify, 48 applications were no longer available, and we excluded one non-application repository.
+
+\subsection{Conclusion Validity}
+Each labeled sample has a margin of error of about $\pm$5 percentage points, so small differences (e.g.\ Belief Base's $-0.5$ in \RQ{4}) are not meaningful. Some component counts are small: 5 of 26 cells in both alignment tests, and 6 of 26 in the November 2026 test without the three largest frameworks, have expected counts below 5, which weakens the $\chi^2$ approximation. Changes between the snapshots are correlations; they do not show that the June 2025 gaps caused the later testing changes.
+
+%==========================================================
+\section{Conclusion and Future Work}
+\label{sec:conclusion}
+
+We proposed a five-stage test--bug alignment framework that compares where a system is tested with where its bugs are fixed, checks its AI-assisted labels against human labels, and repeats the measurement over time.
+
+Applied to 38 open-source agent frameworks, it showed that in June 2025 testing effort was significantly misaligned with bugs. Configuration, security and connectors to external services were under-tested, tools and data handling were over-tested, and only a quarter of bug fixes changed a test.
+
+Seventeen months later, test suites had grown elevenfold, the old gaps had largely closed and most fixes came with a test. A new gap had opened in memory and knowledge stores, and the LLM-facing components had not gained testing share. The comparison with the original study confirmed that tests rely on assertions and test doubles, but found much less parameterized and negative testing. Weighting bug fixes by severity and by the size and complexity of the fixed code did not change the most under-tested component in November 2026, Belief Base, and where coverage could be measured, Belief Base was the least covered. Test--bug alignment is therefore not a fixed property of a project but something that moves, and the framework provides a repeatable way to locate and monitor it.
+
+We plan to extend this work in several directions:
+\begin{itemize}
+  \item measure coverage on more frameworks, including tests that need live services;
+  \item add independent human raters who are not authors, with a discussion round, and check the severity ratings by hand;
+  \item check fix commits for AI co-author tags (for example \texttt{Co-authored-by} lines that name an AI coding assistant) to test whether such tools explain the rise in fixes that come with a test;
+  \item apply Stages~4 and~5 to agentic applications and to agent projects in other languages such as TypeScript;
+  \item classify the root causes of the verified bugs and relate them to prior taxonomies~\cite{zhu2026frameworks,zhang2026dissecting};
+  \item turn the alignment map into a recommendation step that ranks under-tested components;
+  \item include evaluation scripts outside \texttt{test\_*.py} files, and measure flakiness of tests that call real models~\cite{luo2014flaky,berndt2026flakiness}.
+\end{itemize}
+
+%==========================================================
+\section*{Data Availability}
+The SQLite database with all extracted tests and mined commits is archived on Zenodo at \href{https://doi.org/10.5281/zenodo.25401155}{\mbox{\nolinkurl{https://doi.org/10.5281/zenodo.25401155}}}. The scripts, label sheets, labeling prompt, rater guide, blind validation sheets, severity rubric and the exact commit of every framework and application are on GitHub at \href{https://github.com/koshayXsan/agent-test-bug-alignment}{\mbox{\nolinkurl{https://github.com/koshayXsan/agent-test-bug-alignment}}}.
+
+\section*{Use of AI Tools}
+We used an AI assistant based on a large language model in four parts of this work. (1) Labeling: it labeled the sampled tests at both snapshots and the sampled bug-fix commits of both groups with one written labeling prompt, revised once after an earlier human check (Section~\ref{sec:validation}), and it rated the severity of every verified fix with a written rubric; the severity ratings were not checked by a human. (2) Code: it helped write the Python scripts for mining, sampling, analysis, size and complexity measurement, coverage runs and figures. (3) Writing: it helped draft and edit the text of this paper. (4) Research: it helped search for and summarize related work. A co-author checked a blind sample of 140 AI labels by hand (Section~\ref{sec:validation}); the remaining labels were not reviewed individually. The authors reviewed all code and text, checked every reported number against our data and analysis outputs, and take full responsibility for the content of this paper.
+
+\begin{thebibliography}{99}\small
+
+\bibitem{hasan2025testing}
+M.~M. Hasan, H.~Li, E.~Fallahzadeh, G.~K. Rajbahadur, B.~Adams, and A.~E. Hassan,
+``An empirical study of testing practices in open source AI agent frameworks and agentic applications,''
+\emph{Empirical Software Engineering}, vol.~31, Art.~124, 2026, doi:10.1007/s10664-026-10857-9. Preprint: arXiv:2509.19185.
+
+\bibitem{wang2024survey}
+L.~Wang, C.~Ma, X.~Feng, Z.~Zhang, H.~Yang, J.~Zhang, Z.~Chen, J.~Tang, X.~Chen, Y.~Lin, W.~X. Zhao, Z.~Wei, and J.-R. Wen,
+``A survey on large language model based autonomous agents,''
+\emph{Frontiers of Computer Science}, vol.~18, no.~6, Art.~186345, 2024.
+
+\bibitem{mohammadi2025survey}
+M.~Mohammadi, Y.~Li, J.~Lo, and W.~Yip,
+``Evaluation and benchmarking of LLM agents: A survey,''
+arXiv preprint arXiv:2507.21504, 2025.
+
+\bibitem{dobslaw2025taxonomy}
+F.~Dobslaw, R.~Feldt, J.~Yoon, and S.~Yoo,
+``Challenges in testing large language model based software: A faceted taxonomy,''
+arXiv preprint arXiv:2503.00481, 2025.
+
+\bibitem{zhu2026frameworks}
+X.~Zhu, Y.~Mu, X.~Zhang, T.~Li, C.~Shen, C.~Fang, Y.~Liu, and J.~Zhai,
+``Where agent frameworks fall short: Examining functional challenges and usability concerns,''
+arXiv preprint arXiv:2602.21806, 2026.
+
+\bibitem{zhang2026dissecting}
+X.~Zhang, H.~Zhang, and S.~H. Tan,
+``Understanding bugs in modern agentic frameworks: A study of symptoms, root causes, and triggering conditions,''
+in \emph{Proc. IEEE/ACM Int. Conf. Automated Software Engineering (ASE)}, 2026, doi:10.1145/3832783.3834378.
+
+\bibitem{islam2026agentsfail}
+N.~Islam, R.~S. Ayon, D.~G. Thomas, S.~Ahmed, and M.~Wardat,
+``When agents fail: A comprehensive study of bugs in LLM agents with automated labeling,''
+arXiv preprint arXiv:2601.15232, 2026.
+
+\bibitem{pan2026tangent}
+R.~Pan, T.~Stennett, D.~Sankar, B.~McGinn, A.~Orso, R.~Pavuluri, S.~Sinha, and M.~Vukovic,
+``Tangent: An empirical study of testing practices for LLM-based agent applications,''
+in \emph{Proc. IEEE/ACM Int. Conf. Automated Software Engineering (ASE)}, 2026, doi:10.1145/3832783.3837414.
+
+\bibitem{dai2026qagaps}
+W.~Dai, M.~Openja, J.~Shin, H.~V. Pham, and S.~Wang,
+``A large-scale empirical study of quality assurance practices and gaps in AI agents,''
+arXiv preprint arXiv:2609.17698, 2026.
+
+\bibitem{xiong2026shallow}
+Y.~Xiong, J.~Ge, Z.~Chen, and Y.~Lou,
+``Complex agents, shallow tests: Demystifying and enhancing test adequacy of agent harness in the wild,''
+arXiv preprint arXiv:2610.04921, 2026.
+
+\bibitem{chen2026agentreactive}
+J.~Chen, S.~Chen, H.~Zhu, J.~Cao, J.~Shen, and S.-C. Cheung,
+``Understanding agent-reactive bugs at the model-harness boundary: An empirical study of LLM agent issue reports,''
+arXiv preprint arXiv:2607.15684, 2026.
+
+\bibitem{rahardja2025agentissues}
+A.~W. Rahardja, J.~Liu, W.~Chen, Z.~Chen, and Y.~Lou,
+``Can agent fix agent issues?''
+in \emph{Advances in Neural Information Processing Systems (NeurIPS)}, vol.~38, 2025, pp.~49002--49028.
+
+\bibitem{cemri2025mast}
+M.~Cemri, M.~Z. Pan, S.~Yang, L.~A. Agrawal, B.~Chopra, R.~Tiwari, K.~Keutzer, A.~Parameswaran, D.~Klein, K.~Ramchandran, M.~Zaharia, J.~E. Gonzalez, and I.~Stoica,
+``Why do multi-agent LLM systems fail?''
+arXiv preprint arXiv:2503.13657, 2025.
+
+\bibitem{felderer2014rbt}
+M.~Felderer and I.~Schieferdecker,
+``A taxonomy of risk-based testing,''
+\emph{Int. J. Software Tools for Technology Transfer}, vol.~16, pp.~559--568, 2014.
+
+\bibitem{ghafari2019testability}
+M.~Ghafari, M.~Eggimann, and O.~Nierstrasz,
+``Testability first!''
+in \emph{Proc. ACM/IEEE Int. Symp. Empirical Software Engineering and Measurement (ESEM)}, 2019, pp.~1--6, doi:10.1109/ESEM.2019.8870170.
+
+\bibitem{inozemtseva2014coverage}
+L.~Inozemtseva and R.~Holmes,
+``Coverage is not strongly correlated with test suite effectiveness,''
+in \emph{Proc. Int. Conf. Software Engineering (ICSE)}, 2014, pp.~435--445, doi:10.1145/2568225.2568271.
+
+\bibitem{kochhar2017coverage}
+P.~S. Kochhar, D.~Lo, J.~Lawall, and N.~Nagappan,
+``Code coverage and post-release defects: A large-scale study on open source projects,''
+\emph{IEEE Trans. Reliability}, vol.~66, no.~4, pp.~1213--1228, 2017.
+
+\bibitem{hall2012faultprediction}
+T.~Hall, S.~Beecham, D.~Bowes, D.~Gray, and S.~Counsell,
+``A systematic literature review on fault prediction performance in software engineering,''
+\emph{IEEE Trans. Software Engineering}, vol.~38, no.~6, pp.~1276--1304, 2012.
+
+\bibitem{cochran1977sampling}
+W.~G. Cochran, \emph{Sampling Techniques}, 3rd~ed. New York: Wiley, 1977.
+
+\bibitem{jaccard1912}
+P.~Jaccard, ``The distribution of the flora in the alpine zone,''
+\emph{New Phytologist}, vol.~11, no.~2, pp.~37--50, 1912.
+
+\bibitem{wilson1927}
+E.~B. Wilson, ``Probable inference, the law of succession, and statistical inference,''
+\emph{Journal of the American Statistical Association}, vol.~22, no.~158, pp.~209--212, 1927.
+
+\bibitem{cohen1960}
+J.~Cohen, ``A coefficient of agreement for nominal scales,''
+\emph{Educational and Psychological Measurement}, vol.~20, no.~1, pp.~37--46, 1960.
+
+\bibitem{boissier2013jacamo}
+O.~Boissier, R.~H. Bordini, J.~F. H\"ubner, A.~Ricci, and A.~Santi,
+``Multi-agent oriented programming with JaCaMo,''
+\emph{Science of Computer Programming}, vol.~78, no.~6, pp.~747--761, 2013.
+
+\bibitem{sliwerski2005szz}
+J.~\'Sliwerski, T.~Zimmermann, and A.~Zeller,
+``When do changes induce fixes?''
+in \emph{Proc. Int. Workshop on Mining Software Repositories (MSR)}, 2005, pp.~1--5, doi:10.1145/1082983.1083147.
+
+\bibitem{sculley2015debt}
+D.~Sculley, G.~Holt, D.~Golovin, E.~Davydov, T.~Phillips, D.~Ebner, V.~Chaudhary, M.~Young, J.-F. Crespo, and D.~Dennison,
+``Hidden technical debt in machine learning systems,''
+in \emph{Advances in Neural Information Processing Systems (NeurIPS)}, vol.~28, 2015, pp.~2503--2511.
+
+\bibitem{amershi2019se4ml}
+S.~Amershi, A.~Begel, C.~Bird, R.~DeLine, H.~Gall, E.~Kamar, N.~Nagappan, B.~Nushi, and T.~Zimmermann,
+``Software engineering for machine learning: A case study,''
+in \emph{Proc. Int. Conf. Software Engineering: Software Engineering in Practice (ICSE-SEIP)}, 2019.
+
+\bibitem{luo2014flaky}
+Q.~Luo, F.~Hariri, L.~Eloussi, and D.~Marinov,
+``An empirical analysis of flaky tests,''
+in \emph{Proc. ACM SIGSOFT Int. Symp. Foundations of Software Engineering (FSE)}, 2014, pp.~643--653.
+
+\bibitem{berndt2026flakiness}
+A.~Berndt, T.~Bach, R.~Gemulla, M.~Kessel, and S.~Baltes,
+``On the flakiness of LLM-generated tests for industrial and open-source database management systems,''
+in \emph{Proc. Int. Conf. Software Engineering: Software Engineering in Practice (ICSE-SEIP)}, 2026. Preprint: arXiv:2601.08998.
+
+\bibitem{mccabe1976}
+T.~J. McCabe,
+``A complexity measure,''
+\emph{IEEE Transactions on Software Engineering}, vol.~SE-2, no.~4, pp.~308--320, 1976.
+
+\end{thebibliography}
+
+\end{document}

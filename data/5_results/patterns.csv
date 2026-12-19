@@ -1,0 +1,11 @@
+pattern,ours_pct,paper_pct
+Parameterized Testing,9.1,28.7
+Test Double,31.3,23.9
+Hyperparameter Control,0.5,0.5
+Assertion Based Testing,81.6,81.5
+DeepEval,0.0,0.0
+Membership Testing,17.9,15.9
+Mock Assertion,8.3,14.5
+Negative Test,16.0,27.4
+Snapshot Testing,2.9,5.3
+Value Range Analysis,4.0,3.5

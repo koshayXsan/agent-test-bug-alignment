@@ -1,0 +1,27 @@
+Period,Component,Bugs n,Files touched,SLOC,Cyclomatic complexity,Size %,Complexity %,Median SLOC touched per fix
+baseline,Constitutive Entity,41,79,18368,2467,12.3,10.5,242
+baseline,Resource Artifact,40,95,26822,3872,17.9,16.4,235
+baseline,Plan Body,25,39,14811,1976,9.9,8.4,466
+baseline,Belief Base,24,59,20169,2723,13.5,11.6,700
+baseline,Boundary Artifact,20,31,10794,1238,7.2,5.3,448
+baseline,Context,15,24,6166,740,4.1,3.1,281
+baseline,Observable Property,14,30,10244,1722,6.8,7.3,500
+baseline,Communicative Action,11,22,17810,4155,11.9,17.6,363
+baseline,Coordination Artifact,9,20,6714,842,4.5,3.6,964
+baseline,Registry,8,23,17133,3769,11.5,16.0,432
+baseline,Trigger,3,4,568,43,0.4,0.2,165
+baseline,Groups,0,0,0,0,0.0,0.0,0
+baseline,Role,0,0,0,0,0.0,0.0,0
+second,Constitutive Entity,48,79,61665,10518,14.6,13.4,981
+second,Belief Base,43,72,80564,14796,19.1,18.9,1208
+second,Plan Body,32,64,43153,8151,10.2,10.4,922
+second,Boundary Artifact,30,48,32224,5977,7.6,7.6,664
+second,Resource Artifact,26,43,28702,5012,6.8,6.4,619
+second,Observable Property,19,25,23603,4431,5.6,5.7,842
+second,Context,19,47,56784,10944,13.5,14.0,1319
+second,Coordination Artifact,17,25,35200,6702,8.4,8.6,3421
+second,Communicative Action,15,29,30537,5958,7.2,7.6,1069
+second,Registry,10,22,20952,3924,5.0,5.0,1572
+second,Trigger,3,3,7299,1723,1.7,2.2,738
+second,Groups,1,3,632,111,0.2,0.1,632
+second,Role,0,0,0,0,0.0,0.0,0

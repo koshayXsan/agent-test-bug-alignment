@@ -1,0 +1,27 @@
+Period,Component,Tests %,Bugs %,Gap (RQ3),Weighted bugs %,Size %,Complexity %,Severity gap,Size gap,Complexity gap,Risk %,Weighted gap
+baseline,Constitutive Entity,7.2,19.5,12.3,20.4,12.3,10.5,13.2,5.1,3.3,14.4,7.2
+baseline,Resource Artifact,32.6,19.0,-13.6,19.0,17.9,16.4,-13.6,-14.7,-16.2,17.8,-14.8
+baseline,Plan Body,13.9,11.9,-2.0,12.0,9.9,8.4,-1.9,-4.0,-5.5,10.1,-3.8
+baseline,Belief Base,9.4,11.4,2.0,11.3,13.5,11.6,1.9,4.1,2.2,12.1,2.7
+baseline,Boundary Artifact,4.5,9.5,5.0,9.3,7.2,5.3,4.8,2.7,0.8,7.3,2.8
+baseline,Context,7.8,7.1,-0.7,7.4,4.1,3.1,-0.4,-3.7,-4.7,4.9,-2.9
+baseline,Observable Property,6.1,6.7,0.6,5.8,6.8,7.3,-0.3,0.7,1.2,6.7,0.6
+baseline,Communicative Action,3.7,5.2,1.5,5.3,11.9,17.6,1.6,8.2,13.9,11.6,7.9
+baseline,Coordination Artifact,7.5,4.3,-3.2,4.2,4.5,3.6,-3.3,-3.0,-3.9,4.1,-3.4
+baseline,Registry,3.2,3.8,0.6,3.9,11.5,16.0,0.7,8.3,12.8,10.5,7.3
+baseline,Trigger,1.9,1.4,-0.5,1.4,0.4,0.2,-0.5,-1.5,-1.7,0.7,-1.2
+baseline,Groups,1.9,0.0,-1.9,0.0,0.0,0.0,-1.9,-1.9,-1.9,0.0,-1.9
+baseline,Role,0.3,0.0,-0.3,0.0,0.0,0.0,-0.3,-0.3,-0.3,0.0,-0.3
+second,Constitutive Entity,19.5,18.3,-1.2,19.6,14.6,13.4,0.1,-4.9,-6.1,15.9,-3.6
+second,Belief Base,8.9,16.3,7.4,17.2,19.1,18.9,8.3,10.2,10.0,18.4,9.5
+second,Plan Body,9.1,12.2,3.1,11.8,10.2,10.4,2.7,1.1,1.3,10.8,1.7
+second,Boundary Artifact,7.6,11.4,3.8,10.8,7.6,7.6,3.2,0.0,0.0,8.7,1.1
+second,Resource Artifact,20.6,9.9,-10.7,9.7,6.8,6.4,-10.9,-13.8,-14.2,7.6,-13.0
+second,Observable Property,5.7,7.2,1.5,6.0,5.6,5.7,0.3,-0.1,0.0,5.8,0.1
+second,Context,4.7,7.2,2.5,7.5,13.5,14.0,2.8,8.8,9.3,11.7,7.0
+second,Coordination Artifact,8.3,6.5,-1.8,6.4,8.4,8.6,-1.9,0.1,0.3,7.8,-0.5
+second,Communicative Action,6.0,5.7,-0.3,5.8,7.2,7.6,-0.2,1.2,1.6,6.9,0.9
+second,Registry,6.5,3.8,-2.7,3.7,5.0,5.0,-2.8,-1.5,-1.5,4.6,-1.9
+second,Trigger,2.1,1.1,-1.0,1.1,1.7,2.2,-1.0,-0.4,0.1,1.7,-0.4
+second,Groups,0.8,0.4,-0.4,0.4,0.2,0.1,-0.4,-0.6,-0.7,0.2,-0.6
+second,Role,0.3,0.0,-0.3,0.0,0.0,0.0,-0.3,-0.3,-0.3,0.0,-0.3

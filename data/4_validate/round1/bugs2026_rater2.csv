@@ -1,0 +1,41 @@
+item_id,Real bug fix?,Component
+C01,Yes,Communicative Action
+C02,No,
+C03,No,
+C04,Yes,Constitutive Entity
+C05,Yes,Boundary Artifact
+C06,Yes,Context
+C07,No,
+C08,Yes,Resource Artifact
+C09,Yes,Resource Artifact
+C10,Yes,Constitutive Entity
+C11,No,
+C12,Yes,Boundary Artifact
+C13,Yes,Belief Base
+C14,Yes,Plan Body
+C15,Yes,Plan Body
+C16,Yes,Communicative Action
+C17,No,
+C18,Yes,Plan Body
+C19,Yes,Coordination Artifact
+C20,No,
+C21,Yes,Resource Artifact
+C22,Yes,Constitutive Entity
+C23,Yes,Resource Artifact
+C24,Yes,Registry
+C25,Yes,Constitutive Entity
+C26,Yes,Belief Base
+C27,Yes,Plan Body
+C28,Yes,Belief Base
+C29,No,
+C30,Yes,Resource Artifact
+C31,Yes,Coordination Artifact
+C32,No,
+C33,Yes,Constitutive Entity
+C34,No,
+C35,Yes,Belief Base
+C36,Yes,Coordination Artifact
+C37,Yes,Observable Property
+C38,Yes,Context
+C39,Yes,Context
+C40,Yes,Resource Artifact

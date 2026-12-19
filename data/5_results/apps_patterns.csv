@@ -1,0 +1,11 @@
+Pattern,Frameworks (ours),Apps (ours),Apps no vendored (ours),Apps (paper)
+Parameterized Testing,9.1,10.4,11.4,26.1
+Test Double,31.3,23.2,30.1,20.5
+Hyperparameter Control,0.5,0.3,0.3,0.8
+Assertion Based Testing,81.6,77.5,78.5,72.9
+DeepEval,0.0,0.0,0.0,1.1
+Membership Testing,17.9,12.3,14.2,21.6
+Mock Assertion,8.3,8.9,11.4,10.0
+Negative Test,16.0,18.5,17.6,22.9
+Snapshot Testing,2.9,2.6,3.5,0.5
+Value Range Analysis,4.0,6.3,5.5,6.0

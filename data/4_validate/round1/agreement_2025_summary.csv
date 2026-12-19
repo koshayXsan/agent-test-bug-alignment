@@ -1,0 +1,7 @@
+measure,n,agree_pct,kappa,kappa_ci_low,kappa_ci_high,mean_jaccard
+Tests component (all),60,66.7,0.61,0.48,0.75,
+Tests component (June 2025 items),30,76.7,0.72,0.53,0.88,
+Tests component (Nov 2026 items),30,56.7,0.51,0.3,0.69,
+Tests patterns mean Jaccard (June 2025 items),30,66.7,,,,0.86
+Bugs real fix? (Yes/No),40,80.0,0.55,0.29,0.79,
+Bugs component (both say real),24,58.3,0.53,0.3,0.74,

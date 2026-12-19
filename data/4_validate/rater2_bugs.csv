@@ -1,0 +1,81 @@
+item_id,Real bug fix?,Component
+B01,No,
+B02,Yes,Belief Base
+B03,Yes,Constitutive Entity
+B04,No,
+B05,Yes,Belief Base
+B06,Yes,Belief Base
+B07,Yes,Resource Artifact
+B08,No,
+B09,Yes,Belief Base
+B10,No,
+B11,Yes,Plan Body
+B12,Yes,Resource Artifact
+B13,Yes,Constitutive Entity
+B14,Yes,Coordination Artifact
+B15,Yes,Observable Property
+B16,Yes,Resource Artifact
+B17,No,
+B18,Yes,Belief Base
+B19,Yes,Context
+B20,Yes,Registry
+B21,No,
+B22,Yes,Observable Property
+B23,No,
+B24,Yes,Plan Body
+B25,Yes,Context
+B26,No,
+B27,Yes,Trigger
+B28,No,
+B29,Yes,Plan Body
+B30,Yes,Plan Body
+B31,No,
+B32,Yes,Resource Artifact
+B33,Yes,Belief Base
+B34,Yes,Boundary Artifact
+B35,Yes,Communicative Action
+B36,No,
+B37,Yes,Constitutive Entity
+B38,Yes,Boundary Artifact
+B39,Yes,Resource Artifact
+B40,Yes,Groups
+B41,Yes,Resource Artifact
+B42,Yes,Boundary Artifact
+B43,Yes,Observable Property
+B44,Yes,Coordination Artifact
+B45,Yes,Resource Artifact
+B46,Yes,Plan Body
+B47,Yes,Coordination Artifact
+B48,Yes,Resource Artifact
+B49,Yes,Boundary Artifact
+B50,Yes,Belief Base
+B51,Yes,Plan Body
+B52,Yes,Belief Base
+B53,Yes,Coordination Artifact
+B54,Yes,Boundary Artifact
+B55,Yes,Constitutive Entity
+B56,Yes,Belief Base
+B57,Yes,Coordination Artifact
+B58,No,
+B59,Yes,Resource Artifact
+B60,Yes,Resource Artifact
+B61,Yes,Plan Body
+B62,Yes,Communicative Action
+B63,Yes,Resource Artifact
+B64,No,
+B65,No,
+B66,Yes,Communicative Action
+B67,Yes,Resource Artifact
+B68,Yes,Coordination Artifact
+B69,Yes,Belief Base
+B70,No,
+B71,Yes,Belief Base
+B72,Yes,Resource Artifact
+B73,Yes,Resource Artifact
+B74,Yes,Role
+B75,Yes,Boundary Artifact
+B76,Yes,Belief Base
+B77,Yes,Constitutive Entity
+B78,Yes,Registry
+B79,Yes,Belief Base
+B80,Yes,Belief Base

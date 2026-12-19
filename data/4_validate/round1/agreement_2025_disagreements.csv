@@ -1,0 +1,49 @@
+item_id,snapshot,what,Peter,AI,Peter note
+T04,June 2025,Test patterns,Assertion Based Testing; Membership Testing,Membership Testing; Value Range Analysis,
+T07,June 2025,Test patterns,Assertion Based Testing; Snapshot Testing,Assertion Based Testing; Membership Testing; Snapshot Testing,
+T10,Nov 2026,Test component,Trigger,Registry,"Skill loading feeds the prompt, while the test centers on command-to-skill binding; chose Trigger."
+T13,Nov 2026,Test component,Communicative Action,Boundary Artifact,
+T14,June 2025,Test patterns,Assertion Based Testing; Membership Testing; Test Double,Assertion Based Testing; Test Double,
+T15,Nov 2026,Test component,Plan Body,Resource Artifact,
+T16,June 2025,Test component,Constitutive Entity,Coordination Artifact,
+T18,Nov 2026,Test component,Resource Artifact,Observable Property,
+T21,Nov 2026,Test component,Boundary Artifact,Plan Body,Host parsing could be connector setup or configuration; chose Boundary Artifact.
+T22,June 2025,Test patterns,Assertion Based Testing; Membership Testing,Assertion Based Testing,
+T25,June 2025,Test component,Belief Base,Constitutive Entity,
+T27,June 2025,Test component,Boundary Artifact,Plan Body,
+T27,June 2025,Test patterns,Assertion Based Testing; Test Double,Assertion Based Testing,
+T28,Nov 2026,Test component,Belief Base,Context,
+T30,Nov 2026,Test component,Registry,Resource Artifact,
+T31,June 2025,Test component,Coordination Artifact,Resource Artifact,The finish status is a workflow control result; chose Coordination Artifact.
+T32,June 2025,Test component,Communicative Action,Coordination Artifact,
+T33,Nov 2026,Test component,Resource Artifact,Observable Property,
+T34,June 2025,Test patterns,Assertion Based Testing; Test Double,Assertion Based Testing; Membership Testing; Test Double,
+T35,Nov 2026,Test component,Constitutive Entity,Resource Artifact,
+T37,Nov 2026,Test component,Constitutive Entity,Belief Base,
+T39,June 2025,Test component,Resource Artifact,Observable Property,
+T40,Nov 2026,Test component,Constitutive Entity,Boundary Artifact,
+T41,June 2025,Test patterns,Assertion Based Testing; Membership Testing; Test Double,Assertion Based Testing; Test Double,The target is model-client message preparation; chose Plan Body.
+T44,June 2025,Test patterns,Assertion Based Testing; Membership Testing; Parameterized Testing,Assertion Based Testing; Parameterized Testing,
+T49,June 2025,Test component,Communicative Action,Coordination Artifact,"The test spans agent messages, model calls, and streamed events; chose Communicative Action."
+T49,June 2025,Test patterns,Assertion Based Testing; Membership Testing; Test Double,Assertion Based Testing; Negative Test; Test Double,"The test spans agent messages, model calls, and streamed events; chose Communicative Action."
+T52,June 2025,Test patterns,Assertion Based Testing,Assertion Based Testing; Membership Testing,
+T59,Nov 2026,Test component,Communicative Action,Boundary Artifact,
+T60,Nov 2026,Test component,Coordination Artifact,Plan Body,
+B04,,Bug real fix?,No,Yes,"Adds prompt and memory-schema behavior, which appears to be a feature addition."
+B05,,Bug component,Resource Artifact,Communicative Action,
+B06,,Bug real fix?,No,Yes,Introduces stateful flow and persistence functionality.
+B12,,Bug component,Boundary Artifact,Coordination Artifact,
+B14,,Bug component,Resource Artifact,Registry,
+B15,,Bug real fix?,No,Yes,Adds temporary model availability restrictions; no prior incorrect behavior is shown.
+B17,,Bug component,Resource Artifact,Boundary Artifact,Agent identifiers and serialized API data are both changed; chose Resource Artifact for the data conversion.
+B19,,Bug component,Boundary Artifact,Observable Property,
+B21,,Bug component,Boundary Artifact,Constitutive Entity,
+B22,,Bug real fix?,No,Yes,Adds a new ReAct chat format.
+B23,,Bug real fix?,No,Yes,Adds a fee warning/policy check; the diff does not show a correction to previously wrong code.
+B25,,Bug component,Coordination Artifact,Constitutive Entity,
+B26,,Bug real fix?,No,Yes,The diff changes CLI debug presentation and does not show a functional defect correction.
+B31,,Bug component,Role,Groups,The agent input is converted into role-bearing CrewAI agents; the terse diff leaves some uncertainty about the underlying failure.
+B33,,Bug component,Communicative Action,Registry,
+B35,,Bug component,Boundary Artifact,Observable Property,
+B38,,Bug real fix?,No,Yes,"This appears to change test database setup/path behavior, but the diff does not show a clear correction to wrong runtime behavior."
+B39,,Bug real fix?,No,Yes,"The changed files are sample scripts, which the instructions exclude when example-only."

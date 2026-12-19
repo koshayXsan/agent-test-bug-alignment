@@ -1,0 +1,3 @@
+subset,june2025_tests,nov2026_tests,chi2,df,p,cramers_v,cells_expected_lt5,cells
+all,374,384,49.4,12,1.7677752164212847e-06,0.26,3,26
+no top3,290,161,17.9,12,0.11789876953812944,0.2,4,26

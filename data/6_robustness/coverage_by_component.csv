@@ -1,0 +1,12 @@
+component,files,statements,covered,Line coverage %
+Belief Base,27,33890.0,18318.0,54.1
+Constitutive Entity,10,2652.0,2159.0,81.4
+Communicative Action,9,3517.0,2889.0,82.1
+Context,6,2424.0,2043.0,84.3
+Trigger,1,457.0,409.0,89.5
+Observable Property,10,4239.0,3807.0,89.8
+Registry,3,1249.0,1136.0,91.0
+Coordination Artifact,2,3108.0,2844.0,91.5
+Plan Body,41,9887.0,9077.0,91.8
+Resource Artifact,7,5062.0,4689.0,92.6
+Boundary Artifact,9,2867.0,2750.0,95.9

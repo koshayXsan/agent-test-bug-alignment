@@ -1,0 +1,39 @@
+repo,last_commit,group,no_commits_after_2025_06_14
+huggingface/smolagents,2026-11-26,active (Oct-Nov 2026),False
+livekit/agents,2026-11-26,active (Oct-Nov 2026),False
+pydantic/pydantic-ai,2026-11-26,active (Oct-Nov 2026),False
+crewAIInc/crewAI,2026-11-26,active (Oct-Nov 2026),False
+agno-agi/agno,2026-11-26,active (Oct-Nov 2026),False
+kyegomez/swarms,2026-11-26,active (Oct-Nov 2026),False
+VRSEN/agency-swarm,2026-11-26,active (Oct-Nov 2026),False
+langchain-ai/langgraph,2026-11-25,active (Oct-Nov 2026),False
+eosphoros-ai/DB-GPT,2026-11-25,active (Oct-Nov 2026),False
+openai/openai-agents-python,2026-11-25,active (Oct-Nov 2026),False
+MervinPraison/PraisonAI,2026-11-25,active (Oct-Nov 2026),False
+fetchai/uAgents,2026-11-24,active (Oct-Nov 2026),False
+camel-ai/camel,2026-11-23,active (Oct-Nov 2026),False
+griptape-ai/griptape,2026-11-20,active (Oct-Nov 2026),False
+openlit/openlit,2026-11-19,active (Oct-Nov 2026),False
+microsoft/autogen,2026-11-12,active (Oct-Nov 2026),False
+SylphAI-Inc/AdalFlow,2026-10-31,active (Oct-Nov 2026),False
+agentuniverse-ai/agentUniverse,2026-10-25,active (Oct-Nov 2026),False
+letta-ai/letta,2026-10-18,active (Oct-Nov 2026),False
+awslabs/agent-squad,2026-10-02,active (Oct-Nov 2026),False
+crestalnetwork/intentkit,2026-09-16,slowing (Jan-Sep 2026),False
+Intelligent-Internet/ii-agent,2026-08-13,slowing (Jan-Sep 2026),False
+cheshire-cat-ai/core,2026-07-29,slowing (Jan-Sep 2026),False
+AgentOps-AI/agentops,2026-06-25,slowing (Jan-Sep 2026),False
+Upsonic/Upsonic,2026-06-18,slowing (Jan-Sep 2026),False
+InternLM/lagent,2026-04-20,slowing (Jan-Sep 2026),False
+openai/swarm,2026-04-15,slowing (Jan-Sep 2026),False
+melih-unsal/DemoGPT,2026-04-01,slowing (Jan-Sep 2026),False
+QwenLM/Qwen-Agent,2026-03-04,slowing (Jan-Sep 2026),False
+FoundationAgents/MetaGPT,2026-01-21,slowing (Jan-Sep 2026),False
+superduper-io/superduper,2025-09-01,inactive (2025 or earlier),False
+raga-ai-hub/RagaAI-Catalyst,2025-05-16,inactive (2025 or earlier),True
+patched-codes/patchwork,2025-04-18,inactive (2025 or earlier),True
+Div99/agent-protocol,2025-04-07,inactive (2025 or earlier),True
+TransformerOptimus/SuperAGI,2025-01-22,inactive (2025 or earlier),True
+lavague-ai/LaVague,2025-01-21,inactive (2025 or earlier),True
+trypromptly/LLMStack,2024-12-11,inactive (2025 or earlier),True
+dot-agent/nextpy,2024-05-01,inactive (2025 or earlier),True

@@ -1,0 +1,7 @@
+# Python 3.10 or newer (results checked with Python 3.10 and 3.13)
+pandas>=2.3
+numpy>=2.2
+scipy>=1.18
+openpyxl>=3.1
+matplotlib>=3.10
+reportlab>=5.1

@@ -1,0 +1,264 @@
+bug_id,repo,sha,component,severity,reason,severity_source
+158,MervinPraison/PraisonAI,a810d2dd732cfdd50101e4c9f517219c0f1f3354,Resource Artifact,2,tool errors retried wrongly,round 1
+268,MervinPraison/PraisonAI,b66ecd505ebc5fc9550256338658f48e356cf849,Constitutive Entity,2,YAML fields silently dropped,round 1
+281,MervinPraison/PraisonAI,61b0eabf3646232d443f6ce4925bc50c213ed428,Coordination Artifact,2,background timeout error lost,round 1
+326,MervinPraison/PraisonAI,bfd42a1b5891c416950bb3ebb8d541456fc2d8b2,Constitutive Entity,2,CLI breaks with newer Typer,round 1
+419,MervinPraison/PraisonAI,d21d60600f79616f0d2beeea080adc961b8010cd,Resource Artifact,2,file mode and encoding on atomic write,round 1
+439,MervinPraison/PraisonAI,32d4a708a43f5900284cac0d2b46927cfe2d38f1,Observable Property,2,tool stats flush race,round 1
+449,MervinPraison/PraisonAI,d85dc3afdbe213de1b5a75e5e6dbfe208d399c0c,Communicative Action,2,gateway hooks not fired,round 1
+522,MervinPraison/PraisonAI,ed2098555a37a16946b830a3dcae434e96120ed8,Coordination Artifact,2,scheduler one-shot rerun,round 1
+584,MervinPraison/PraisonAI,3250b28893a2cdc0157bfd4b76a28e78c57c37f2,Constitutive Entity,3,unsafe run ids used in export filenames (path safety),round 1
+606,MervinPraison/PraisonAI,82a062316a16f8dfdd7bba2f3f309479937593c6,Resource Artifact,2,redirect responses not closed,round 1
+633,MervinPraison/PraisonAI,b3c55dba4a1a2299f59d82baf567b3b64bd1e63d,Registry,2,plugin dispatched before init succeeds,round 1
+648,MervinPraison/PraisonAI,8de82cfab5a4f692991a461089e5d3bf9117b0f6,Belief Base,2,episodic date filename format,round 1
+709,MervinPraison/PraisonAI,0662f29e548ba780204070e9b57482a08e5f2e50,Observable Property,2,failed tasks reported as success in metrics,round 1
+717,MervinPraison/PraisonAI,8757047f2e76855f2a6cc10cce98039f640140bf,Plan Body,2,structured output continuation,round 1
+776,MervinPraison/PraisonAI,befc8da66c35d9168a55e3f96ad172b419500e0a,Context,2,retrieval_config kwarg rejected,round 1
+808,MervinPraison/PraisonAI,047ad7c1c7d6d5d1576e3624de30f35bc93d9546,Coordination Artifact,2,parallel fail_fast and timeout,round 1
+823,MervinPraison/PraisonAI,d714ff3863566ad7feae273420dd5cc21370c7bf,Plan Body,2,async client bound to wrong loop,round 1
+856,MervinPraison/PraisonAI,8293bd3eeee93c9142b2a8bad32d073f6485696f,Belief Base,2,SQLite memory across threads,round 1
+891,MervinPraison/PraisonAI,e4b81d564b8ca3dbb70ddd8d82c10305426ebe66,Belief Base,2,search backup restarts,round 1
+901,MervinPraison/PraisonAI,47c19a2ff66e462c324b07e071c8059423136b43,Constitutive Entity,3,permission policy not enforced on run path (security),round 1
+935,MervinPraison/PraisonAI,4e0c2850cfdd2c1065e44eb047af38157ea357bc,Boundary Artifact,2,YAML re-entry in profiled run,round 1
+962,MervinPraison/PraisonAI,bfa65d18e6d58ae930085222d7bce6a69037537f,Belief Base,2,session import overwrite race,round 1
+976,MervinPraison/PraisonAI,05493b760e18067101e7d81e1d9917d3d5a68386,Belief Base,2,cross-session memory recall,round 1
+977,MervinPraison/PraisonAI,a2b52f66941755970278961866f25bc571d780cb,Constitutive Entity,2,guardrail block returns None,round 1
+1002,MervinPraison/PraisonAI,a8dbd18cd42a9d3dd398724a5fcedff0a72f4de7,Plan Body,2,explicit zero options dropped,round 1
+1086,MervinPraison/PraisonAI,f2cc8b212bc963d3a77297cb7db191deb9e59da8,Registry,2,plugin guardrail and policy types not wired,round 1
+1207,MervinPraison/PraisonAI,40a8e96b8a6a7372f6af72f99ac91f1e0e094d32,Boundary Artifact,2,chat tool restriction ignored,round 1
+1316,MervinPraison/PraisonAI,21114bde6825977ea105100c441143c8199eaa8b,Coordination Artifact,2,repeat() list stringified,round 1
+1337,MervinPraison/PraisonAI,5bfb7d0d36cde4d92a185160a0bce369ae6f79b8,Constitutive Entity,3,credentialed requests not pinned to origin (credential leak),round 1
+1371,MervinPraison/PraisonAI,d55c7a1e04ea91d6564d26feff51285d3270d607,Constitutive Entity,2,wrapper auto-merge and async bridge defaults,round 1
+1374,MervinPraison/PraisonAI,bc27af8c1397b717f51e6a8b8f0c704ab4139938,Constitutive Entity,2,spend cap not enforced,round 1
+1387,MervinPraison/PraisonAI,abc01a202900eb00852a061bb5e3c25f5a59fb4d,Constitutive Entity,2,approval grants ignored,round 1
+1396,MervinPraison/PraisonAI,58d1f5f6f4bf2baa7bae44ea03fc7d93e330169d,Belief Base,2,memory backend dropped,round 1
+1527,MervinPraison/PraisonAI,75c48371a3b67bd004b1e1298b42f14ee2342d0e,Belief Base,2,retry backoff and SQLite close,round 1
+1639,MervinPraison/PraisonAI,ace59ede5e50372e296da436236f1591862205ec,Boundary Artifact,2,search billed as LLM prompt,round 1
+1692,MervinPraison/PraisonAI,7e98368745088e09b6c3a3629d941d3b63d00643,Constitutive Entity,2,shim module identity,round 1
+1693,MervinPraison/PraisonAI,a942df600faae962119adec9ee4ae5e2720e651b,Constitutive Entity,2,wrapper shim and async bridge,round 1
+1780,MervinPraison/PraisonAI,74f9f8535e87257974a033dfd969510aad67cc11,Plan Body,2,cached dispatcher keeps old model,round 1
+1792,MervinPraison/PraisonAI,e1c3dd8a8a024ccfda1af1f930d2bc4d082bb446,Registry,2,handoff objects in tools,round 1
+1805,MervinPraison/PraisonAI,c904372fccfa36e4ccbf2f0e52ab44aaf8ee55db,Constitutive Entity,2,empty guardrails list raises,round 1
+1827,MervinPraison/PraisonAI,af95798c932add12d8e2053ed8f10be6ccf543f7,Constitutive Entity,2,channel drop-ins not gated,round 1
+1855,MervinPraison/PraisonAI,5d5d4c3aa767a56881fe63a740d6ffed596f5c5a,Constitutive Entity,3,launch auth not enforced on public bind (security),round 1
+1860,MervinPraison/PraisonAI,742681c8afffd0df51185f31ca38a2516ad8a211,Constitutive Entity,2,sandbox Python version mismatch,round 1
+1863,MervinPraison/PraisonAI,264dcd8a95103131e4e082efc3af976e43385405,Constitutive Entity,2,image option ignored on E2B/Modal,round 1
+1869,MervinPraison/PraisonAI,e81d0e55dee639a2a4a1a1acfa5371f1712b012d,Registry,2,managed ps lookup,round 1
+1930,MervinPraison/PraisonAI,958c1dcda7956a1a777c750de04d435b57d5a323,Constitutive Entity,2,knowledge URLs shown in warning,round 1
+1940,MervinPraison/PraisonAI,c31861470b2b4e425de9e81b23204197ee89b84c,Boundary Artifact,2,rejected verbose kwarg in profiled run,round 1
+1969,MervinPraison/PraisonAI,79a0941098618193f96bad74579bb229f4ee38ea,Communicative Action,2,after_tool return ignored,round 1
+2069,MervinPraison/PraisonAI,b94a14309041fa635fdefc903c1a8bfec8d001fb,Belief Base,2,run ledger recovery on boot,round 1
+2070,MervinPraison/PraisonAI,bd3cc0453ce064c964c1ebf603f3e64c339d7070,Constitutive Entity,2,gateway config path,round 1
+2084,MervinPraison/PraisonAI,c9e2dcb824bbe19d91657d00fe7697fbc4de93af,Communicative Action,2,parked replies not redelivered,round 1
+2216,MervinPraison/PraisonAI,86dd01a0e2f36cff6cf60b4eb97e69ad2a0a5342,Constitutive Entity,3,unauthenticated public bind and confinement (security),round 1
+2221,MervinPraison/PraisonAI,15858cf254d976d26538fced92d36ef34f510d06,Coordination Artifact,2,manager task identified by name,round 1
+2230,MervinPraison/PraisonAI,cd0aa898ae52fa3a267509c51ce3095f7347ab09,Resource Artifact,2,gateway status serialization,round 1
+2233,MervinPraison/PraisonAI,7aadc2869aa5bd0e57cd53cf8aa354c9099e5629,Resource Artifact,2,command output not bounded,round 1
+2249,MervinPraison/PraisonAI,ca06462b62dd5dd3a50ae83440ff48ca7d7ce1bb,Constitutive Entity,2,alias missing from package root,round 1
+2251,MervinPraison/PraisonAI,213d255d33c0bb33be9152c1350616a369e0c0a4,Constitutive Entity,2,environment loader and leaked container,round 1
+2257,MervinPraison/PraisonAI,77a815adcc021fb37332fe4d1a0263a5d47b37c3,Boundary Artifact,2,fallback when Rich missing,round 1
+2317,MervinPraison/PraisonAI,5ed306c5da8bc749e566c205baf624ff62dee8bd,Coordination Artifact,2,gather exception isolation and atomic writes,round 1
+2340,MervinPraison/PraisonAI,c974f212da4cb12ef63b018452ad9b711ab7b1c3,Registry,2,unresolved tools at gateway start,round 1
+2341,MervinPraison/PraisonAI,30017afee56e7f815fe491e20d3f2278e8ed4916,Constitutive Entity,2,deploy config merge,round 1
+2342,MervinPraison/PraisonAI,2f44441a31e9279192e2811b8159b4ca7930cd53,Boundary Artifact,2,--no-rules not propagated,round 1
+2465,MervinPraison/PraisonAI,c169bc73e214dee94b8185171d690337c7f7df77,Coordination Artifact,2,hard timeout and cancellation,round 1
+2468,MervinPraison/PraisonAI,2a81e48638986ba21f6dd726929d1398efe18c1a,Belief Base,2,team history lost on YAML resume,round 1
+2508,MervinPraison/PraisonAI,97678251f6d94a5a722783c3e3d7d2fa4a4722fe,Belief Base,2,resume session selection,round 1
+2641,MervinPraison/PraisonAI,4c0b1bf202195c47e80e567ab2fd8a002d24ffe8,Constitutive Entity,2,legacy config written and path expansion,round 1
+2648,MervinPraison/PraisonAI,6e6a49e3cf338d54313d12742e4c3b11a6648afb,Communicative Action,3,security hooks skipped for async tools,round 1
+2720,MervinPraison/PraisonAI,6fae262213793821667dab644078f623a78f3098,Boundary Artifact,2,browser extension dispatch and watchdog,round 1
+2821,MervinPraison/PraisonAI,c1e35fecd67054bd33c81dc1f924b73fb064ae68,Constitutive Entity,2,autonomy budget scope,round 1
+2851,MervinPraison/PraisonAI,061b26941006919c558f427d5010558f34b465cb,Resource Artifact,2,embedding dimension lookup case,round 1
+2881,MervinPraison/PraisonAI,f50ef796a10d2296fbb74347f6d50da051f08662,Communicative Action,2,scheduler delivery target,round 1
+2974,MervinPraison/PraisonAI,2931af5ba4d32562c4fc21dd4456422b5d4f219e,Belief Base,2,async session parity,round 1
+3004,MervinPraison/PraisonAI,081a61b653b3094655444eda115082984edc0081,Belief Base,3,async persistence data loss and security bypass,round 1
+3026,MervinPraison/PraisonAI,b5fee2d168d06a5f322cbd70a8ef424fc4f59da4,Communicative Action,2,hook-modified input ignored,round 1
+3029,MervinPraison/PraisonAI,5dc80e9624a6560b30e26efb5e214f82612f01a1,Context,2,max_steps budget,round 1
+3052,MervinPraison/PraisonAI,d60d187d6aed2814b4da2ff59347f1e6c54b8b78,Boundary Artifact,2,Windows piped stdin blocks,round 1
+3096,MervinPraison/PraisonAI,26bef52ea1992f62bcc321b72f70690a72e741a6,Boundary Artifact,2,None-safe command checks,round 1
+3176,MervinPraison/PraisonAI,a1dd0e2c797d14bcac2d0b9d97fda2652e24e480,Boundary Artifact,1,help output,round 1
+3177,MervinPraison/PraisonAI,40e63b0d46226516671adf52da70a5d108191876,Constitutive Entity,3,approval prefix matched too broadly (security),round 1
+3190,MervinPraison/PraisonAI,408af29d73b71516345f7a93280b3234511ed381,Communicative Action,2,failed send treated as delivered,round 1
+3305,MervinPraison/PraisonAI,4d899d2c6ef4e9ab52ced6901a17bb42e27c938f,Coordination Artifact,2,orphaned kanban run closes,round 1
+3350,MervinPraison/PraisonAI,072639a5c2b49a5ba8ebb5ef43dbe32270a5e209,Observable Property,2,undefined call in enable_telemetry,round 1
+3500,MervinPraison/PraisonAI,ca4413c6f81e345a5f11d276a0f72eebde9d6af4,Boundary Artifact,2,only first MCP server wired,round 1
+3520,MervinPraison/PraisonAI,5e8edda5ffdce24af517906caf58448573d06114,Constitutive Entity,2,webhook verifier name,round 1
+3526,MervinPraison/PraisonAI,3fd37b5bc6025debc64915b8bd09d28de4d627a0,Belief Base,2,cross-store session resume,round 1
+3743,MervinPraison/PraisonAI,74273677a8f5d07d42d3999c4f485968b88b9fde,Belief Base,3,session messages lost on concurrent saves (data loss),round 1
+3778,MervinPraison/PraisonAI,c1db6317c869ec49b5833f7c53195cd2deac64e3,Belief Base,2,stale session history read,round 1
+3780,MervinPraison/PraisonAI,0e0241d15f4d302cc31de867af3a33ea1f4a052e,Boundary Artifact,2,gateway port collision,round 1
+4106,MervinPraison/PraisonAI,f949814af80708c42f88911de87b8366e12f385f,Belief Base,2,SingleStore metadata parsing,round 1
+4153,MervinPraison/PraisonAI,09f01919d2a4f28e0fb3724e87e444d79b62ce40,Boundary Artifact,3,duplicate CLI argument crashes parser for all commands,round 1
+4164,MervinPraison/PraisonAI,5931ad00bef8104ee8465bc0361180181a72ddb2,Belief Base,2,MongoDB search index creation,round 1
+4203,MervinPraison/PraisonAI,05dc3b5223aba822612f0a75f77d4cd374816279,Resource Artifact,2,tool arguments in streaming mode,round 1
+4222,MervinPraison/PraisonAI,4bc3ad97a192a59f640d13e17a0b43329478f9c4,Context,3,agents got placeholder instead of real task context (silent wrong result),round 1
+4238,MervinPraison/PraisonAI,7f0f8d5ed9cff18431f6348d81cc75456d3593ae,Observable Property,3,execute() hangs on telemetry,round 1
+4408,MervinPraison/PraisonAI,09dcf9c1147d20c0f9efdfae7092df0680cf53cc,Plan Body,2,array parameters missing items for OpenAI,round 1
+4457,SylphAI-Inc/AdalFlow,46d256d398ae53ea9f1bd6ebfb9d8856a147dfcd,Observable Property,1,tracing span name,round 1
+4531,Upsonic/Upsonic,70c6b2ddca65d6082bbf6b78542c090e0654e6c2,Context,2,Milvus disconnect hangs,round 1
+4545,Upsonic/Upsonic,1d30e17edaa4daa431092004ef640e7ad977b35b,Boundary Artifact,2,MCP close and tool docstring,round 1
+4632,VRSEN/agency-swarm,9f50bce27be216cecdea6ed202ce5f342b8b9f64,Constitutive Entity,2,OAuth issuer not forwarded,round 1
+4653,VRSEN/agency-swarm,0bc2ad69bb40076159c44b27e9c4618c1a930739,Registry,2,test files loaded as tools,round 1
+4716,VRSEN/agency-swarm,0726e849c77ffc277dcb8a7d5ca08577995fbc09,Plan Body,2,Codex provider routing,round 1
+4745,VRSEN/agency-swarm,daf94894293ed7efdba98c8e71466a76601bfcdb,Boundary Artifact,1,bridge output in TUI,round 1
+4773,VRSEN/agency-swarm,9e894ae665a0a2307a804281e47a5d284d8d9cd0,Constitutive Entity,2,proxy defaults on restore,round 1
+4826,VRSEN/agency-swarm,9dab5f875345ba84da9682e0e7c29fa46d8dee64,Plan Body,2,upload client from agent context,round 1
+4901,VRSEN/agency-swarm,66f2616f8b66c51849c5050df36c2ecffcf1b9e8,Context,2,caller context dict mutated,round 1
+4916,VRSEN/agency-swarm,ba05838c39c332b375c4ab72fac70eed886af02f,Context,2,guardrail no-op traces in history,round 1
+4948,VRSEN/agency-swarm,d329d9fecf309471bdbef721d3b316989c001591,Communicative Action,2,Anthropic handoff ordering,round 1
+4954,VRSEN/agency-swarm,08c6d44c6866810b5cbac32747273fd6985818e5,Belief Base,2,LiteLLM tool outputs not persisted,round 1
+5121,agentuniverse-ai/agentUniverse,d525286aa45f77e3b642cdc91840bd0b2d6106bb,Resource Artifact,2,special tokens in splitter,round 1
+5166,agentuniverse-ai/agentUniverse,977382a8d72a793013c52860f97644f4f5a0b61d,Belief Base,2,Chroma delete with several filters,round 1
+5211,agentuniverse-ai/agentUniverse,6dd3a5d005fcd0cd1cd1c5cdb699f81ea5612070,Boundary Artifact,2,MCP resources on cancel,round 1
+5231,agentuniverse-ai/agentUniverse,06bf951d54a6a9b1aa4e6d31af5e8bd83ba0bca7,Belief Base,2,scalar trace payloads,round 1
+5240,agentuniverse-ai/agentUniverse,386fc3f6319de28fbd712949b8231632f3f74fda,Context,2,optional segments exceed budget,round 1
+5264,agentuniverse-ai/agentUniverse,966f6da1c1b3c6044e7eaf68144e9c5429bab2c5,Resource Artifact,2,partial JSON ending in escape,round 1
+5275,agentuniverse-ai/agentUniverse,9001b8ac8353156f25c4c3d52e863aaa803cd058,Constitutive Entity,1,Pydantic v2 deprecation,round 1
+5310,agentuniverse-ai/agentUniverse,0dada5ea4c3324cfe44b1d2d144306e28991167a,Resource Artifact,2,empty image caption,round 1
+5364,agentuniverse-ai/agentUniverse,7e35b094b71f30559532c05a720e8e9aa666f490,Constitutive Entity,3,unsafe archive paths (path traversal),round 1
+5399,agentuniverse-ai/agentUniverse,b7d070482b5ce8bb74c3303a4ad0bd7450a32c1a,Context,2,input mapping shared,round 1
+5447,agno-agi/agno,ef08317a8cd1addf2ae797b59cacc0fd67d9057c,Plan Body,2,OpenAI schema title beside ref,round 1
+5485,agno-agi/agno,11d144107895933cc6dc668eb520f7b850595d06,Constitutive Entity,2,newer Codex SDK,round 1
+5587,agno-agi/agno,a95ba81e036f6f01114091ba0d4877856d67768b,Observable Property,1,tracing attribute limits,round 1
+5708,agno-agi/agno,13d3c9469c7a9a6dd82caecc73ba4cc3b16e8ce2,Belief Base,2,failed delete reported as missing,round 1
+5784,agno-agi/agno,e75921a683d015e82d271ca96e52b11beec095e1,Belief Base,3,session JSON double-encoded in SQLite (data corruption),round 1
+5857,agno-agi/agno,5cc8b1bc443b887f35502d98e460553fabb596d7,Belief Base,3,tool cache shared across users (data leak),round 1
+5879,agno-agi/agno,678051366f14fe21de347b58a400bd707d5bebea,Constitutive Entity,3,SQL injection,round 1
+5939,agno-agi/agno,850d7e527f1a81c63822beac49988284c5496d25,Observable Property,1,timer elapsed value,round 1
+5988,agno-agi/agno,f1a5354f04b27aa024ea6ceb057eefbaeb4f4324,Constitutive Entity,3,auth header leaked to other hosts,round 1
+6075,agno-agi/agno,7595e14087488fbcc79b33ec70ca1da96204af94,Boundary Artifact,2,MCP connection failure crashes agent,round 1
+6189,agno-agi/agno,531fbe9e097cbbb1ac28761c7dc95fa265da54c7,Plan Body,2,reasoning model detection,round 1
+6210,agno-agi/agno,65061d7ce64f358d4662be4dd91174a40a2fed63,Context,2,AG-UI input stored as history,round 1
+6312,agno-agi/agno,b5a32a37ae82a6cf64a0dbf6294b24a576629883,Context,2,duplicate Chroma ids fail batch,round 1
+6446,agno-agi/agno,24bca525cbaf268b580e6aa7c066ebd765c01dd5,Belief Base,2,async DB tables not created,round 1
+6505,agno-agi/agno,de8f8595a1c463f48c1f77688bc3008a96f5e034,Belief Base,2,Postgres fixes,round 1
+6607,agno-agi/agno,eda41bcec8778ee12ae8503588396308c0114b13,Context,2,dependencies not passed to retrievers,round 1
+6672,agno-agi/agno,923eda16b7bed49afb1893865db536372d423715,Constitutive Entity,2,embedder import when OpenAI missing,round 1
+6688,agno-agi/agno,7e25ebcf393a8480bfac43b9a366f4f00230f04c,Boundary Artifact,2,Slack replies to all messages,round 1
+6776,agno-agi/agno,962d21bcef8a1150b1557e74e993fbb1be599abc,Boundary Artifact,2,empty memories in API,round 1
+6821,agno-agi/agno,7282e274a592657fb61b88e47e0f05cce02d8910,Observable Property,2,continue run with run_id only,round 1
+6906,agno-agi/agno,557ca4e0824d0e1adfde2467bbfdd07512dbb38a,Belief Base,2,media in in-memory sessions,round 1
+6944,agno-agi/agno,49ddb490206aa4f31cf8a498a321dfa5be19dfec,Resource Artifact,2,WhatsApp version default,round 1
+6992,agno-agi/agno,aec4fa65965b2dca7cf1a365862a6c506d05e643,Plan Body,2,Gemini schema parsing,round 1
+7117,agno-agi/agno,f1614b34cf1ffb43a28019554b42c3148573c342,Trigger,2,team coordinate system message,round 1
+7154,awslabs/agent-squad,c286d76eb2e6a2069f79ee5b17fdfcd4dca8d082,Boundary Artifact,2,KB citations missing,round 1
+7201,camel-ai/camel,2bc29333d3423720a65225e9005b46a523555939,Resource Artifact,2,GitHub recursive file listing,round 1
+7231,camel-ai/camel,fd5f34858c05283a2b7b1e42f0d62283e8043e4a,Plan Body,2,third-party stream detection,round 1
+7303,camel-ai/camel,61eb0facbdb6e3661ef26f7a3d00d785a3ccd8ea,Context,2,system message in memory,round 1
+7316,camel-ai/camel,df20dc57dc32b498cc662312f29257623e34d9e9,Coordination Artifact,2,workforce subtask status,round 1
+7370,crestalnetwork/intentkit,bd9dc386de82c467b8e0e287499c173fe9855172,Resource Artifact,2,tool errors and utility LLM cost,round 1
+7403,crestalnetwork/intentkit,3e9c72f0fbb09198ff868bfcda8232f16c994ce4,Registry,2,unavailable skills listed,round 1
+7417,crestalnetwork/intentkit,af0a0077a0d332112089af6ac09af70b728eb252,Resource Artifact,2,file extensions on uploads,round 1
+7475,crestalnetwork/intentkit,71b02afda8c44953f028e33c9507c814d0eb9d61,Resource Artifact,2,async web3 client,round 1
+7808,crewAIInc/crewAI,ab8588771a6077f8620590306999f683278fb431,Resource Artifact,2,Tavily defaults ignored,round 1
+7809,crewAIInc/crewAI,bf6fd3a0972dd72fe1ff568c243e87e3b8408d35,Context,2,flat Chroma metadata filters,round 1
+7812,crewAIInc/crewAI,c5733e9aae3f6554174abfb9f48a9cf20829dc10,Resource Artifact,2,converter output format,round 1
+7908,crewAIInc/crewAI,60a2261c756ec325ff242df37401abe8659667fe,Belief Base,3,private memories leaked to other callers,round 1
+7972,crewAIInc/crewAI,e836a191cfe524feb519c6952a458c9f1e1ff0ef,Boundary Artifact,1,error message text,round 1
+8042,crewAIInc/crewAI,8e462056196349b3134ad7adcb5f354058332645,Coordination Artifact,2,human feedback fails open,round 1
+8053,crewAIInc/crewAI,704db1d66fe6281e008e34a8f6d3809ddba36713,Plan Body,2,context window mapping,round 1
+8183,crewAIInc/crewAI,56b6594669f299e0132bde562f60ff78cb2d889d,Constitutive Entity,2,package dependency typo,round 1
+8215,crewAIInc/crewAI,4e9331a2c8db1017f697c911d1632f2532251816,Constitutive Entity,2,custom trained-agents file ignored,round 1
+8305,crewAIInc/crewAI,f070ce8abd6aac58bf4931bdb41f22bfb3a7d85b,Plan Body,2,llm parameter in human feedback,round 1
+8319,crewAIInc/crewAI,1ac5801578974f43802087ab22f084e8a80ae84f,Registry,2,tool errors and name collisions,round 1
+8343,crewAIInc/crewAI,76b5f72e81844e7ee592db87317a96f2e05636ca,Communicative Action,2,event scope popped twice,round 1
+8427,crewAIInc/crewAI,08e15ab2678b9248ab27de6bb60882a0b6986964,Plan Body,2,default model,round 1
+8498,crewAIInc/crewAI,9f1d7d1aa91bba036a9d69677243f3362541945e,Belief Base,2,Flow state with BaseModel entries,round 1
+8534,eosphoros-ai/DB-GPT,9d50d0a55071a040a8cb7684b3b6acfa13cc7c47,Constitutive Entity,2,missing graph config,round 1
+8539,eosphoros-ai/DB-GPT,d1d398eb7ab2b2b3c9dc53fa376594a3600a7458,Context,3,knowledge space scoping and benchmark security,round 1
+8609,eosphoros-ai/DB-GPT,db69d44068133ed80781c799a6d8cb89d89f6759,Resource Artifact,2,merged Excel cells,round 1
+8637,fetchai/uAgents,19978ca042d703968166e2c81d289d3f3ef5a4ee,Constitutive Entity,2,Agentverse config for status update,round 1
+8662,griptape-ai/griptape,c6eefc346ce7c8018de02262ce971e1f635a9c2f,Plan Body,2,sampling params for one model,round 1
+8664,griptape-ai/griptape,4096099cc0542a1a4f1734219bea3c5bc7b0e284,Plan Body,2,Ollama token usage missing,round 1
+8756,huggingface/smolagents,83ff2f7ed09788e130965349929f8bd5152e507e,Observable Property,2,token count when usage is None,round 1
+8775,huggingface/smolagents,23a4dcd872a0137d7ecf1872f3170777dea203e7,Resource Artifact,2,kwargs in local Python executor,round 1
+8830,kyegomez/swarms,cf89bb188b57d40282835f6e8782f5b4700c1c8d,Registry,2,tool parameter descriptions,round 1
+8860,kyegomez/swarms,557172cbe8f32957091270480ad3df17a43e59ae,Plan Body,2,vision check raised for unknown models,round 1
+8915,kyegomez/swarms,f0032031852e19692cda44f1c8e2bc5fbb75db49,Registry,2,duplicate tool names ran the wrong tool,round 1
+8928,kyegomez/swarms,86861789ad5f7490da14a136447fcde807d30802,Constitutive Entity,2,agent loader order and concurrency flag,round 1
+8953,kyegomez/swarms,7b3d10fd024e49f4c3d9197180faab7434de47db,Trigger,2,router not given agent roster,round 1
+8954,kyegomez/swarms,b0fb147804daf8ea2a7ce6b229e79192c880e8fa,Observable Property,2,agents in dict not counted,round 1
+8995,kyegomez/swarms,2d7faf1846430e06063bb23bc4aeea219e8f28c6,Context,2,unknown models limited to 4096 tokens,round 1
+9027,kyegomez/swarms,d5ef38b8d7e8fde5c66e822eb49976f55b712d13,Constitutive Entity,2,import fails when workspace cannot be created,round 1
+9136,kyegomez/swarms,ad8016a518a1c7a66b12162e713573bf29074bcb,Resource Artifact,2,LLM output parsing exceptions and import,round 1
+9284,langchain-ai/langgraph,e77a5cb08c1f3ff306d997dd76fc7169afdab5ea,Constitutive Entity,2,deploy ignores Docker context,round 1
+9289,langchain-ai/langgraph,a6731f436700c7d46a9224ccd3a0e0ce3a5bfdb5,Belief Base,2,channel value lost on reducer change,round 1
+9298,langchain-ai/langgraph,9d92f33cca143926c563deb87ce377397883cd92,Belief Base,2,fork snapshot starts nodes that never ran,round 1
+9365,langchain-ai/langgraph,5d5a64120e31c23655755985df48568e6b23a978,Belief Base,2,messages without ids in checkpoints,round 1
+9383,langchain-ai/langgraph,85cd64ed69e6f4d794804dd3a8feec2d3ead6304,Belief Base,2,JSON blobs not revived,round 1
+9513,langchain-ai/langgraph,18633bc99e6b9ae7c11fc9d2ec050e271c569701,Observable Property,1,warning stack level,round 1
+9555,letta-ai/letta,54c346f85be930fd43d96d8a7c5a9f9e63a4f0ec,Belief Base,2,invalid kwarg in memory client init,round 1
+9604,letta-ai/letta,7517c28bdee342712be0b89ad79244108eb86dd1,Belief Base,3,regex destroyed memory blocks (data loss),round 1
+9613,letta-ai/letta,4ced91d9223c1c92c51024b9c9504cf97c393c25,Belief Base,2,soft-deleted files still listed,round 1
+9648,letta-ai/letta,9198561f60c8c5a9ffc05668ad2102ddd187e04d,Constitutive Entity,3,local file access via image content (security),round 1
+9721,letta-ai/letta,411bb639905e8f457bcdb6b6ced0f2533ab5b638,Plan Body,2,upstream provider errors handling,round 1
+9723,letta-ai/letta,ddcfeb26b1f2de284ec862b70a1b30ad69a6f3f4,Boundary Artifact,2,MCP tool errors re-raised,round 1
+9771,letta-ai/letta,3709be28dd8561f4a3f2c7720117c35b34bfefea,Plan Body,2,Google GenAI validation errors,round 1
+9824,letta-ai/letta,372c8dcc850dc9b5160ff461fd4299ab31b1744b,Context,2,conversation_id missing in constructor,round 1
+9952,letta-ai/letta,febe6efaacf05be17f3c42485849d68a246ea07c,Constitutive Entity,2,empty secrets cannot clear,round 1
+9963,letta-ai/letta,9fbefb62a0baa767bd1b354d9a470ef02757e9c1,Observable Property,2,tracing middleware JSON parse error,round 1
+9969,letta-ai/letta,b83e7c1cf9aa5806acfb35154ea04ce29c53fd90,Belief Base,2,null bytes rejected by Postgres,round 1
+10006,letta-ai/letta,82de08be42f177bf163a3425edfbbfdce52b165b,Groups,2,agent undefined in group call sites,round 1
+10045,letta-ai/letta,8c616a2093944f234256066f8d192ffd7bb7861f,Trigger,2,sleeptime agent context prompt,round 1
+10106,letta-ai/letta,d903056a43c3fe162f38836c1306d33bd633ab20,Resource Artifact,2,Vertex structured output type error,round 1
+10220,letta-ai/letta,d09f321af7e11fa4e0dcb2b87c4fa4e71b3659be,Belief Base,2,pagination order wrong,round 1
+10324,letta-ai/letta,c33c7a98a9c1ff4c1ace8d2134bb2ad5345854c8,Belief Base,2,agent export broken over 50 messages,round 1
+10354,livekit/agents,8b202a2abc49db9339b2e4ae3639293e58aeabfc,Plan Body,2,incomplete function calls dispatched,round 1
+10383,livekit/agents,03f4e493869459c0d94e287ac365be2e63da15f0,Communicative Action,2,closed channel memory leak,round 1
+10404,livekit/agents,5b29bd978178bce336129e4366e91548f3561fc6,Coordination Artifact,2,agent stuck after forced interrupt,round 1
+10460,livekit/agents,853c9dc66db5942ed68b35f1df5e6eb1eceae477,Constitutive Entity,2,invalid TTS option combination,round 1
+10471,livekit/agents,07cdbcfc6d8cc4c664130c9130ef160fa59f29f3,Coordination Artifact,2,stale preemptive generation,round 1
+10478,livekit/agents,40552342d7546e6eac4a959bbe29c7a17d8d63ba,Communicative Action,2,end of speech not emitted,round 1
+10485,livekit/agents,aa1f18707b413f268e1d3aa9375e69f2ae94e5bc,Coordination Artifact,2,task speech cut on shutdown,round 1
+10533,livekit/agents,b58e83f5c77d5b4bd4c8586793885151a91c4c83,Boundary Artifact,2,recorder hangs on encoder failure,round 1
+10538,livekit/agents,f4e09769607880c6f14cb3d3dcd34ca5b13f42e2,Plan Body,2,nullable literal schemas,round 1
+10610,livekit/agents,e5024c76dc82dab24ec37b368aa759510d285d83,Observable Property,1,tracing span end time,round 1
+10729,livekit/agents,182b6a4e0415ccae422b9e56cdb975df29792a53,Context,2,tool calls left unanswered,round 1
+10778,livekit/agents,e81cf3b23d52c9ec1f831900d8c93d4eab484b24,Plan Body,2,double retries with vendor SDK,round 1
+10791,livekit/agents,97651f49bc2f58c83c481e21904de7964c17b7fb,Coordination Artifact,2,interim interruptions,round 1
+10800,livekit/agents,87ef1b15f11239fa1e4cec9f6eace72b71904830,Coordination Artifact,2,realtime turn dropped on timeout,round 1
+10808,livekit/agents,c57fc00c5ceeb2d4ccdcbcb93184809cdea4bbb8,Coordination Artifact,2,away timer not reset,round 1
+10827,livekit/agents,a890a9beae563c4dae940321ffe00a22b3044a1c,Resource Artifact,2,DTMF sent to wrong room,round 1
+10837,livekit/agents,129d75a8760f73ef99e99f756f6467505751b1c2,Boundary Artifact,2,provider status errors lost,round 1
+10847,livekit/agents,b5045e139401457a474acac43228549e473175b8,Plan Body,2,orphaned realtime response,round 1
+10910,livekit/agents,ab6e8a1caf0b87ae019173aae28f26babb510776,Constitutive Entity,2,session close hangs on shutdown,round 1
+11016,livekit/agents,c67f450dc8b416d2e6e7b5e02a8196b8e1143ad1,Communicative Action,2,TTS flush message unhandled,round 1
+11032,livekit/agents,2503f6f31edd437de424217e441f910989426a66,Boundary Artifact,2,fallback STT aligned transcript,round 1
+11065,livekit/agents,e2f0f3e3de53a68db5f9134e6c06db1a64d910fe,Communicative Action,2,callbacks moved to caller,round 1
+11173,livekit/agents,6d388b2141eb68a3926372e9ed452088f6ec2ebe,Constitutive Entity,2,AWS credential resolver passed as tuple,round 1
+11181,livekit/agents,4d882177d427e779edae94c9999b1ac9c10bac80,Boundary Artifact,2,TTS punctuation handling,round 1
+11296,livekit/agents,811d0880666e4c55a089f5ab37be597c6ffbb3b2,Boundary Artifact,2,STT timing values,round 1
+11334,livekit/agents,b7fe3bc4d96ce19c1e7a436c11d4ed8c5eafe4d6,Context,2,user messages out of order,round 1
+11399,microsoft/autogen,a666c650478f6925b37238b4529e86ebc3500330,Belief Base,2,Redis store serialization,round 1
+11530,openai/openai-agents-python,cd437f0a6a0b5075ae37ae954b94d531f88e6866,Belief Base,2,streamed handoff lost after append failure,round 1
+11562,openai/openai-agents-python,93164242fdc72157db97b7e15b1792b47071df8d,Constitutive Entity,2,sandbox read grants too broad,round 1
+11606,openai/openai-agents-python,8bed1415a9058a554e02d57965f793efb5d35fdf,Belief Base,2,session transformations lost,round 1
+11613,openai/openai-agents-python,0567c1ba91ec8bc38ab6d4f815767c8cf01c015a,Boundary Artifact,2,TTS dtype spellings,round 1
+11615,openai/openai-agents-python,020e5ab492dcdd9bc407fc9bf905954613efe338,Communicative Action,2,stream not woken on cancel,round 1
+11673,openai/openai-agents-python,a77d37e6bc8ea81757dc79b66fe6074eca51f25b,Constitutive Entity,2,explicit client options ignored,round 1
+11674,openai/openai-agents-python,057ab1019aa3d7e0e5984aa4166c497256567f46,Observable Property,1,logger level handling,round 1
+11704,openai/openai-agents-python,f251c70c0c204a6ec3892034331a16e67e20dc5b,Coordination Artifact,2,interruption list shared,round 1
+11766,openai/openai-agents-python,37b7a035b1ce877a63daaaa0b1cbef226ba51e85,Context,2,empty turns dropped from history,round 1
+11831,openai/openai-agents-python,bfcfcfc9d807c69a939ce4ab7f1be8e13e18e577,Plan Body,2,interrupt truncation past audio,round 1
+11851,openai/openai-agents-python,b5465c705e80746b9bcb080429905ade45b11d8d,Communicative Action,2,audio dispatcher spins while idle,round 1
+11878,openai/openai-agents-python,fe41cc39e00396aa77bad216fb35bc6f515cfb5f,Observable Property,2,error details on streaming result,round 1
+11892,openai/openai-agents-python,658bfc488b6e5c320d3d1f561b5ba6445d0d8d41,Resource Artifact,2,structured tool errors encoding,round 1
+12080,openai/openai-agents-python,4b5a0b89cd28b384ee8c71b34f6861a0d9ed69a1,Resource Artifact,2,string shell command split into characters,round 1
+12088,openai/openai-agents-python,8025ed0b426f7bdc63e489d1bfc1b9af5c3f3f2b,Plan Body,2,unset fields sent to Responses API,round 1
+12108,openai/openai-agents-python,48ad4aae1958da31ec15d4884457a4d322e980fb,Resource Artifact,2,None text in output,round 1
+12164,openai/openai-agents-python,0b396daeedc746d3449ce6c721a013569f5e8574,Plan Body,1,model name type literals,round 1
+12165,openai/openai-agents-python,02e8b03df5690f6602107c5a2d3be308b1c2a680,Observable Property,2,trace payload fields rejected,round 1
+12238,openai/openai-agents-python,05dc79da727485574f15ddc7385a0a40cba6234a,Belief Base,2,Redis SSL with redis-py 7,round 1
+12391,openlit/openlit,29c774d06d1e2dbb5912e448f7fb2807376dff89,Observable Property,2,streaming spans not ended,round 1
+12421,openlit/openlit,38507dae3ed23c075f4ce5034a89db453a950d20,Observable Property,2,meter set up when metrics disabled,round 1
+12423,openlit/openlit,3eb106840a372e5c993e89048b8948a4ba913293,Observable Property,1,trace role names,round 1
+12525,pydantic/pydantic-ai,d380fd30893475e425a9a53f80033e43b49ff46f,Plan Body,2,retried requests send empty media,round 1
+12537,pydantic/pydantic-ai,6dffd379b181086704507dfde003ba4a258f81e2,Belief Base,2,compaction and persistence findings,round 1
+12589,pydantic/pydantic-ai,fd7edb635b5b65575246b5ab11beb85a69ae5094,Resource Artifact,2,filesystem discovery paths,round 1
+12880,pydantic/pydantic-ai,f9306286c19e47e9e9ff95ba8ddc7f3629adef2b,Boundary Artifact,2,MCP cancel scope error,round 1
+12955,pydantic/pydantic-ai,77b77f48858986837c46230dcc46d597a3bb5ef2,Plan Body,2,builtin tool check with several models,round 1
+12981,pydantic/pydantic-ai,f4c52ad09018e11ae00f7937b519423ae6f97654,Boundary Artifact,2,Vercel AI SDK v5 compatibility,round 1
+13010,pydantic/pydantic-ai,0d9d384f40a98ea26de22a4bed95ae2b7b76381b,Plan Body,2,Bedrock geo prefixes like us-gov. not recognized: one provider and option,round 2 (new real fix)
+13050,pydantic/pydantic-ai,0242b66b5d1f075850fc85ed098faa98d9ccef7e,Plan Body,2,gpt-oss streaming via Ollama,round 1
+13059,pydantic/pydantic-ai,cd690736f71856ccd74225f8902a1ae299f34a0e,Plan Body,2,thinking summaries sent back wrongly,round 1
+13076,pydantic/pydantic-ai,de0003241b60971faa0ba87e83c84b0203bdcd83,Plan Body,2,raise_for_status in retry transport,round 1

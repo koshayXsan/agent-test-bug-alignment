@@ -1,0 +1,188 @@
+warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+Installed 10 packages in 9ms
+bringing up nodes...
+bringing up nodes...
+
+........................................................................ [  2%]
+........................................................................ [  4%]
+........................................................................ [  6%]
+........................................................................ [  9%]
+.....................................................................s.. [ 11%]
+........................................................................ [ 13%]
+........................................................................ [ 16%]
+........................................................................ [ 18%]
+........................................................................ [ 20%]
+........................................................................ [ 23%]
+........................................................................ [ 25%]
+........................................................................ [ 27%]
+........................................................................ [ 30%]
+........................................................................ [ 32%]
+........................................................................ [ 34%]
+........................................................................ [ 37%]
+........................................................................ [ 39%]
+........................................................................ [ 41%]
+........................................................................ [ 44%]
+........................................................................ [ 46%]
+........................................................................ [ 48%]
+........................................................................ [ 51%]
+........................................................................ [ 53%]
+....ssssssssssssssssssssssss.sssssssssssssss............................ [ 55%]
+........................................................................ [ 58%]
+........................................................................ [ 60%]
+........................................................................ [ 62%]
+........................................................................ [ 65%]
+........................................................................ [ 67%]
+........................................................................ [ 69%]
+........................................................................ [ 72%]
+........................................................................ [ 74%]
+........................................................................ [ 76%]
+........................................................................ [ 79%]
+........................................................................ [ 81%]
+........................................................................ [ 83%]
+........................................................................ [ 86%]
+........................................................................ [ 88%]
+........................................................................ [ 90%]
+........................................................................ [ 93%]
+..........................................................s............. [ 95%]
+.............s.......................................................... [ 97%]
+.................................................................        [100%]
+=============================== warnings summary ===============================
+.venv/lib/python3.13/site-packages/anyio/pytest_plugin.py:14
+.venv/lib/python3.13/site-packages/anyio/pytest_plugin.py:14
+.venv/lib/python3.13/site-packages/anyio/pytest_plugin.py:14
+.venv/lib/python3.13/site-packages/anyio/pytest_plugin.py:14
+.venv/lib/python3.13/site-packages/anyio/pytest_plugin.py:14
+.venv/lib/python3.13/site-packages/anyio/pytest_plugin.py:14
+.venv/lib/python3.13/site-packages/anyio/pytest_plugin.py:14
+.venv/lib/python3.13/site-packages/anyio/pytest_plugin.py:14
+.venv/lib/python3.13/site-packages/anyio/pytest_plugin.py:14
+  /tmp/cov/langchain-ai_langgraph/libs/langgraph/.venv/lib/python3.13/site-packages/anyio/pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.
+  The CallSpec2 alias will be removed in pytest 10.
+  Update imports to use CallSpec instead.
+  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed
+    from _pytest.python import CallSpec2
+
+tests/test_interleave_arrival_order.py::TestInterleaveIntegration::test_interleave_values_and_messages
+tests/test_pregel_stream_events_v3.py::TestStreamV2Sync::test_values_projection
+tests/test_pregel_stream_events_v3.py::TestStreamV2Sync::test_output
+tests/test_pregel_stream_events_v3.py::TestCustomTransformer::test_extension_transformer_with_stream_channel
+  /tmp/cov/langchain-ai_langgraph/libs/langgraph/langgraph/pregel/main.py:3833: LangChainBetaWarning: The v3 streaming protocol on Pregel is experimental.
+    return self._pregel_stream_v3(
+
+tests/test_interleave_arrival_order.py::TestInterleaveIntegration::test_interleave_values_and_messages
+tests/test_pregel_stream_events_v3.py::TestStreamV2Sync::test_values_projection
+tests/test_pregel_stream_events_v3.py::TestStreamV2Sync::test_output
+  /tmp/cov/langchain-ai_langgraph/libs/langgraph/langgraph/pregel/main.py:3675: LangChainBetaWarning: The v3 streaming protocol on Pregel is experimental.
+    return GraphRunStream(graph_iter, mux)
+
+tests/test_interleave_arrival_order.py::TestInterleaveArrivalOrder::test_arrival_order_not_round_robin
+  /tmp/cov/langchain-ai_langgraph/libs/langgraph/tests/test_interleave_arrival_order.py:144: LangChainBetaWarning: The v3 streaming protocol on Pregel is experimental.
+    run = GraphRunStream(None, mux, wire_pump=False)
+
+tests/test_large_cases.py::test_prebuilt_tool_chat
+  /tmp/cov/langchain-ai_langgraph/libs/langgraph/tests/test_large_cases.py:1315: LangGraphDeprecatedSinceV10: create_react_agent has been moved to `langchain.agents`. Please update your import to `from langchain.agents import create_agent`. Deprecated in LangGraph V1.0 to be removed in V2.0.
+    app = create_react_agent(model, tools)
+
+tests/test_large_cases_async.py: 18 warnings
+tests/test_large_cases.py: 60 warnings
+tests/test_pregel_async.py: 58 warnings
+tests/test_trace_policy.py: 24 warnings
+  /tmp/cov/langchain-ai_langgraph/libs/langgraph/tests/fake_tracer.py:58: PydanticDeprecatedSince20: The `copy` method is deprecated; use `model_copy` instead. See the docstring of `BaseModel.copy` for details about how to handle `include` and `exclude`. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.14/migration/
+    return run.copy(
+
+tests/test_pregel_async.py::test_awaited_task_returns_its_value_under_astream_events[v1-None]
+tests/test_pregel_async.py::test_awaited_task_returns_its_value_under_astream_events[v1-30]
+  /tmp/cov/langchain-ai_langgraph/libs/langgraph/.venv/lib/python3.13/site-packages/anyio/_backends/_asyncio.py:2330: LangChainDeprecationWarning: astream_events version='v1' is deprecated. Use version='v2' or astream instead.
+    retval = await coro
+
+tests/test_large_cases_async.py::test_conditional_graph_state[memory]
+tests/test_large_cases_async.py::test_conditional_graph_state[sqlite_aio]
+  /tmp/cov/langchain-ai_langgraph/libs/langgraph/.venv/lib/python3.13/site-packages/anyio/_backends/_asyncio.py:2330: LangChainDeprecationWarning: astream_log is deprecated. Use astream instead.
+    retval = await coro
+
+tests/test_large_cases_async.py::test_prebuilt_tool_chat
+  /tmp/cov/langchain-ai_langgraph/libs/langgraph/tests/test_large_cases_async.py:1070: LangGraphDeprecatedSinceV10: create_react_agent has been moved to `langchain.agents`. Please update your import to `from langchain.agents import create_agent`. Deprecated in LangGraph V1.0 to be removed in V2.0.
+    app = create_react_agent(model, tools)
+
+tests/test_pregel_stream_events_v3.py::TestMemoryBounds::test_async_unsubscribed_projections_never_accumulate
+  /tmp/cov/langchain-ai_langgraph/libs/langgraph/tests/test_pregel_stream_events_v3.py:1729: LangChainBetaWarning: The v3 streaming protocol on Pregel is experimental.
+    run = await _build_simple_graph().astream_events(
+
+tests/test_pregel_stream_events_v3.py::TestMemoryBounds::test_async_unsubscribed_projections_never_accumulate
+tests/test_pregel_stream_events_v3.py::TestStreamV2Async::test_values_projection
+  /tmp/cov/langchain-ai_langgraph/libs/langgraph/langgraph/pregel/main.py:3729: LangChainBetaWarning: The v3 streaming protocol on Pregel is experimental.
+    return AsyncGraphRunStream(graph_aiter, mux)
+
+tests/test_pregel_stream_events_v3.py::TestStreamV2Async::test_values_projection
+  /tmp/cov/langchain-ai_langgraph/libs/langgraph/tests/test_pregel_stream_events_v3.py:566: LangChainBetaWarning: The v3 streaming protocol on Pregel is experimental.
+    run = await _build_simple_graph().astream_events(
+
+tests/test_pregel_stream_events_v3.py::TestOutputWithoutValuesTransformer::test_async_output_without_values_transformer
+  /tmp/cov/langchain-ai_langgraph/libs/langgraph/tests/test_pregel_stream_events_v3.py:1030: LangChainBetaWarning: The v3 streaming protocol on Pregel is experimental.
+    run = AsyncGraphRunStream(_parts(), mux)
+
+tests/test_pregel_stream_events_v3.py::TestAsyncTransformerLane::test_handler_astream_with_scheduled_work
+  /tmp/cov/langchain-ai_langgraph/libs/langgraph/tests/test_pregel_stream_events_v3.py:1658: LangChainBetaWarning: The v3 streaming protocol on Pregel is experimental.
+    run = await _build_simple_graph().astream_events(
+
+tests/test_runnable.py::test_config_ensured_async
+  /tmp/cov/langchain-ai_langgraph/libs/langgraph/tests/test_runnable.py:414: RuntimeWarning: coroutine 'test_config_ensured_async.<locals>.func' was never awaited
+    await RunnableCallable(func).ainvoke("test")
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+tests/test_stream_events_v3.py::TestV2Invoke::test_values_default
+  /tmp/cov/langchain-ai_langgraph/libs/langgraph/tests/test_stream_events_v3.py:389: LangGraphDeprecatedSinceV11: Accessing GraphOutput via `result[key]` is deprecated. Use `result.value` to access the output value directly, or `result.interrupts` for interrupts. Deprecated in LangGraph V1.1 to be removed in V3.0.
+    assert result["value"] == "x_a_b"
+
+tests/test_stream_events_v3.py::TestV2Invoke::test_values_default
+  /tmp/cov/langchain-ai_langgraph/libs/langgraph/tests/test_stream_events_v3.py:390: LangGraphDeprecatedSinceV11: Accessing GraphOutput via `result[key]` is deprecated. Use `result.value` to access the output value directly, or `result.interrupts` for interrupts. Deprecated in LangGraph V1.1 to be removed in V3.0.
+    assert result["items"] == ["a", "b"]
+
+tests/test_stream_events_v3.py::TestV2Invoke::test_invoke_v2_graph_output_interrupt_compat
+  /tmp/cov/langchain-ai_langgraph/libs/langgraph/tests/test_stream_events_v3.py:428: LangGraphDeprecatedSinceV11: Accessing GraphOutput via `key in result` is deprecated. Use `result.value` to access the output value directly, or `result.interrupts` for interrupts. Deprecated in LangGraph V1.1 to be removed in V3.0.
+    assert INTERRUPT in result
+
+tests/test_stream_events_v3.py::TestV2Invoke::test_invoke_v2_graph_output_interrupt_compat
+  /tmp/cov/langchain-ai_langgraph/libs/langgraph/tests/test_stream_events_v3.py:429: LangGraphDeprecatedSinceV11: Accessing GraphOutput via `result[key]` is deprecated. Use `result.value` to access the output value directly, or `result.interrupts` for interrupts. Deprecated in LangGraph V1.1 to be removed in V3.0.
+    assert result[INTERRUPT] == result.interrupts
+
+tests/test_stream_events_v3.py::TestV2Invoke::test_invoke_v2_graph_output_interrupt_compat
+  /tmp/cov/langchain-ai_langgraph/libs/langgraph/tests/test_stream_events_v3.py:430: LangGraphDeprecatedSinceV11: Accessing GraphOutput via `result[key]` is deprecated. Use `result.value` to access the output value directly, or `result.interrupts` for interrupts. Deprecated in LangGraph V1.1 to be removed in V3.0.
+    assert len(result[INTERRUPT]) > 0
+
+tests/test_stream_events_v3.py::TestV2Invoke::test_invoke_v2_graph_output_no_interrupts
+  /tmp/cov/langchain-ai_langgraph/libs/langgraph/tests/test_stream_events_v3.py:437: LangGraphDeprecatedSinceV11: Accessing GraphOutput via `key in result` is deprecated. Use `result.value` to access the output value directly, or `result.interrupts` for interrupts. Deprecated in LangGraph V1.1 to be removed in V3.0.
+    assert INTERRUPT not in result
+
+tests/test_stream_events_v3.py::TestV2InvokeAsync::test_values_default
+  /tmp/cov/langchain-ai_langgraph/libs/langgraph/tests/test_stream_events_v3.py:724: LangGraphDeprecatedSinceV11: Accessing GraphOutput via `result[key]` is deprecated. Use `result.value` to access the output value directly, or `result.interrupts` for interrupts. Deprecated in LangGraph V1.1 to be removed in V3.0.
+    assert result["value"] == "x_a_b"
+
+tests/test_stream_events_v3.py::TestV2InvokeAsync::test_values_default
+  /tmp/cov/langchain-ai_langgraph/libs/langgraph/tests/test_stream_events_v3.py:725: LangGraphDeprecatedSinceV11: Accessing GraphOutput via `result[key]` is deprecated. Use `result.value` to access the output value directly, or `result.interrupts` for interrupts. Deprecated in LangGraph V1.1 to be removed in V3.0.
+    assert result["items"] == ["a", "b"]
+
+tests/test_stream_events_v3.py::TestV2InvokeAsync::test_ainvoke_v2_graph_output_no_interrupts
+  /tmp/cov/langchain-ai_langgraph/libs/langgraph/tests/test_stream_events_v3.py:794: LangGraphDeprecatedSinceV11: Accessing GraphOutput via `key in result` is deprecated. Use `result.value` to access the output value directly, or `result.interrupts` for interrupts. Deprecated in LangGraph V1.1 to be removed in V3.0.
+    assert INTERRUPT not in result
+
+tests/test_stream_messages_transformer.py::TestEndToEnd::test_async_node_calling_astream_v2
+  /tmp/cov/langchain-ai_langgraph/libs/langgraph/tests/test_stream_messages_transformer.py:594: LangChainBetaWarning: The method `BaseChatModel._achat_model_stream_v3` is in beta. It is actively being worked on, so the API may change.
+    stream = await model.astream_events(state["messages"], version="v3")
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.13.18-final-0 _______________
+
+Coverage JSON written to file /tmp/cov/lg_cov.json
+--------------------------- snapshot report summary ----------------------------
+58 snapshots passed.
+============================= slowest 5 durations ==============================
+3.04s call     tests/test_pregel_async.py::test_pregel_loop_refcount
+2.77s call     tests/test_pregel.py::test_pregel_loop_refcount
+2.57s call     tests/test_pregel_async.py::test_max_concurrency_control[sqlite_aio]
+2.36s call     tests/test_pregel_async.py::test_max_concurrency_control[memory]
+2.31s call     tests/test_pregel.py::test_batch_two_processes_in_out
+3047 passed, 43 skipped, 200 warnings in 104.30s (0:01:44)
+test=0

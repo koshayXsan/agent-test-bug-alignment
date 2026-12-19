@@ -1,0 +1,5 @@
+period,version,real_fixes,fix_added_test_pct,chi2,df,p,cramers_v
+up to June 2025,AI labels,210,24.8,40.4,12,6.063685388749603e-05,0.26
+up to June 2025,human labels on the 40 blind items,210,25.2,42.0,12,3.294382075708155e-05,0.27
+June 2025 to Nov 2026,AI labels,263,73.4,29.5,12,0.0033082307933970244,0.21
+June 2025 to Nov 2026,human labels on the 40 blind items,264,73.5,28.3,12,0.005035929150902472,0.21

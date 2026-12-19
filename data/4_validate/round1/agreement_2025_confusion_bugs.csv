@@ -1,0 +1,9 @@
+Peter,Belief Base,Boundary Artifact,Communicative Action,Constitutive Entity,Coordination Artifact,Groups,Observable Property,Plan Body,Registry,Resource Artifact
+Belief Base,1,0,0,0,0,0,0,0,0,0
+Boundary Artifact,0,0,0,1,1,0,2,0,0,0
+Communicative Action,0,0,3,0,0,0,0,0,1,0
+Coordination Artifact,0,0,0,1,3,0,0,0,0,0
+Plan Body,0,0,0,0,0,0,0,3,0,0
+Registry,0,0,0,0,0,0,0,0,1,0
+Resource Artifact,0,1,1,0,0,0,0,0,1,3
+Role,0,0,0,0,0,1,0,0,0,0

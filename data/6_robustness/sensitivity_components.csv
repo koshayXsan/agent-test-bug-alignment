@@ -1,0 +1,27 @@
+Component,period,Tests %,Bugs % (AI),Bugs - Tests (AI),Bugs % (human on 40),Bugs - Tests (human on 40),Gap change
+Constitutive Entity,up to June 2025,7.2,19.5,12.3,20.5,13.3,1.0
+Boundary Artifact,up to June 2025,4.5,9.5,5.0,10.0,5.5,0.5
+Belief Base,up to June 2025,9.4,11.4,2.0,11.0,1.6,-0.4
+Communicative Action,up to June 2025,3.7,5.2,1.5,4.3,0.6,-0.9
+Observable Property,up to June 2025,6.1,6.7,0.6,6.7,0.6,0.0
+Registry,up to June 2025,3.2,3.8,0.6,2.9,-0.3,-0.9
+Role,up to June 2025,0.3,0.0,-0.3,0.5,0.2,0.5
+Trigger,up to June 2025,1.9,1.4,-0.5,1.0,-0.9,-0.4
+Context,up to June 2025,7.8,7.1,-0.7,7.1,-0.7,0.0
+Groups,up to June 2025,1.9,0.0,-1.9,0.0,-1.9,0.0
+Plan Body,up to June 2025,13.9,11.9,-2.0,12.4,-1.5,0.5
+Coordination Artifact,up to June 2025,7.5,4.3,-3.2,4.8,-2.7,0.5
+Resource Artifact,up to June 2025,32.6,19.0,-13.6,19.0,-13.6,0.0
+Belief Base,June 2025 to Nov 2026,8.9,16.3,7.4,15.9,7.0,-0.4
+Boundary Artifact,June 2025 to Nov 2026,7.6,11.4,3.8,11.7,4.1,0.3
+Plan Body,June 2025 to Nov 2026,9.1,12.2,3.1,12.1,3.0,-0.1
+Context,June 2025 to Nov 2026,4.7,7.2,2.5,7.2,2.5,0.0
+Observable Property,June 2025 to Nov 2026,5.7,7.2,1.5,7.2,1.5,0.0
+Role,June 2025 to Nov 2026,0.3,0.0,-0.3,0.0,-0.3,0.0
+Communicative Action,June 2025 to Nov 2026,6.0,5.7,-0.3,5.7,-0.3,0.0
+Groups,June 2025 to Nov 2026,0.8,0.4,-0.4,0.4,-0.4,0.0
+Trigger,June 2025 to Nov 2026,2.1,1.1,-1.0,1.1,-1.0,0.0
+Constitutive Entity,June 2025 to Nov 2026,19.5,18.3,-1.2,17.8,-1.7,-0.5
+Coordination Artifact,June 2025 to Nov 2026,8.3,6.5,-1.8,6.8,-1.5,0.3
+Registry,June 2025 to Nov 2026,6.5,3.8,-2.7,3.8,-2.7,0.0
+Resource Artifact,June 2025 to Nov 2026,20.6,9.9,-10.7,10.2,-10.4,0.3

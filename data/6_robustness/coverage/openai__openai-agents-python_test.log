@@ -1,0 +1,561 @@
+warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+Installed 9 packages in 12ms
+bringing up nodes...
+bringing up nodes...
+
+........................................................................ [  0%]
+........................................................................ [  1%]
+........................s..s.s.......................................... [  1%]
+....s................................................................... [  2%]
+........................................................................ [  2%]
+........................................................................ [  3%]
+........................................................................ [  3%]
+........................................................................ [  4%]
+........................................................................ [  5%]
+........................................................................ [  5%]
+........................................................................ [  6%]
+........................................................................ [  6%]
+........................................................................ [  7%]
+.....................ss....ssssss...s.s..ssssss.ss...................... [  7%]
+........................................................................ [  8%]
+........................................................................ [  8%]
+........................................................................ [  9%]
+........................................................................ [ 10%]
+........................................................................ [ 10%]
+........................................................................ [ 11%]
+........................................................................ [ 11%]
+........................................................................ [ 12%]
+........................................................................ [ 12%]
+........................................................................ [ 13%]
+........................................................................ [ 13%]
+........................................................................ [ 14%]
+........................................................................ [ 15%]
+........................................................................ [ 15%]
+........................................................................ [ 16%]
+........................................................................ [ 16%]
+........................................................................ [ 17%]
+........................................................................ [ 17%]
+........................................................................ [ 18%]
+.......................................................................s [ 18%]
+........................................................................ [ 19%]
+........................................................................ [ 20%]
+........................................................................ [ 20%]
+........................................................................ [ 21%]
+........................................................................ [ 21%]
+........................................................................ [ 22%]
+........................................................................ [ 22%]
+........................................................................ [ 23%]
+........................................................................ [ 24%]
+........................................................................ [ 24%]
+........................................................................ [ 25%]
+........................................................................ [ 25%]
+........................................................................ [ 26%]
+........................................................................ [ 26%]
+........................................................................ [ 27%]
+........................................................................ [ 27%]
+........................................................................ [ 28%]
+........................................................................ [ 29%]
+........................................................................ [ 29%]
+........................................................................ [ 30%]
+........................................................................ [ 30%]
+........................................................................ [ 31%]
+........................................................................ [ 31%]
+........................................................................ [ 32%]
+........................................................................ [ 32%]
+........................................................................ [ 33%]
+........................................................................ [ 34%]
+........................................................................ [ 34%]
+........................................................................ [ 35%]
+........................................................................ [ 35%]
+........................................................................ [ 36%]
+........................................................................ [ 36%]
+........................................................................ [ 37%]
+........................................................................ [ 37%]
+........................................................................ [ 38%]
+............................s........................................... [ 39%]
+........................................................................ [ 39%]
+........................................................................ [ 40%]
+........................................................................ [ 40%]
+........................................................................ [ 41%]
+........................................................................ [ 41%]
+........................................................................ [ 42%]
+........................................................................ [ 42%]
+............................................ss.......................... [ 43%]
+........................................................................ [ 44%]
+........................................................................ [ 44%]
+........................................................................ [ 45%]
+........................................................................ [ 45%]
+.......................................ss............................... [ 46%]
+........................................................................ [ 46%]
+........................................................................ [ 47%]
+........................................................................ [ 48%]
+.....................................................s.................. [ 48%]
+.....................................s.................................. [ 49%]
+........................................................................ [ 49%]
+........................................................................ [ 50%]
+........................................................................ [ 50%]
+........................................................................ [ 51%]
+......................................s................s................ [ 51%]
+........................................................................ [ 52%]
+........................................................................ [ 53%]
+........................................................................ [ 53%]
+........................................................................ [ 54%]
+........................................................................ [ 54%]
+........................................................................ [ 55%]
+........................................................................ [ 55%]
+........................................................................ [ 56%]
+........................................................................ [ 56%]
+........................................................................ [ 57%]
+........................................................................ [ 58%]
+..........................s............................................. [ 58%]
+........................................................................ [ 59%]
+........................................................................ [ 59%]
+........................................................................ [ 60%]
+........................................................................ [ 60%]
+........................................................................ [ 61%]
+........................................................................ [ 61%]
+........................................................................ [ 62%]
+........................................................................ [ 63%]
+........................................................................ [ 63%]
+........................................................................ [ 64%]
+........................................................................ [ 64%]
+........................................................................ [ 65%]
+........................................................................ [ 65%]
+........................................................................ [ 66%]
+........................................................................ [ 66%]
+........................................................................ [ 67%]
+........................................................................ [ 68%]
+........................................................................ [ 68%]
+........................................................................ [ 69%]
+........................................................................ [ 69%]
+........................................................................ [ 70%]
+........................................................................ [ 70%]
+........................................................................ [ 71%]
+........................................................................ [ 72%]
+........................................................................ [ 72%]
+........................................................................ [ 73%]
+........................................................................ [ 73%]
+........................................................................ [ 74%]
+........................................................................ [ 74%]
+........................................................................ [ 75%]
+........................................................................ [ 75%]
+........................................................................ [ 76%]
+........................................................................ [ 77%]
+........................................................................ [ 77%]
+........................................................................ [ 78%]
+........................................................................ [ 78%]
+........................................................................ [ 79%]
+........................................................................ [ 79%]
+........................................................................ [ 80%]
+........................................................................ [ 80%]
+........................................................................ [ 81%]
+........................................................................ [ 82%]
+........................................................................ [ 82%]
+........................................................................ [ 83%]
+........................................................................ [ 83%]
+........................................................................ [ 84%]
+........................................................................ [ 84%]
+........................................................................ [ 85%]
+........................................................................ [ 85%]
+........................................................................ [ 86%]
+........................................................................ [ 87%]
+........................................................................ [ 87%]
+........................................................................ [ 88%]
+........................................................................ [ 88%]
+........................................................................ [ 89%]
+........................................................................ [ 89%]
+........................................................................ [ 90%]
+........................................................................ [ 90%]
+........................................................................ [ 91%]
+........................................................................ [ 92%]
+........................................................................ [ 92%]
+........................................................................ [ 93%]
+........................................................................ [ 93%]
+........................................................................ [ 94%]
+........................................................................ [ 94%]
+........................................................................ [ 95%]
+........................................................................ [ 96%]
+........................................................................ [ 96%]
+........................................................................ [ 97%]
+........................................................................ [ 97%]
+........................................................................ [ 98%]
+........................................................................ [ 98%]
+........................................................................ [ 99%]
+........................................................................ [ 99%]
+............                                                             [100%]
+
+═══════════════════════════════ inline-snapshot ════════════════════════════════
+INFO: inline-snapshot was disabled because you used xdist. This means that tests
+with snapshots will continue to run, but snapshot(x) will only return x and 
+inline-snapshot will not be able to fix snapshots or generate reports.
+
+
+=============================== warnings summary ===============================
+.venv/lib/python3.13/site-packages/anyio/pytest_plugin.py:14
+.venv/lib/python3.13/site-packages/anyio/pytest_plugin.py:14
+.venv/lib/python3.13/site-packages/anyio/pytest_plugin.py:14
+.venv/lib/python3.13/site-packages/anyio/pytest_plugin.py:14
+.venv/lib/python3.13/site-packages/anyio/pytest_plugin.py:14
+.venv/lib/python3.13/site-packages/anyio/pytest_plugin.py:14
+.venv/lib/python3.13/site-packages/anyio/pytest_plugin.py:14
+.venv/lib/python3.13/site-packages/anyio/pytest_plugin.py:14
+.venv/lib/python3.13/site-packages/anyio/pytest_plugin.py:14
+  /tmp/cov/openai_openai-agents-python/.venv/lib/python3.13/site-packages/anyio/pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.
+  The CallSpec2 alias will be removed in pytest 10.
+  Update imports to use CallSpec instead.
+  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed
+    from _pytest.python import CallSpec2
+
+tests/extensions/memory/test_redis_session.py:44
+tests/extensions/memory/test_redis_session.py:44
+tests/extensions/memory/test_redis_session.py:44
+tests/extensions/memory/test_redis_session.py:44
+tests/extensions/memory/test_redis_session.py:44
+tests/extensions/memory/test_redis_session.py:44
+tests/extensions/memory/test_redis_session.py:44
+tests/extensions/memory/test_redis_session.py:44
+  /tmp/cov/openai_openai-agents-python/tests/extensions/memory/test_redis_session.py:44: DeprecationWarning: Call to '__init__' function with deprecated usage of input argument/s 'retry_on_timeout'. (TimeoutError is included by default.) -- Deprecated since version 6.0.0.
+    fake_redis_instance = fakeredis.aioredis.FakeRedis()
+
+.venv/lib/python3.13/site-packages/fakeredis/aioredis.py:244: 8 warnings
+tests/extensions/memory/test_redis_session.py: 67 warnings
+tests/extensions/memory/test_encrypt_session.py: 1 warning
+  /tmp/cov/openai_openai-agents-python/.venv/lib/python3.13/site-packages/fakeredis/aioredis.py:244: DeprecationWarning: Call to '__init__' function with deprecated usage of input argument/s 'lib_name'. (Use 'driver_info' parameter instead. lib_name and lib_version will be removed in a future version.)
+    super().__init__(**kwds)
+
+.venv/lib/python3.13/site-packages/fakeredis/aioredis.py:244: 8 warnings
+tests/extensions/memory/test_redis_session.py: 67 warnings
+tests/extensions/memory/test_encrypt_session.py: 1 warning
+  /tmp/cov/openai_openai-agents-python/.venv/lib/python3.13/site-packages/fakeredis/aioredis.py:244: DeprecationWarning: Call to '__init__' function with deprecated usage of input argument/s 'lib_version'. (Use 'driver_info' parameter instead. lib_name and lib_version will be removed in a future version.)
+    super().__init__(**kwds)
+
+tests/extensions/memory/test_redis_session.py::test_redis_cluster_reads_and_subclass_writes[False]
+tests/extensions/memory/test_redis_session.py::test_redis_cluster_reads_and_subclass_writes[True]
+  /tmp/cov/openai_openai-agents-python/tests/extensions/memory/test_redis_session.py:184: DeprecationWarning: Call to '__init__' function with deprecated usage of input argument/s 'retry_on_timeout'. (TimeoutError is included by default.) -- Deprecated since version 6.0.0.
+    storage = fakeredis.aioredis.FakeRedis()
+
+tests/extensions/memory/test_redis_session.py::test_colliding_session_clear_preserves_existing_session[False-messages-False]
+tests/extensions/memory/test_redis_session.py::test_colliding_session_clear_preserves_existing_session[False-messages-True]
+tests/extensions/memory/test_redis_session.py::test_colliding_session_clear_preserves_existing_session[False-counter-False]
+tests/extensions/memory/test_redis_session.py::test_colliding_session_clear_preserves_existing_session[False-counter-True]
+tests/extensions/memory/test_redis_session.py::test_colliding_session_clear_preserves_existing_session[True-messages-False]
+tests/extensions/memory/test_redis_session.py::test_colliding_session_clear_preserves_existing_session[True-messages-True]
+tests/extensions/memory/test_redis_session.py::test_colliding_session_clear_preserves_existing_session[True-counter-False]
+tests/extensions/memory/test_redis_session.py::test_colliding_session_clear_preserves_existing_session[True-counter-True]
+  /tmp/cov/openai_openai-agents-python/tests/extensions/memory/test_redis_session.py:264: DeprecationWarning: Call to '__init__' function with deprecated usage of input argument/s 'retry_on_timeout'. (TimeoutError is included by default.) -- Deprecated since version 6.0.0.
+    client = fakeredis.aioredis.FakeRedis(decode_responses=decode_responses)
+
+tests/extensions/memory/test_redis_session.py::test_colliding_counter_rejects_ttl_write_before_side_effects
+  /tmp/cov/openai_openai-agents-python/tests/extensions/memory/test_redis_session.py:296: DeprecationWarning: Call to '__init__' function with deprecated usage of input argument/s 'retry_on_timeout'. (TimeoutError is included by default.) -- Deprecated since version 6.0.0.
+    client = fakeredis.aioredis.FakeRedis()
+
+tests/extensions/memory/test_redis_session.py::test_clear_rechecks_key_types_after_concurrent_replacement
+  /tmp/cov/openai_openai-agents-python/tests/extensions/memory/test_redis_session.py:319: DeprecationWarning: Call to '__init__' function with deprecated usage of input argument/s 'retry_on_timeout'. (TimeoutError is included by default.) -- Deprecated since version 6.0.0.
+    client = fakeredis.aioredis.FakeRedis()
+
+tests/extensions/memory/test_redis_session.py::test_released_redis_layout_remains_usable[False]
+tests/extensions/memory/test_redis_session.py::test_released_redis_layout_remains_usable[True]
+  /tmp/cov/openai_openai-agents-python/tests/extensions/memory/test_redis_session.py:367: DeprecationWarning: Call to '__init__' function with deprecated usage of input argument/s 'retry_on_timeout'. (TimeoutError is included by default.) -- Deprecated since version 6.0.0.
+    client = fakeredis.aioredis.FakeRedis(decode_responses=decode_responses)
+
+tests/extensions/memory/test_redis_session.py::test_decode_responses_client_compatibility
+  /tmp/cov/openai_openai-agents-python/tests/extensions/memory/test_redis_session.py:885: DeprecationWarning: Call to '__init__' function with deprecated usage of input argument/s 'retry_on_timeout'. (TimeoutError is included by default.) -- Deprecated since version 6.0.0.
+    decoded_client = fakeredis.aioredis.FakeRedis(decode_responses=True)
+
+tests/extensions/memory/test_redis_session.py::test_redis_session_closed_operations_raise_runtime_error
+tests/extensions/memory/test_redis_session.py::test_redis_session_closed_rejects_empty_add_items
+tests/extensions/memory/test_redis_session.py::test_redis_session_close_is_idempotent
+tests/extensions/memory/test_redis_session.py::test_redis_session_failed_cleanup_is_terminal_and_retried
+tests/extensions/memory/test_redis_session.py::test_redis_session_cancelled_cleanup_is_terminal_and_retried
+tests/extensions/memory/test_redis_session.py::test_redis_session_ping_raises_after_close
+  /tmp/cov/openai_openai-agents-python/tests/extensions/memory/test_redis_session.py:1409: DeprecationWarning: Call to '__init__' function with deprecated usage of input argument/s 'retry_on_timeout'. (TimeoutError is included by default.) -- Deprecated since version 6.0.0.
+    return_value=fakeredis.aioredis.FakeRedis(),
+
+tests/extensions/memory/test_redis_session.py::test_redis_session_close_is_noop_for_injected_client
+  /tmp/cov/openai_openai-agents-python/tests/extensions/memory/test_redis_session.py:1574: DeprecationWarning: Call to '__init__' function with deprecated usage of input argument/s 'retry_on_timeout'. (TimeoutError is included by default.) -- Deprecated since version 6.0.0.
+    client = fakeredis.aioredis.FakeRedis()
+
+tests/extensions/memory/test_redis_session.py::test_add_items_applies_ttl_in_the_write_transaction
+  /tmp/cov/openai_openai-agents-python/tests/extensions/memory/test_redis_session.py:1608: DeprecationWarning: Call to '__init__' function with deprecated usage of input argument/s 'retry_on_timeout'. (TimeoutError is included by default.) -- Deprecated since version 6.0.0.
+    client = fakeredis.aioredis.FakeRedis()
+
+tests/extensions/memory/test_redis_session.py::test_add_items_rejects_unrepresentable_ttl_before_writing
+  /tmp/cov/openai_openai-agents-python/tests/extensions/memory/test_redis_session.py:1652: DeprecationWarning: Call to '__init__' function with deprecated usage of input argument/s 'retry_on_timeout'. (TimeoutError is included by default.) -- Deprecated since version 6.0.0.
+    client = fakeredis.aioredis.FakeRedis()
+
+tests/extensions/memory/test_redis_session.py::test_add_items_rejects_wrong_metadata_key_type_before_writing
+  /tmp/cov/openai_openai-agents-python/tests/extensions/memory/test_redis_session.py:1675: DeprecationWarning: Call to '__init__' function with deprecated usage of input argument/s 'retry_on_timeout'. (TimeoutError is included by default.) -- Deprecated since version 6.0.0.
+    client = fakeredis.aioredis.FakeRedis()
+
+tests/extensions/memory/test_redis_session.py::test_add_items_uses_server_absolute_expiration_after_serialization
+  /tmp/cov/openai_openai-agents-python/tests/extensions/memory/test_redis_session.py:1698: DeprecationWarning: Call to '__init__' function with deprecated usage of input argument/s 'retry_on_timeout'. (TimeoutError is included by default.) -- Deprecated since version 6.0.0.
+    client = fakeredis.aioredis.FakeRedis()
+
+tests/extensions/memory/test_redis_session.py::test_add_items_refreshes_server_timestamps_after_watch_retry
+  /tmp/cov/openai_openai-agents-python/tests/extensions/memory/test_redis_session.py:1749: DeprecationWarning: Call to '__init__' function with deprecated usage of input argument/s 'retry_on_timeout'. (TimeoutError is included by default.) -- Deprecated since version 6.0.0.
+    client = fakeredis.aioredis.FakeRedis()
+
+tests/extensions/memory/test_redis_session.py::test_ambiguous_exec_watch_error_is_not_retried
+  /tmp/cov/openai_openai-agents-python/tests/extensions/memory/test_redis_session.py:1817: DeprecationWarning: Call to '__init__' function with deprecated usage of input argument/s 'retry_on_timeout'. (TimeoutError is included by default.) -- Deprecated since version 6.0.0.
+    client = fakeredis.aioredis.FakeRedis()
+
+tests/extensions/memory/test_redis_session.py::test_redis81_standard_pool_checkout_records_native_observability
+  /tmp/cov/openai_openai-agents-python/tests/extensions/memory/test_redis_session.py:1861: DeprecationWarning: Call to '__init__' function with deprecated usage of input argument/s 'retry_on_timeout'. (TimeoutError is included by default.) -- Deprecated since version 6.0.0.
+    client = fakeredis.aioredis.FakeRedis(max_connections=1)
+
+tests/extensions/memory/test_redis_session.py::test_redis8_blocking_pool_checkout_preserves_native_timing[False]
+tests/extensions/memory/test_redis_session.py::test_redis8_blocking_pool_checkout_preserves_native_timing[True]
+  /tmp/cov/openai_openai-agents-python/tests/extensions/memory/test_redis_session.py:1937: DeprecationWarning: Call to '__init__' function with deprecated usage of input argument/s 'retry_on_timeout'. (TimeoutError is included by default.) -- Deprecated since version 6.0.0.
+    seed_client = fakeredis.aioredis.FakeRedis()
+
+tests/extensions/memory/test_redis_session.py::test_redis8_blocking_pool_checkout_preserves_native_timing[False]
+tests/extensions/memory/test_redis_session.py::test_redis8_blocking_pool_checkout_preserves_native_timing[True]
+  /tmp/cov/openai_openai-agents-python/tests/extensions/memory/test_redis_session.py:1945: DeprecationWarning: Call to '__init__' function with deprecated usage of input argument/s 'retry_on_timeout'. (TimeoutError is included by default.) -- Deprecated since version 6.0.0.
+    client = fakeredis.aioredis.FakeRedis(connection_pool=pool)
+
+tests/extensions/memory/test_redis_session.py::test_add_items_with_ttl_supports_single_connection_pool
+  /tmp/cov/openai_openai-agents-python/tests/extensions/memory/test_redis_session.py:2002: DeprecationWarning: Call to '__init__' function with deprecated usage of input argument/s 'retry_on_timeout'. (TimeoutError is included by default.) -- Deprecated since version 6.0.0.
+    client = fakeredis.aioredis.FakeRedis(max_connections=1)
+
+tests/extensions/memory/test_redis_session.py::test_cancelled_watch_releases_single_connection_pool
+  /tmp/cov/openai_openai-agents-python/tests/extensions/memory/test_redis_session.py:2023: DeprecationWarning: Call to '__init__' function with deprecated usage of input argument/s 'retry_on_timeout'. (TimeoutError is included by default.) -- Deprecated since version 6.0.0.
+    client = fakeredis.aioredis.FakeRedis(max_connections=1)
+
+tests/extensions/memory/test_redis_session.py::test_cancelled_in_flight_watch_command_reconnects_before_pool_reuse
+  /tmp/cov/openai_openai-agents-python/tests/extensions/memory/test_redis_session.py:2075: DeprecationWarning: Call to '__init__' function with deprecated usage of input argument/s 'retry_on_timeout'. (TimeoutError is included by default.) -- Deprecated since version 6.0.0.
+    client = fakeredis.aioredis.FakeRedis(max_connections=1)
+
+tests/extensions/memory/test_redis_session.py::test_cancelled_connection_acquisition_is_discarded_before_release[False-False]
+tests/extensions/memory/test_redis_session.py::test_cancelled_connection_acquisition_is_discarded_before_release[True-False]
+  /tmp/cov/openai_openai-agents-python/tests/extensions/memory/test_redis_session.py:2178: DeprecationWarning: Call to '__init__' function with deprecated usage of input argument/s 'retry_on_timeout'. (TimeoutError is included by default.) -- Deprecated since version 6.0.0.
+    client = fakeredis.aioredis.FakeRedis(max_connections=1)
+
+tests/extensions/memory/test_redis_session.py::test_cancelled_connection_acquisition_is_discarded_before_release[False-True]
+tests/extensions/memory/test_redis_session.py::test_cancelled_connection_acquisition_is_discarded_before_release[True-True]
+  /tmp/cov/openai_openai-agents-python/tests/extensions/memory/test_redis_session.py:2168: DeprecationWarning: Call to '__init__' function with deprecated usage of input argument/s 'retry_on_timeout'. (TimeoutError is included by default.) -- Deprecated since version 6.0.0.
+    seed_client = fakeredis.aioredis.FakeRedis()
+
+tests/extensions/memory/test_redis_session.py::test_cancelled_connection_acquisition_is_discarded_before_release[False-True]
+tests/extensions/memory/test_redis_session.py::test_cancelled_connection_acquisition_is_discarded_before_release[True-True]
+  /tmp/cov/openai_openai-agents-python/tests/extensions/memory/test_redis_session.py:2176: DeprecationWarning: Call to '__init__' function with deprecated usage of input argument/s 'retry_on_timeout'. (TimeoutError is included by default.) -- Deprecated since version 6.0.0.
+    client = fakeredis.aioredis.FakeRedis(connection_pool=pool)
+
+tests/extensions/memory/test_redis_session.py::test_post_commit_cancellation_propagates_after_cleanup[internal_reset]
+tests/extensions/memory/test_redis_session.py::test_post_commit_cancellation_propagates_after_cleanup[failing_internal_reset]
+  /tmp/cov/openai_openai-agents-python/tests/extensions/memory/test_redis_session.py:2272: DeprecationWarning: Call to '__init__' function with deprecated usage of input argument/s 'retry_on_timeout'. (TimeoutError is included by default.) -- Deprecated since version 6.0.0.
+    client = fakeredis.aioredis.FakeRedis(max_connections=1)
+
+tests/extensions/memory/test_redis_session.py::test_post_commit_response_callback_failure_does_not_retry
+  /tmp/cov/openai_openai-agents-python/tests/extensions/memory/test_redis_session.py:2331: DeprecationWarning: Call to '__init__' function with deprecated usage of input argument/s 'retry_on_timeout'. (TimeoutError is included by default.) -- Deprecated since version 6.0.0.
+    client = fakeredis.aioredis.FakeRedis(max_connections=1)
+
+tests/extensions/memory/test_redis_session.py::test_successful_batch_response_with_sibling_error_does_not_retry
+  /tmp/cov/openai_openai-agents-python/tests/extensions/memory/test_redis_session.py:2358: DeprecationWarning: Call to '__init__' function with deprecated usage of input argument/s 'retry_on_timeout'. (TimeoutError is included by default.) -- Deprecated since version 6.0.0.
+    client = fakeredis.aioredis.FakeRedis(max_connections=1)
+
+tests/extensions/memory/test_redis_session.py::test_post_commit_reset_self_cancellation_does_not_cancel_caller
+  /tmp/cov/openai_openai-agents-python/tests/extensions/memory/test_redis_session.py:2398: DeprecationWarning: Call to '__init__' function with deprecated usage of input argument/s 'retry_on_timeout'. (TimeoutError is included by default.) -- Deprecated since version 6.0.0.
+    client = fakeredis.aioredis.FakeRedis(max_connections=1)
+
+tests/extensions/memory/test_redis_session.py::test_post_commit_reset_failure_detaches_without_release_listener
+  /tmp/cov/openai_openai-agents-python/tests/extensions/memory/test_redis_session.py:2439: DeprecationWarning: Call to '__init__' function with deprecated usage of input argument/s 'retry_on_timeout'. (TimeoutError is included by default.) -- Deprecated since version 6.0.0.
+    client = fakeredis.aioredis.FakeRedis(max_connections=1)
+
+tests/extensions/memory/test_redis_session.py::test_reconnect_required_release_detaches_without_listener_reborrow
+  /tmp/cov/openai_openai-agents-python/tests/extensions/memory/test_redis_session.py:2506: DeprecationWarning: Call to '__init__' function with deprecated usage of input argument/s 'retry_on_timeout'. (TimeoutError is included by default.) -- Deprecated since version 6.0.0.
+    client = fakeredis.aioredis.FakeRedis(max_connections=1)
+
+tests/extensions/memory/test_redis_session.py::test_reconnect_marked_inside_release_failure_is_detached
+  /tmp/cov/openai_openai-agents-python/tests/extensions/memory/test_redis_session.py:2570: DeprecationWarning: Call to '__init__' function with deprecated usage of input argument/s 'retry_on_timeout'. (TimeoutError is included by default.) -- Deprecated since version 6.0.0.
+    client = fakeredis.aioredis.FakeRedis(max_connections=1)
+
+tests/extensions/memory/test_redis_session.py::test_post_commit_release_listener_failure_does_not_retry
+  /tmp/cov/openai_openai-agents-python/tests/extensions/memory/test_redis_session.py:2621: DeprecationWarning: Call to '__init__' function with deprecated usage of input argument/s 'retry_on_timeout'. (TimeoutError is included by default.) -- Deprecated since version 6.0.0.
+    client = fakeredis.aioredis.FakeRedis(max_connections=1)
+
+tests/extensions/memory/test_redis_session.py::test_pre_exec_close_failure_is_quarantined
+  /tmp/cov/openai_openai-agents-python/tests/extensions/memory/test_redis_session.py:2660: DeprecationWarning: Call to '__init__' function with deprecated usage of input argument/s 'retry_on_timeout'. (TimeoutError is included by default.) -- Deprecated since version 6.0.0.
+    client = fakeredis.aioredis.FakeRedis(max_connections=1)
+
+tests/extensions/memory/test_redis_session.py::test_pre_exec_cancellation_skips_pipeline_reset
+  /tmp/cov/openai_openai-agents-python/tests/extensions/memory/test_redis_session.py:2719: DeprecationWarning: Call to '__init__' function with deprecated usage of input argument/s 'retry_on_timeout'. (TimeoutError is included by default.) -- Deprecated since version 6.0.0.
+    client = fakeredis.aioredis.FakeRedis(max_connections=1)
+
+tests/extensions/memory/test_redis_session.py::test_blocking_pool_cancellation_completion_owns_release
+  /tmp/cov/openai_openai-agents-python/tests/extensions/memory/test_redis_session.py:2766: DeprecationWarning: Call to '__init__' function with deprecated usage of input argument/s 'retry_on_timeout'. (TimeoutError is included by default.) -- Deprecated since version 6.0.0.
+    seed_client = fakeredis.aioredis.FakeRedis()
+
+tests/extensions/memory/test_redis_session.py::test_blocking_pool_cancellation_completion_owns_release
+  /tmp/cov/openai_openai-agents-python/tests/extensions/memory/test_redis_session.py:2774: DeprecationWarning: Call to '__init__' function with deprecated usage of input argument/s 'retry_on_timeout'. (TimeoutError is included by default.) -- Deprecated since version 6.0.0.
+    client = fakeredis.aioredis.FakeRedis(connection_pool=pool)
+
+tests/extensions/memory/test_redis_session.py::test_ordinary_pool_cancellation_completion_owns_release
+  /tmp/cov/openai_openai-agents-python/tests/extensions/memory/test_redis_session.py:2832: DeprecationWarning: Call to '__init__' function with deprecated usage of input argument/s 'retry_on_timeout'. (TimeoutError is included by default.) -- Deprecated since version 6.0.0.
+    client = fakeredis.aioredis.FakeRedis(max_connections=1)
+
+tests/extensions/memory/test_redis_session.py::test_transparent_overridden_pool_release_is_supported
+  /tmp/cov/openai_openai-agents-python/tests/extensions/memory/test_redis_session.py:2895: DeprecationWarning: Call to '__init__' function with deprecated usage of input argument/s 'retry_on_timeout'. (TimeoutError is included by default.) -- Deprecated since version 6.0.0.
+    client = fakeredis.aioredis.FakeRedis(max_connections=1)
+
+tests/extensions/memory/test_redis_session.py::test_release_failure_after_reborrow_preserves_new_borrower
+  /tmp/cov/openai_openai-agents-python/tests/extensions/memory/test_redis_session.py:2928: DeprecationWarning: Call to '__init__' function with deprecated usage of input argument/s 'retry_on_timeout'. (TimeoutError is included by default.) -- Deprecated since version 6.0.0.
+    client = fakeredis.aioredis.FakeRedis(max_connections=1)
+
+tests/extensions/memory/test_redis_session.py::test_post_commit_disconnect_failure_is_not_retryable
+  /tmp/cov/openai_openai-agents-python/tests/extensions/memory/test_redis_session.py:2984: DeprecationWarning: Call to '__init__' function with deprecated usage of input argument/s 'retry_on_timeout'. (TimeoutError is included by default.) -- Deprecated since version 6.0.0.
+    client = fakeredis.aioredis.FakeRedis(max_connections=1)
+
+tests/extensions/memory/test_redis_session.py::test_post_commit_detached_close_failure_is_quarantined[False]
+tests/extensions/memory/test_redis_session.py::test_post_commit_detached_close_failure_is_quarantined[True]
+  /tmp/cov/openai_openai-agents-python/tests/extensions/memory/test_redis_session.py:3032: DeprecationWarning: Call to '__init__' function with deprecated usage of input argument/s 'retry_on_timeout'. (TimeoutError is included by default.) -- Deprecated since version 6.0.0.
+    client = fakeredis.aioredis.FakeRedis(max_connections=1)
+
+tests/extensions/memory/test_redis_session.py::test_blocking_pool_listener_failure_notifies_waiter
+  /tmp/cov/openai_openai-agents-python/tests/extensions/memory/test_redis_session.py:3114: DeprecationWarning: Call to '__init__' function with deprecated usage of input argument/s 'retry_on_timeout'. (TimeoutError is included by default.) -- Deprecated since version 6.0.0.
+    seed_client = fakeredis.aioredis.FakeRedis()
+
+tests/extensions/memory/test_redis_session.py::test_blocking_pool_listener_failure_notifies_waiter
+  /tmp/cov/openai_openai-agents-python/tests/extensions/memory/test_redis_session.py:3122: DeprecationWarning: Call to '__init__' function with deprecated usage of input argument/s 'retry_on_timeout'. (TimeoutError is included by default.) -- Deprecated since version 6.0.0.
+    client = fakeredis.aioredis.FakeRedis(connection_pool=pool)
+
+tests/extensions/memory/test_redis_session.py::test_blocking_pool_detached_disconnect_notifies_waiter
+  /tmp/cov/openai_openai-agents-python/tests/extensions/memory/test_redis_session.py:3197: DeprecationWarning: Call to '__init__' function with deprecated usage of input argument/s 'retry_on_timeout'. (TimeoutError is included by default.) -- Deprecated since version 6.0.0.
+    seed_client = fakeredis.aioredis.FakeRedis()
+
+tests/extensions/memory/test_redis_session.py::test_blocking_pool_detached_disconnect_notifies_waiter
+  /tmp/cov/openai_openai-agents-python/tests/extensions/memory/test_redis_session.py:3205: DeprecationWarning: Call to '__init__' function with deprecated usage of input argument/s 'retry_on_timeout'. (TimeoutError is included by default.) -- Deprecated since version 6.0.0.
+    client = fakeredis.aioredis.FakeRedis(connection_pool=pool)
+
+tests/extensions/memory/test_redis_session.py::test_post_commit_internal_reset_failure_does_not_report_write_failure
+  /tmp/cov/openai_openai-agents-python/tests/extensions/memory/test_redis_session.py:3267: DeprecationWarning: Call to '__init__' function with deprecated usage of input argument/s 'retry_on_timeout'. (TimeoutError is included by default.) -- Deprecated since version 6.0.0.
+    client = fakeredis.aioredis.FakeRedis(max_connections=1)
+
+tests/extensions/memory/test_redis_session.py::test_redis_session_operation_waiting_behind_close_raises
+  /tmp/cov/openai_openai-agents-python/tests/extensions/memory/test_redis_session.py:3314: DeprecationWarning: Call to '__init__' function with deprecated usage of input argument/s 'retry_on_timeout'. (TimeoutError is included by default.) -- Deprecated since version 6.0.0.
+    fake_client = fakeredis.aioredis.FakeRedis()
+
+tests/memory/test_compaction_suffix.py::test_new_backend_write_invalidates_snapshot[sqlite]
+  /usr/local/lib/python3.13/threading.py:297: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f55b1ff6980>
+    self._waiters = _deque()
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+tests/memory/test_compaction_suffix.py::test_new_backend_write_invalidates_snapshot[sqlite]
+  /usr/local/lib/python3.13/threading.py:297: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f55b1ff6d40>
+    self._waiters = _deque()
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+tests/memory/test_compaction_suffix.py::test_failed_encrypted_suffix_transaction_preserves_original_tokens[async-sqlite-False]
+  /usr/local/lib/python3.13/typing.py:489: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f55b1b485e0>
+    ev_args = tuple(
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+tests/memory/test_compaction_suffix.py::test_failed_encrypted_suffix_transaction_preserves_original_tokens[async-sqlite-False]
+  /usr/local/lib/python3.13/typing.py:489: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f55b1b4b970>
+    ev_args = tuple(
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+tests/memory/test_compaction_suffix.py::test_repeated_ttl_bursts_do_not_accumulate_expired_rows[sqlite-False]
+  /tmp/cov/openai_openai-agents-python/.venv/lib/python3.13/site-packages/pydantic/main.py:1060: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f55b1b4b3d0>
+    m = cls.__new__(cls)
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+tests/memory/test_compaction_suffix.py::test_repeated_ttl_bursts_do_not_accumulate_expired_rows[sqlite-False]
+  /tmp/cov/openai_openai-agents-python/.venv/lib/python3.13/site-packages/pydantic/main.py:1060: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f55b1ff4c70>
+    m = cls.__new__(cls)
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+tests/realtime/test_twilio_example.py::test_transport_closes_before_disconnect_is_received[False]
+  /tmp/cov/openai_openai-agents-python/.venv/lib/python3.13/site-packages/websockets/legacy/__init__.py:6: DeprecationWarning: websockets.legacy is deprecated; see https://websockets.readthedocs.io/en/stable/howto/upgrade.html for upgrade instructions
+    warnings.warn(  # deprecated in 14.0 - 2024-11-09
+
+tests/realtime/test_twilio_example.py::test_transport_closes_before_disconnect_is_received[False]
+  /tmp/cov/openai_openai-agents-python/.venv/lib/python3.13/site-packages/uvicorn/protocols/websockets/websockets_impl.py:17: DeprecationWarning: websockets.server.WebSocketServerProtocol is deprecated
+    from websockets.server import WebSocketServerProtocol
+
+tests/realtime/test_twilio_example.py::test_transport_closes_before_disconnect_is_received[False]
+tests/realtime/test_twilio_example.py::test_transport_closes_before_disconnect_is_received[True]
+  /tmp/cov/openai_openai-agents-python/.venv/lib/python3.13/site-packages/websockets/legacy/server.py:1168: DeprecationWarning: remove second argument of ws_handler
+    warnings.warn("remove second argument of ws_handler", DeprecationWarning)
+
+tests/memory/test_openai_responses_compaction_session.py::TestOpenAIResponsesCompactionSession::test_run_compaction_restores_full_history_when_session_limit_applies[3]
+  /usr/local/lib/python3.13/unittest/mock.py:2199: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f55b2d72f20>
+    setattr(_type, entry, MagicProxy(entry, self))
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+tests/memory/test_openai_responses_compaction_session.py::TestOpenAIResponsesCompactionSession::test_run_compaction_restores_full_history_when_session_limit_applies[3]
+  /usr/local/lib/python3.13/unittest/mock.py:2199: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f55b2d709a0>
+    setattr(_type, entry, MagicProxy(entry, self))
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+tests/memory/test_openai_responses_compaction_session.py::TestOpenAIResponsesCompactionSession::test_run_compaction_restores_full_history_when_session_limit_applies[3]
+  /usr/local/lib/python3.13/unittest/mock.py:2199: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f55b2d71f30>
+    setattr(_type, entry, MagicProxy(entry, self))
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+tests/sandbox/test_memory.py::test_sandbox_memory_fallback_does_not_mutate_run_config
+  /tmp/cov/openai_openai-agents-python/.venv/lib/python3.13/site-packages/pydantic/json_schema.py:344: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f5fffeebe20>
+    mapping[key] = getattr(self, method_name)
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+tests/sandbox/test_memory.py::test_sandbox_memory_fallback_does_not_mutate_run_config
+  /tmp/cov/openai_openai-agents-python/.venv/lib/python3.13/site-packages/pydantic/json_schema.py:344: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f5fffeeb4c0>
+    mapping[key] = getattr(self, method_name)
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+tests/sandbox/test_memory.py::test_sandbox_memory_enqueue_failure_follows_both_data_policies[tool_redacted-non_streamed]
+  /usr/local/lib/python3.13/copy.py:232: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f5fffeeb880>
+    def _keep_alive(x, memo):
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+tests/test_agent_runner.py::test_approved_tool_guardrail_results_survive_next_turn[False-False]
+  /usr/local/lib/python3.13/asyncio/base_events.py:2079: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fc1c4a0bc40>
+    def get_debug(self):
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+tests/extensions/memory/test_encrypt_session.py::test_encrypted_session_scan_budget_does_not_turn_redis_negative_limit_into_history
+  /tmp/cov/openai_openai-agents-python/tests/extensions/memory/test_encrypt_session.py:1460: DeprecationWarning: Call to '__init__' function with deprecated usage of input argument/s 'retry_on_timeout'. (TimeoutError is included by default.) -- Deprecated since version 6.0.0.
+    client = fakeredis.FakeRedis()
+
+tests/test_agent_runner_streamed.py::test_streamed_run_again_persists_tool_items_to_session
+  <frozen abc>:117: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fa2b9d5d7b0>
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+tests/test_soft_cancel.py::test_soft_cancel_with_session_and_multiple_turns
+  /root/.cache/uv/archive-v0/Je9ImHIgEk2pElMM/lib/python3.13/site-packages/coverage/collector.py:236: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f30b8e424d0>
+    def lock_data(self) -> None:
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+tests/test_start_hook_tool_concurrency.py::test_shared_agent_mutation_during_mcp_discovery_is_rejected[False]
+  /tmp/cov/openai_openai-agents-python/.venv/lib/python3.13/site-packages/pydantic/main.py:410: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f30b8c36b60>
+    def model_copy(self, *, update: Mapping[str, Any] | None = None, deep: bool = False) -> Self:
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+tests/test_soft_cancel.py::test_soft_cancel_stops_next_turn[1]
+  /usr/local/lib/python3.13/contextlib.py:112: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fc1c1412980>
+    doc = getattr(func, "__doc__", None)
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.13.18-final-0 _______________
+
+Coverage JSON written to file /tmp/cov/oa_cov.json
+12867 passed, 33 skipped, 258 warnings in 335.66s (0:05:35)
+test=0

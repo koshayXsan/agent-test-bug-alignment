@@ -1,0 +1,11 @@
+# Not on GitHub
+_archive/
+repos/
+repos_apps_tmp/
+.venv/
+data/1_collect/tests.db
+
+# Junk
+.DS_Store
+__pycache__/
+*.pyc

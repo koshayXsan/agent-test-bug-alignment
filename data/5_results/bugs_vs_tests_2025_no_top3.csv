@@ -1,0 +1,14 @@
+Component,Bugs %,Tests %,Bugs - Tests,Fix added a test %,Bugs n,Tests n
+Constitutive Entity,20.4,9.0,11.4,15.4,39,26
+Resource Artifact,19.4,32.8,-13.4,27.0,37,95
+Belief Base,12.0,8.6,3.4,34.8,23,25
+Plan Body,12.0,7.2,4.8,30.4,23,21
+Boundary Artifact,8.4,5.9,2.5,0.0,16,17
+Context,7.3,7.2,0.1,21.4,14,21
+Observable Property,6.8,7.6,-0.8,15.4,13,22
+Coordination Artifact,4.7,9.3,-4.6,22.2,9,27
+Communicative Action,4.2,4.5,-0.3,25.0,8,13
+Registry,3.1,3.1,0.0,50.0,6,9
+Trigger,1.6,2.4,-0.8,0.0,3,7
+Groups,0.0,2.1,-2.1,,0,6
+Role,0.0,0.3,-0.3,,0,1
