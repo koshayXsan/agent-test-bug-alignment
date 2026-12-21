@@ -117,14 +117,20 @@ def fig_rq3():
     na = int(a["Bugs n"].sum())
     nb = int(b["Bugs n"].sum())
     panels = [(f"(a) June 2025: {na} fixes up to June 2025, {int(a['Tests n'].sum())} tests", a),
-              (f"(b) November 2026: {nb} fixes since June 2025, {int(b['Tests n'].sum())} tests", b)]
+              (f"(b) November 2026: {nb} fixes in 2025$\\endash$26, {int(b['Tests n'].sum())} tests", b)]
+    # Gaps printed in bold and darker = "clear" gaps: 95% bootstrap interval excludes 0 under both the item and the
+    # framework bootstrap, and at least five fixes (data/6_robustness/gap_ci.csv, scripts/6_robustness/8_gap_ci.py).
+    ci = pd.read_csv(ROOT / "data" / "6_robustness" / "gap_ci.csv")
+    ci = ci[(ci.subset == "all") & ci.ci_excludes_0 & ci.repo_ci_excludes_0 & (ci.fixes_n >= 5)]
+    clear = [set(ci[ci.period == p].component) for p in ("up to June 2025", "June 2025 to Nov 2026")]
     fig, axes = plt.subplots(1, 2, figsize=(FULL, 3.6), sharey=True)
     for k, (ax, (title, d)) in enumerate(zip(axes, panels)):
         d = d.loc[order]
-        for i, (bug, test, gap) in enumerate(zip(d["Bugs %"], d["Tests %"], d["Bugs - Tests"])):
+        for i, (comp, bug, test, gap) in enumerate(zip(d.index, d["Bugs %"], d["Tests %"], d["Bugs - Tests"])):
             ax.plot([test, bug], [i, i], color="#c8c8c8", linewidth=1.6, zorder=1, solid_capstyle="round")
-            ax.text(41.5, i, sgn(gap), va="center", ha="right", fontsize=6.8,
-                    color=INK if abs(gap) >= 5 else INK2)
+            label = f"$\\mathbf{{{gap:+.1f}}}$" if comp in clear[k] else sgn(gap)   # clear gaps: bold and dark
+            ax.text(41.5, i, label, va="center", ha="right", fontsize=6.8,
+                    color=INK if comp in clear[k] else INK2)
         ax.scatter(d["Tests %"], range(len(d)), s=22, marker="s", color=BLUE, zorder=3,
                    edgecolor="white", linewidth=0.6, label="Share of tests")
         ax.scatter(d["Bugs %"], range(len(d)), s=26, marker="o", color=ORANGE, zorder=3,

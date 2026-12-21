@@ -66,6 +66,7 @@ commit (real bug fix or not, component, severity) with `docs/labeling_prompt.md`
 | `python3 scripts/4_validate/1_blind_sheet.py` | `blind_sheet.xlsx` (no AI labels), `ai_key.xlsx` |
 | `python3 scripts/4_validate/2_rater_guide.py` | `docs/rater_guide.pdf` |
 | `python3 scripts/4_validate/3_agreement.py` | `agreement_summary.csv` (kappa), `agreement_disagreements.csv` |
+| `python3 scripts/4_validate/4_check_agreement.py` | `agreement_check.csv` (independent recomputation of every kappa, interval and Wilson interval; flags any mismatch) |
 
 Rater 2's answers are `rater2_tests.csv` and `rater2_bugs.csv`. The earlier check that the paper also
 reports (Rater 1: pattern Jaccard 0.86 and earlier kappas) is in `scripts/4_validate/round1/` and
@@ -93,6 +94,7 @@ reports (Rater 1: pattern Jaccard 0.86 and earlier kappas) is in `scripts/4_vali
 | `python3 scripts/6_robustness/5_coverage.py` | `coverage_by_file.csv`, `coverage_by_component.csv` |
 | `python3 scripts/6_robustness/6_coverage_join.py` | `weighted_gap_coverage.csv` |
 | `python3 scripts/6_robustness/7_human_label_sensitivity.py` | `sensitivity_summary.csv`, `sensitivity_components.csv` |
+| `python3 scripts/6_robustness/8_gap_ci.py` | `gap_ci.csv` (95% bootstrap intervals for every gap, both periods, with and without the three largest frameworks) |
 
 **Step 7: figures**
 
